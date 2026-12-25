@@ -46,6 +46,18 @@ Later rounds will be added here as new folders. Published files are not changed 
 
 Each `code/` folder holds the programs as they were run, with a notebook of the search. They need small changes to run elsewhere; the `README.md` of the round says which settings to make. Choices made by eye stand in the notebooks as lists of numbers.
 
+## The three surveys
+
+Jason Peyton's three sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net).
+
+| Survey | What it looks for | Data | Papers |
+| --- | --- | --- | --- |
+| Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates) |
+| Marion Survey | Small, rocky planets, best of all with mild light | [marion-survey](https://github.com/ogienet/marion-survey) | [I](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates), [II](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2), [III](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2) |
+| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula) |
+
+**To cite a find,** give its number and the paper that lists it. `CITATION.cff` has the details, and GitHub shows them under "Cite this repository".
+
 ## Sources
 
 ESA Gaia DR4; ZTF, NEOWISE, WISE, 2MASS and the unTimely catalog through IRSA; ASAS-SN; ASAS-3; ATLAS (Peyton-1 only, from J. J. Kim, [doi:10.5281/zenodo.25308510](https://doi.org/10.5281/zenodo.25308510), CC BY 4.0); the Fermi Science Support Center; the Roman archive at the Space Telescope Science Institute; the Voyager pictures of the Planetary Data System's Ring-Moon Systems Node; Euclid Data Release 1 through the NASA/IPAC Infrared Science Archive; the NASA/IPAC Extragalactic Database. For the radio sky: LoTSS Data Release 3 of the LOFAR surveys collaboration ([doi:10.25606/SURF.LoTSS-DR3](https://doi.org/10.25606/SURF.LoTSS-DR3)), the Northern Sky Narrowband Survey of Stefan Ziegenbalg, WENSS, GLEAM, TGSS, RACS, NVSS, the Canadian Galactic Plane Survey, HI4PI, GALEX, ROSAT, the Legacy Surveys and Pan-STARRS1.

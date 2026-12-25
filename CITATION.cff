@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite the paper that lists the find, and this repository. Where somebody else reported a find first, please cite them."
+title: "The Peyton Survey: oddities in public space data"
+abstract: "Lists, measurements, pictures and programs of a search for oddities in public space data, from Voyager to Euclid, Roman and LOFAR. None of the finds is confirmed. Claude, an AI model made by Anthropic, ran the search and wrote the code and the texts."
+type: dataset
+authors:
+  - family-names: Peyton
+    given-names: Jason
+    orcid: "https://orcid.org/0009-0000-3123-2144"
+    affiliation: "Independent Researcher, Long Beach, California"
+repository-code: "https://github.com/ogienet/peyton-survey"
+url: "https://ogiebo.net"
+license: CC-BY-4.0
+date-released: 2026-12-24
+keywords:
+  - microlensing
+  - variable stars
+  - ring galaxies
+  - radio sources
+  - Gaia
+  - Euclid
+  - LOFAR
+preferred-citation:
+  type: article
+  title: "The Peyton Survey: an unseen lens at least as heavy as the Sun, a dusty star with dips since 2001, and other oddities in public space data"
+  authors:
+    - family-names: Peyton
+      given-names: Jason
+      orcid: "https://orcid.org/0009-0000-3123-2144"
+  journal: alphaXiv
+  year: 2026
+  month: 12
+  url: "https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities"
+  notes: "Preprint, not peer reviewed. The survey has more than one paper; please cite the one that lists the find."
