@@ -14,7 +14,7 @@ The Peyton Survey goes through public space data, from Voyager to Euclid and Rom
 | --- | --- | --- | --- | --- |
 | The Peyton Survey | 1 | 28 stars that brightened once as if a gravitational lens had passed, 9 stars that dimmed or changed, 30 odd galaxies in the first public Roman pictures, 30 Voyager pictures | Peyton-1 to Peyton-67, pictures P1 to P30 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities) |
 | The Peyton Survey II | 2 | 575 ring-shaped galaxies in Euclid's first data release | Peyton-68 to Peyton-642 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies) |
-| The Peyton Survey III | 3 | Faint, spread-out radio light in the northern sky (LOFAR): 7 threads and shells in our galaxy, 22 radio sources with odd shapes and the 8 widest glows beyond it | Peyton-R1 to Peyton-R37 | [PDF](data_release_3/paper/Peyton%20Survey%20Data%20Release%203%20paper.pdf) |
+| The Peyton Survey III | 3 | Faint, spread-out radio light in the northern sky (LOFAR): 7 threads and shells in our galaxy, 22 radio sources with odd shapes and the 8 widest glows beyond it | Peyton-R1 to Peyton-R37 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula) |
 
 A number is never reused or changed once it is public. Radio finds have a list of their own, with an R. A find that turns out to be someone else's keeps its row, with the credit.
 
