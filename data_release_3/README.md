@@ -39,7 +39,7 @@ The second check of the eight wide glows was finished after version 1.0. It led 
 
 | Folder | Holds |
 |---|---|
-| `paper` | The paper as a PDF, and in `source` its text, its figures in the size of the page and the program that makes the PDF |
+| `paper` | The paper as a PDF, and in `source` its text and the program that makes the PDF from it and the figures |
 | `tables` | The lists and measurements described below |
 | `maps` | The LoTSS map without its compact sources |
 | `figures` | The eight figures of the paper |
