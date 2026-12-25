@@ -1,5 +1,5 @@
 # Peyton Survey Data Release 2. PEYTON_WORK is a folder for downloads and results (default: working_data).
-"""The nine overlapping cuts on Euclid's shape scores (percent), the half-light radius (0.1 arcsec pixels) and the asymmetry.
+"""The nine overlapping cuts on Euclid's shape scores (raw values, about 0 to 101 for each answer, weights and not percentages), the half-light radius (0.1 arcsec pixels) and the asymmetry.
 Reads the files that b_scores.py wrote (<PEYTON_WORK>/euclid/zoo) and writes chosen.parquet: 41,321 galaxies from the release of November 2026."""
 import os, glob, pandas as pd
 D = os.environ.get('PEYTON_WORK', 'working_data') + '/euclid'

@@ -1,15 +1,15 @@
 # Peyton Survey, Data Release 2: ring galaxies in Euclid's first data release
 
-Version 1.0, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.1, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 575 galaxies that look like a ring or a closed loop, Peyton-68 to Peyton-642, found in the pictures of Euclid Data Release 1. **Every ring is a candidate. No astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the paper. Two fresh copies of the model looked at every ring a second time without knowing which pictures came from the list: they call 415 rings clear and 160 doubtful. Jason Peyton started the survey and set its goals.
 
-**Others had 15 of the 575 first.** The columns `listed_before`, `first_report` and `first_report_link` in `tables/ring_galaxies.csv` say who, when and where. Please cite them, not us, for those galaxies. More may be known: we could not read every list.
+**Others had 16 of the 575 first.** The columns `listed_before`, `first_report` and `first_report_link` in `tables/ring_galaxies.csv` say who, when and where. Another 14 stand on lists of possible gravitational lenses; the column `note` names the list. Please cite them, not us, for those galaxies. More may be known: we could not read every list.
 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey II: 575 ring-shaped galaxies in Euclid's first data release, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 2, version 1.0.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 2, version 1.1.
 
 ## What is in here
 
@@ -37,7 +37,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 | `how_fitted` | `refined`: ellipse moved onto the crest of the ring; the others had a start or a shape set by hand, or keep the first fit |
 | `core`, `core_offset` | Place of the brightest compact near-infrared spot, and its distance from the center in units of the ring's radius in that direction. In the middle: less than 0.25; off center: 0.25 to 0.75; on the ring: 0.75 or more |
 | `second_look` | `clear` or `doubtful`, what the second look said |
-| `possible_lens` | `yes` if it is on the lens team's list (ECLIPSE), a lens candidate in NED, or looked like a lens to two copies of the model |
+| `possible_lens` | `yes` if it is on the lens team's list (ECLIPSE) or an earlier list of possible lenses, or looked like a lens to two copies of the model. `note` says which |
 | `partner` | The second ring, or the disk seen from the side, in 13 systems |
 | `redshift`, `redshift_low`, `redshift_high`, `redshift_kind` | Redshift, and the 68% range of Euclid's estimate from colors. 14 redshifts come from NED, 13 of them marked there as from a spectrum; for these the range is still Euclid's |
 | `ring_half_axis_kpc` | Long half-axis in kiloparsecs, for a flat universe with a Hubble constant of 67.7 km/s/Mpc and a matter density of 0.31 |
@@ -81,4 +81,8 @@ All pictures and measurements were made from Euclid Data Release 1, as served by
 - The rings were chosen by the eye of an AI model. A second look by two copies of the same model called 160 of the 575 doubtful.
 - The list is far from complete. The first cuts kept 39 of the 180 collisional rings that the JHMW atlas (Jacquart et al. 2026) has in this area.
 - Most distances are estimates from colors. Sizes in kiloparsecs, masses and neighbors depend on them.
-- SIMBAD and VizieR could not be read, nor the tables of two new lists of lens candidates (Li et al. 2026, Ma et al. 2026).
+- SIMBAD could not be reached, and VizieR only through its mirror at Harvard, where 66 of 77 catalogs were available. The rings were not compared with the two newest lists of lens candidates (Li et al. 2026, Ma et al. 2026).
+
+## Changes
+
+- Version 1.1, December 24, 2026: credit for seven earlier listings that version 1.0 missed (Peyton-83, 230, 308, 352, 420, 488 and 508), and version 2 of the paper. The shape scores in `c_choose.py` are raw values and not percentages. No ring was added, taken out or measured again.

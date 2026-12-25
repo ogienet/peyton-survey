@@ -1,0 +1,661 @@
+picture,where_it_came_from,number,word_a,second_word_a,sure_a,cores_a,runs_like_a,lens_a,word_b,second_word_b,sure_b,cores_b,runs_like_b,lens_b
+1,picked as strange at first look,,ring,normal,no,1,,yes,ring,normal,no,1,,yes
+2,picked as strange at first look,Peyton-697,loop,hook,no,2,,no,hook,loop,yes,2,,no
+3,picked as strange at first look,Peyton-1067,hook,s,no,2,,no,hook,chain,no,2,,no
+4,picked as strange at first look,Peyton-1060,bow,hook,no,2,,no,bow,other,no,2,,no
+5,picked as strange at first look,Peyton-943,loop,hook,yes,1,,no,loop,hook,yes,1,,no
+6,picked as strange at first look,Peyton-984,s,hook,no,1,S,no,hook,s,yes,1,,no
+7,picked as strange at first look,Peyton-1053,other,corner,no,2,,no,other,hook,no,2,,no
+8,picked as strange at first look,Peyton-694,hook,corner,no,2,,no,hook,corner,no,1,,no
+9,picked as strange at first look,Peyton-993,hook,bow,yes,2,,no,hook,chain,no,3,,no
+10,ring from Paper II,,ring,,yes,1,,no,ring,normal,yes,1,,yes
+11,picked as strange at first look,Peyton-1031,hook,s,no,1,,no,hook,chain,no,1,,no
+12,picked as strange at first look,Peyton-865,hook,loop,yes,1,,no,hook,corner,yes,1,,no
+13,picked as strange at first look,Peyton-645,s,hook,no,1,Z,no,hook,s,no,1,,no
+14,picked as strange at first look,Peyton-1106,corner,other,yes,1,,no,corner,,yes,1,,no
+15,picked as strange at first look,Peyton-837,corner,,yes,1,,no,corner,,yes,1,,no
+16,not picked: never seen before,,normal,,yes,1,,no,normal,,yes,1,,no
+17,picked as strange at first look,Peyton-964,hook,,yes,1,,no,hook,corner,yes,1,,no
+18,picked as strange at first look,Peyton-1061,hook,s,no,2,,no,hook,s,yes,2,,no
+19,not picked: never seen before,,s,hook,no,1,S,no,s,hook,no,1,S,no
+20,picked as strange at first look,,ring,other,no,2,,no,ring,normal,no,1,,no
+21,picked as strange at first look,Peyton-648,hook,normal,yes,1,,no,hook,fan,yes,1,,no
+22,picked as strange at first look,Peyton-871,hook,s,yes,1,,no,hook,bow,yes,1,,no
+23,not picked: never seen before,,s,chain,no,1,Z,no,normal,s,no,1,,no
+24,picked as strange at first look,Peyton-1043,hook,bow,yes,1,,no,hook,bow,yes,1,,no
+25,picked as strange at first look,Peyton-1095,hook,bow,no,1,,no,hook,bow,yes,1,,no
+26,picked as strange at first look,Peyton-671,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+27,ring from Paper II,,hook,normal,no,1,,yes,hook,ring,no,1,,yes
+28,not picked: looked at and passed over,,loop,ring,yes,1,,no,loop,ring,yes,1,,no
+29,picked as strange at first look,Peyton-763,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+30,picked as strange at first look,,s,normal,no,2,S,no,normal,hook,no,2,,no
+31,picked as strange at first look,Peyton-953,loop,bow,no,1,,no,hook,loop,no,1,,no
+32,picked as strange at first look,Peyton-870,hook,s,no,2,,no,hook,chain,no,2,,no
+33,picked as strange at first look,Peyton-1041,other,fan,no,2,,no,other,fan,no,2,,no
+34,picked as strange at first look,Peyton-657,hook,s,yes,1,,no,hook,bow,yes,1,,no
+35,picked as strange at first look,Peyton-809,hook,bow,yes,2,,no,hook,bow,yes,1,,no
+36,picked as strange at first look,Peyton-1005,hook,s,no,1,,no,hook,normal,no,1,,no
+37,picked as strange at first look,Peyton-662,hook,s,no,1,,no,s,hook,no,2,Z,no
+38,picked as strange at first look,Peyton-934,loop,s,no,1,,no,hook,loop,no,1,,no
+39,picked as strange at first look,Peyton-702,corner,hook,yes,2,,no,corner,chain,no,2,,no
+40,picked as strange at first look,,normal,other,yes,0,,no,normal,other,yes,0,,no
+41,picked as strange at first look,Peyton-862,loop,hook,no,1,,no,loop,hook,yes,1,,no
+42,picked as strange at first look,Peyton-743,bow,hook,yes,1,,no,bow,hook,yes,1,,no
+43,picked as strange at first look,Peyton-976,hook,corner,yes,1,,no,hook,bow,yes,1,,no
+44,picked as strange at first look,Peyton-649,s,hook,yes,2,Z,no,s,hook,yes,2,Z,no
+45,picked as strange at first look,Peyton-1081,hook,bow,yes,0,,no,hook,corner,no,0,,no
+46,picked as strange at first look,Peyton-681,loop,other,no,1,,no,other,fan,no,2,,no
+47,picked as strange at first look,Peyton-805,bow,hook,no,2,,no,hook,bow,no,2,,no
+48,not picked: never seen before,,hook,s,no,2,,no,corner,other,no,2,,no
+49,picked as strange at first look,Peyton-813,other,chain,no,3,,no,other,s,no,3,,no
+50,picked as strange at first look,Peyton-842,loop,hook,no,2,,no,other,corner,no,2,,no
+51,picked as strange at first look,Peyton-792,s,hook,no,1,Z,no,hook,s,no,1,,no
+52,picked as strange at first look,Peyton-737,corner,other,no,2,,no,corner,other,no,2,,no
+53,picked as strange at first look,,other,bow,no,2,,yes,normal,bow,no,2,,yes
+54,picked as strange at first look,Peyton-1006,corner,hook,yes,1,,no,corner,hook,yes,1,,no
+55,not picked: looked at and passed over,,bow,hook,no,1,,no,hook,fan,yes,1,,no
+56,picked as strange at first look,Peyton-1092,loop,hook,no,1,,no,loop,fan,no,1,,no
+57,picked as strange at first look,Peyton-752,bow,hook,no,1,,no,hook,loop,yes,1,,no
+58,picked as strange at first look,Peyton-926,corner,hook,no,2,,no,corner,hook,yes,1,,no
+59,picked as strange at first look,Peyton-1024,hook,s,yes,2,,no,hook,s,yes,1,,no
+60,picked as strange at first look,Peyton-840,hook,other,no,1,,no,hook,bow,no,1,,no
+61,picked as strange at first look,Peyton-686,corner,fan,no,1,,no,corner,fan,yes,1,,no
+62,picked as strange at first look,Peyton-753,s,normal,no,1,Z,no,s,normal,no,1,Z,no
+63,picked as strange at first look,Peyton-1086,hook,,yes,1,,no,hook,,yes,1,,no
+64,picked as strange at first look,Peyton-960,hook,loop,yes,1,,no,hook,bow,no,1,,yes
+65,picked as strange at first look,Peyton-967,hook,,yes,1,,no,hook,,yes,1,,no
+66,picked as strange at first look,Peyton-861,other,chain,no,2,,no,chain,s,yes,2,,no
+67,picked as strange at first look,Peyton-659,s,loop,no,2,Z,no,s,loop,yes,2,Z,no
+68,ring from Paper II,,ring,loop,no,1,,no,ring,loop,yes,2,,no
+69,picked as strange at first look,Peyton-1001,hook,loop,yes,1,,no,hook,bow,yes,1,,no
+70,picked as strange at first look,Peyton-695,s,normal,no,2,Z,no,s,normal,no,2,Z,no
+71,picked as strange at first look,Peyton-684,fan,other,yes,2,,no,fan,other,no,2,,no
+72,not picked: looked at and passed over,,hook,s,no,1,,no,hook,corner,no,1,,no
+73,picked as strange at first look,Peyton-682,loop,chain,no,3,,no,other,loop,no,3,,no
+74,picked as strange at first look,Peyton-1007,s,hook,no,1,S,yes,s,hook,yes,1,S,no
+75,picked as strange at first look,Peyton-938,corner,fan,no,1,,no,corner,fan,yes,1,,no
+76,picked as strange at first look,Peyton-1115,hook,other,no,1,,no,hook,normal,no,1,,no
+77,ring from Paper II,,normal,ring,yes,1,,no,normal,ring,no,1,,no
+78,picked as strange at first look,Peyton-741,corner,other,no,2,,no,other,corner,no,2,,no
+79,picked as strange at first look,Peyton-1128,hook,s,no,2,,no,hook,s,no,2,,no
+80,picked as strange at first look,Peyton-835,s,loop,no,1,Z,no,loop,hook,yes,1,,no
+81,picked as strange at first look,Peyton-664,bow,loop,no,1,,no,fan,other,no,2,,no
+82,picked as strange at first look,Peyton-891,corner,chain,no,2,,no,corner,fan,no,2,,no
+83,picked as strange at first look,Peyton-1009,hook,loop,yes,2,,no,hook,s,yes,1,,no
+84,picked as strange at first look,Peyton-889,hook,loop,no,2,,no,loop,hook,no,2,,no
+85,picked as strange at first look,Peyton-769,hook,corner,no,1,,no,hook,s,yes,2,,no
+86,picked as strange at first look,Peyton-643,hook,fan,yes,1,,no,hook,fan,yes,1,,no
+87,picked as strange at first look,Peyton-1139,corner,hook,no,2,,no,corner,fan,no,2,,no
+88,picked as strange at first look,Peyton-704,hook,s,no,2,,no,hook,s,no,2,,no
+89,picked as strange at first look,Peyton-941,other,corner,no,2,,no,other,hook,no,2,,no
+90,picked as strange at first look,Peyton-1068,s,corner,no,2,Z,no,s,corner,no,2,Z,no
+91,not picked: looked at and passed over,,hook,s,yes,2,,no,hook,s,yes,2,,no
+92,not picked: looked at and passed over,,hook,bow,no,1,,no,hook,fan,no,1,,no
+93,picked as strange at first look,,s,other,no,2,S,no,s,hook,yes,2,S,no
+94,picked as strange at first look,Peyton-882,hook,loop,no,2,,no,hook,loop,yes,2,,no
+95,picked as strange at first look,Peyton-864,hook,other,no,0,,no,hook,bow,no,0,,no
+96,picked as strange at first look,Peyton-830,loop,corner,no,1,,no,loop,corner,no,1,,no
+97,ring from Paper II,,normal,ring,yes,1,,no,ring,normal,no,1,,no
+98,picked as strange at first look,Peyton-881,loop,ring,no,1,,no,loop,ring,no,1,,no
+99,picked as strange at first look,,normal,other,no,1,,no,normal,other,no,1,,no
+100,picked as strange at first look,Peyton-1015,hook,s,no,2,,no,hook,s,yes,2,,no
+101,picked as strange at first look,,normal,other,no,2,,no,normal,other,no,2,,no
+102,picked as strange at first look,,fan,s,no,1,,no,normal,fan,no,1,,no
+103,ring from Paper II,,s,loop,yes,2,Z,no,s,loop,yes,2,Z,no
+104,not picked: never seen before,,normal,other,no,2,,no,normal,chain,no,2,,no
+105,picked as strange at first look,Peyton-832,hook,s,no,1,,no,hook,s,no,1,,no
+106,picked as strange at first look,Peyton-1132,s,hook,yes,2,S,no,hook,s,yes,2,,no
+107,picked as strange at first look,Peyton-1056,bow,hook,yes,1,,no,hook,bow,yes,1,,no
+108,picked as strange at first look,Peyton-1107,hook,loop,no,2,,no,hook,loop,yes,1,,no
+109,picked as strange at first look,Peyton-1044,hook,s,no,1,,no,hook,,yes,1,,no
+110,picked as strange at first look,,normal,ring,yes,1,,no,normal,ring,no,1,,no
+111,picked as strange at first look,Peyton-916,chain,other,no,3,,yes,chain,normal,no,3,,yes
+112,picked as strange at first look,Peyton-1048,hook,fan,no,1,,no,hook,loop,no,1,,no
+113,picked as strange at first look,Peyton-810,fan,other,no,1,,no,fan,other,no,1,,no
+114,picked as strange at first look,Peyton-683,s,bow,no,1,S,no,s,hook,no,1,S,no
+115,picked as strange at first look,Peyton-927,hook,s,yes,1,,no,hook,s,yes,1,,no
+116,picked as strange at first look,Peyton-724,hook,loop,yes,1,,no,hook,,yes,1,,no
+117,ring from Paper II,,loop,ring,no,1,,no,normal,loop,no,1,,no
+118,picked as strange at first look,Peyton-1032,hook,loop,yes,1,,no,hook,bow,yes,1,,no
+119,picked as strange at first look,Peyton-800,bow,fan,no,1,,no,bow,fan,yes,1,,no
+120,picked as strange at first look,Peyton-765,s,normal,yes,1,S,no,s,normal,yes,1,S,no
+121,picked as strange at first look,Peyton-932,hook,bow,no,1,,no,hook,bow,no,1,,no
+122,picked as strange at first look,Peyton-661,s,other,no,2,S,no,s,other,no,2,S,no
+123,picked as strange at first look,Peyton-815,s,hook,yes,1,S,no,s,hook,yes,2,S,no
+124,picked as strange at first look,Peyton-1098,s,hook,yes,2,Z,no,s,hook,yes,2,Z,no
+125,ring from Paper II,,ring,hook,no,1,,no,ring,hook,no,1,,no
+126,not picked: never seen before,,hook,fan,no,1,,no,hook,fan,no,1,,no
+127,picked as strange at first look,Peyton-966,hook,bow,yes,1,,no,hook,loop,yes,1,,no
+128,picked as strange at first look,,bow,normal,no,1,,no,normal,bow,no,1,,no
+129,picked as strange at first look,Peyton-1097,fan,other,no,1,,no,other,hook,no,1,,no
+130,picked as strange at first look,Peyton-1100,hook,s,yes,2,,no,hook,s,yes,2,,no
+131,picked as strange at first look,Peyton-879,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+132,picked as strange at first look,Peyton-821,hook,s,no,2,,no,loop,fan,no,2,,no
+133,picked as strange at first look,Peyton-1020,fan,corner,no,2,,no,fan,corner,no,1,,no
+134,picked as strange at first look,Peyton-747,s,hook,yes,2,Z,no,s,other,no,2,S,no
+135,picked as strange at first look,Peyton-1012,hook,s,no,1,,no,hook,s,yes,1,,no
+136,picked as strange at first look,,normal,other,no,2,,no,other,normal,no,2,,no
+137,picked as strange at first look,Peyton-1138,corner,fan,no,2,,no,fan,corner,no,2,,no
+138,not picked: looked at and passed over,,ring,normal,no,1,,yes,ring,bow,no,1,,yes
+139,picked as strange at first look,Peyton-822,chain,normal,no,2,,no,chain,s,no,2,,no
+140,picked as strange at first look,Peyton-740,corner,hook,yes,1,,no,corner,,yes,2,,no
+141,ring from Paper II,,loop,hook,no,1,,no,hook,loop,no,1,,no
+142,picked as strange at first look,Peyton-700,s,,yes,1,S,no,s,hook,yes,1,S,no
+143,picked as strange at first look,Peyton-900,hook,chain,no,3,,no,hook,chain,yes,2,,no
+144,picked as strange at first look,Peyton-716,chain,normal,yes,2,,no,chain,normal,no,2,,no
+145,picked as strange at first look,,normal,,yes,2,,no,normal,,no,2,,no
+146,picked as strange at first look,,normal,other,no,1,,no,normal,,yes,0,,no
+147,picked as strange at first look,Peyton-798,hook,s,no,1,,no,hook,loop,no,1,,no
+148,ring from Paper II,,ring,loop,no,2,,no,hook,ring,no,2,,no
+149,picked as strange at first look,Peyton-898,hook,bow,no,2,,no,hook,bow,yes,1,,no
+150,picked as strange at first look,,ring,other,no,2,,yes,ring,hook,no,2,,yes
+151,picked as strange at first look,Peyton-903,hook,s,no,1,,no,s,hook,no,1,Z,no
+152,picked as strange at first look,Peyton-872,other,corner,no,1,,no,corner,loop,no,1,,no
+153,not picked: looked at and passed over,,hook,bow,no,2,,no,hook,s,yes,2,,no
+154,not picked: looked at and passed over,,chain,,yes,3,,no,chain,s,yes,3,,no
+155,picked as strange at first look,Peyton-1026,hook,other,no,2,,no,hook,other,yes,2,,no
+156,picked as strange at first look,Peyton-877,hook,s,no,2,,no,hook,s,yes,2,,no
+157,picked as strange at first look,,ring,normal,no,1,,yes,ring,normal,no,1,,yes
+158,picked as strange at first look,Peyton-885,s,hook,yes,1,Z,no,s,hook,yes,1,Z,no
+159,picked as strange at first look,Peyton-692,hook,bow,no,1,,no,hook,bow,yes,1,,no
+160,picked as strange at first look,Peyton-856,hook,bow,yes,1,,no,hook,bow,yes,1,,no
+161,not picked: never seen before,,corner,hook,no,1,,no,corner,hook,no,2,,no
+162,picked as strange at first look,Peyton-1089,other,ring,no,2,,no,hook,loop,no,2,,no
+163,picked as strange at first look,Peyton-988,s,,yes,1,S,no,s,hook,yes,1,S,no
+164,not picked: never seen before,,corner,hook,yes,1,,no,corner,normal,no,2,,no
+165,picked as strange at first look,Peyton-827,s,,yes,1,Z,no,s,hook,yes,1,Z,no
+166,picked as strange at first look,,ring,hook,no,0,,no,ring,hook,no,0,,no
+167,picked as strange at first look,Peyton-989,bow,hook,no,2,,no,bow,hook,yes,2,,no
+168,picked as strange at first look,Peyton-1140,corner,fan,yes,2,,no,corner,fan,no,2,,no
+169,picked as strange at first look,Peyton-1049,hook,s,no,1,,no,hook,s,yes,2,,no
+170,picked as strange at first look,Peyton-689,hook,corner,no,2,,no,hook,corner,yes,2,,no
+171,picked as strange at first look,Peyton-1099,loop,hook,no,2,,no,hook,loop,yes,1,,no
+172,picked as strange at first look,Peyton-1143,hook,s,yes,1,,no,hook,,yes,1,,no
+173,picked as strange at first look,Peyton-1016,hook,other,no,2,,no,hook,chain,no,2,,no
+174,picked as strange at first look,Peyton-713,s,chain,no,2,S,no,s,chain,no,2,S,no
+175,picked as strange at first look,Peyton-644,other,bow,no,2,,no,other,bow,no,1,,no
+176,picked as strange at first look,Peyton-825,bow,hook,no,2,,no,hook,bow,no,0,,no
+177,picked as strange at first look,,normal,,yes,0,,no,normal,,yes,0,,no
+178,picked as strange at first look,Peyton-663,hook,s,yes,2,,no,hook,s,yes,2,,no
+179,picked as strange at first look,Peyton-814,s,loop,no,0,Z,no,s,chain,no,0,Z,no
+180,picked as strange at first look,Peyton-803,hook,s,yes,1,,no,hook,s,yes,1,,no
+181,picked as strange at first look,Peyton-851,fan,loop,yes,1,,no,loop,fan,no,1,,no
+182,picked as strange at first look,Peyton-1083,s,hook,yes,1,S,no,s,hook,yes,1,S,no
+183,picked as strange at first look,Peyton-1080,hook,s,yes,2,,no,hook,s,yes,2,,no
+184,picked as strange at first look,Peyton-706,loop,ring,yes,1,,no,loop,hook,yes,1,,no
+185,picked as strange at first look,Peyton-1058,corner,fan,no,1,,no,fan,corner,yes,1,,no
+186,picked as strange at first look,Peyton-799,chain,other,no,3,,no,chain,corner,no,3,,no
+187,picked as strange at first look,,normal,other,no,2,,no,normal,hook,no,2,,no
+188,picked as strange at first look,Peyton-734,corner,hook,yes,1,,no,corner,hook,yes,1,,no
+189,picked as strange at first look,Peyton-933,s,hook,yes,1,S,no,s,hook,yes,1,S,no
+190,picked as strange at first look,Peyton-923,loop,hook,no,1,,no,loop,hook,no,1,,no
+191,picked as strange at first look,Peyton-892,s,hook,yes,2,S,no,s,hook,yes,2,S,no
+192,picked as strange at first look,Peyton-1079,hook,other,no,0,,no,hook,other,yes,0,,no
+193,picked as strange at first look,Peyton-1122,loop,corner,no,1,,no,other,corner,no,2,,no
+194,picked as strange at first look,Peyton-726,s,hook,no,1,S,no,s,hook,yes,1,S,no
+195,not picked: never seen before,,hook,other,no,2,,no,hook,s,yes,2,,no
+196,ring from Paper II,,loop,fan,yes,1,,no,loop,fan,yes,1,,no
+197,picked as strange at first look,Peyton-925,other,hook,no,1,,no,other,s,no,1,,no
+198,picked as strange at first look,Peyton-790,bow,hook,no,1,,no,hook,bow,yes,1,,no
+199,picked as strange at first look,Peyton-676,hook,loop,no,2,,no,hook,loop,no,1,,no
+200,picked as strange at first look,Peyton-850,s,hook,no,1,S,no,s,hook,yes,1,S,no
+201,picked as strange at first look,Peyton-1074,hook,s,yes,2,,no,hook,s,yes,2,,no
+202,picked as strange at first look,Peyton-909,s,bow,no,1,S,no,s,bow,yes,1,S,no
+203,picked as strange at first look,Peyton-1137,hook,s,no,2,,no,hook,s,yes,2,,no
+204,ring from Paper II,,loop,fan,no,1,,no,loop,ring,no,1,,no
+205,picked as strange at first look,Peyton-1064,hook,bow,no,1,,no,hook,bow,yes,1,,no
+206,picked as strange at first look,Peyton-785,hook,loop,no,2,,no,hook,loop,no,2,,no
+207,picked as strange at first look,Peyton-884,hook,s,no,2,,no,hook,s,yes,2,,no
+208,picked as strange at first look,Peyton-904,fan,other,yes,1,,no,fan,normal,no,1,,no
+209,picked as strange at first look,,ring,loop,yes,2,,no,ring,loop,yes,2,,no
+210,picked as strange at first look,Peyton-1110,s,normal,no,1,S,no,s,normal,no,1,S,no
+211,picked as strange at first look,Peyton-954,hook,bow,no,1,,no,hook,normal,yes,1,,no
+212,picked as strange at first look,Peyton-918,hook,loop,no,1,,no,hook,chain,yes,1,,no
+213,picked as strange at first look,Peyton-1035,hook,bow,no,1,,no,hook,bow,no,1,,no
+214,picked as strange at first look,Peyton-994,corner,hook,no,2,,no,corner,hook,no,2,,no
+215,picked as strange at first look,,other,ring,no,1,,no,normal,other,no,1,,no
+216,picked as strange at first look,Peyton-907,s,,yes,2,S,no,s,loop,yes,2,S,no
+217,picked as strange at first look,,normal,other,yes,0,,no,normal,,yes,0,,no
+218,picked as strange at first look,Peyton-1004,hook,corner,no,1,,no,corner,bow,no,0,,no
+219,picked as strange at first look,Peyton-1003,s,bow,no,1,S,no,hook,bow,no,1,,no
+220,picked as strange at first look,Peyton-985,fan,normal,no,1,,no,fan,normal,yes,1,,no
+221,picked as strange at first look,Peyton-1028,hook,s,yes,1,,no,s,hook,yes,2,S,no
+222,picked as strange at first look,Peyton-948,s,normal,yes,1,Z,no,s,hook,yes,1,Z,no
+223,picked as strange at first look,Peyton-782,chain,hook,no,3,,no,chain,hook,no,3,,no
+224,picked as strange at first look,Peyton-876,other,normal,no,0,,no,other,normal,no,0,,no
+225,picked as strange at first look,Peyton-811,hook,other,yes,1,,no,hook,,yes,1,,no
+226,picked as strange at first look,Peyton-990,hook,bow,no,1,,no,hook,bow,yes,1,,no
+227,picked as strange at first look,Peyton-1065,hook,other,no,2,,no,hook,other,yes,2,,no
+228,picked as strange at first look,Peyton-995,hook,bow,yes,1,,no,hook,corner,yes,1,,no
+229,picked as strange at first look,Peyton-1103,s,chain,no,3,Z,no,s,chain,yes,3,Z,no
+230,ring from Paper II,,normal,ring,yes,1,,no,normal,ring,yes,1,,no
+231,picked as strange at first look,,normal,other,no,2,,no,normal,corner,no,2,,no
+232,picked as strange at first look,Peyton-1033,corner,hook,yes,1,,no,corner,hook,yes,1,,no
+233,picked as strange at first look,Peyton-647,bow,other,no,2,,no,chain,bow,no,3,,no
+234,picked as strange at first look,Peyton-678,s,,yes,2,S,no,s,chain,yes,2,S,no
+235,picked as strange at first look,Peyton-823,hook,bow,no,2,,no,hook,fan,no,2,,no
+236,picked as strange at first look,Peyton-1085,s,,yes,2,S,no,s,hook,yes,2,S,no
+237,picked as strange at first look,Peyton-1042,corner,other,no,1,,no,corner,hook,yes,1,,no
+238,picked as strange at first look,Peyton-979,hook,loop,no,1,,no,hook,loop,yes,1,,no
+239,picked as strange at first look,Peyton-831,hook,corner,no,2,,no,hook,s,yes,2,,no
+240,picked as strange at first look,Peyton-1108,hook,s,yes,1,,no,hook,s,yes,1,,no
+241,ring from Paper II,,ring,normal,no,1,,yes,normal,ring,no,1,,yes
+242,picked as strange at first look,Peyton-729,hook,s,no,2,,no,hook,s,yes,2,,no
+243,picked as strange at first look,Peyton-836,hook,other,no,2,,no,hook,fan,yes,2,,no
+244,picked as strange at first look,Peyton-773,s,hook,no,1,S,no,s,hook,no,1,S,no
+245,picked as strange at first look,Peyton-655,corner,other,no,1,,no,corner,other,no,1,,no
+246,picked as strange at first look,Peyton-841,hook,chain,yes,2,,no,hook,chain,yes,2,,no
+247,not picked: never seen before,,hook,other,no,2,,no,hook,corner,no,2,,no
+248,picked as strange at first look,Peyton-878,hook,corner,no,2,,no,hook,loop,yes,2,,no
+249,not picked: looked at and passed over,,bow,hook,no,1,,no,s,hook,yes,1,Z,no
+250,picked as strange at first look,Peyton-1047,s,hook,no,1,S,no,s,hook,no,1,S,no
+251,not picked: looked at and passed over,,s,chain,yes,2,Z,no,s,hook,yes,2,Z,no
+252,not picked: looked at and passed over,,hook,s,yes,1,,no,hook,s,yes,1,,no
+253,picked as strange at first look,Peyton-807,other,hook,no,2,,no,other,hook,no,2,,no
+254,picked as strange at first look,,normal,hook,no,1,,no,fan,normal,no,1,,no
+255,not picked: never seen before,,hook,s,yes,2,,no,hook,s,yes,2,,no
+256,picked as strange at first look,Peyton-982,other,normal,no,2,,no,other,normal,no,2,,no
+257,picked as strange at first look,Peyton-808,hook,s,yes,1,,no,hook,s,yes,1,,no
+258,picked as strange at first look,Peyton-915,bow,fan,no,1,,no,bow,fan,yes,1,,no
+259,picked as strange at first look,Peyton-1025,hook,corner,no,1,,no,hook,corner,yes,0,,no
+260,ring from Paper II,,loop,ring,no,1,,no,hook,ring,no,1,,no
+261,not picked: looked at and passed over,,loop,hook,yes,1,,no,loop,hook,yes,1,,no
+262,picked as strange at first look,Peyton-846,hook,other,no,2,,no,hook,loop,no,2,,no
+263,picked as strange at first look,Peyton-690,hook,bow,yes,2,,no,hook,chain,yes,1,,no
+264,picked as strange at first look,Peyton-1045,loop,other,no,1,,no,loop,s,no,1,,no
+265,picked as strange at first look,Peyton-703,fan,hook,yes,2,,no,fan,hook,no,2,,no
+266,picked as strange at first look,Peyton-1088,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+267,picked as strange at first look,Peyton-1121,s,normal,no,1,S,no,s,normal,no,1,S,no
+268,picked as strange at first look,,normal,chain,no,2,,no,normal,,yes,2,,no
+269,picked as strange at first look,Peyton-736,bow,hook,yes,1,,no,bow,hook,yes,1,,no
+270,picked as strange at first look,Peyton-940,other,hook,no,2,,no,other,chain,no,2,,no
+271,not picked: looked at and passed over,,hook,s,no,1,,no,hook,fan,yes,1,,no
+272,picked as strange at first look,Peyton-829,loop,other,no,2,,no,other,loop,no,2,,no
+273,not picked: never seen before,,normal,corner,no,2,,no,normal,corner,no,1,,no
+274,picked as strange at first look,Peyton-652,s,corner,yes,1,S,no,s,corner,yes,1,S,no
+275,picked as strange at first look,Peyton-886,hook,fan,yes,1,,no,hook,fan,yes,1,,no
+276,picked as strange at first look,Peyton-893,s,,yes,1,Z,no,s,hook,yes,2,Z,no
+277,ring from Paper II,,normal,,yes,0,,no,normal,,yes,0,,no
+278,picked as strange at first look,Peyton-972,s,hook,no,1,S,no,hook,loop,yes,1,,no
+279,picked as strange at first look,Peyton-772,hook,s,yes,2,,no,hook,s,yes,2,,no
+280,picked as strange at first look,Peyton-708,hook,chain,no,2,,no,hook,s,yes,2,,no
+281,picked as strange at first look,Peyton-874,hook,s,no,1,,no,hook,normal,no,1,,no
+282,picked as strange at first look,,normal,fan,no,1,,no,normal,fan,no,1,,no
+283,picked as strange at first look,Peyton-1120,hook,s,yes,1,,no,hook,,yes,1,,no
+284,picked as strange at first look,Peyton-1147,hook,other,no,1,,no,hook,loop,no,0,,no
+285,picked as strange at first look,Peyton-935,s,hook,yes,1,S,no,s,hook,yes,1,S,no
+286,picked as strange at first look,Peyton-1023,s,hook,yes,1,S,no,s,hook,yes,1,S,no
+287,picked as strange at first look,Peyton-1017,hook,s,yes,1,,no,hook,s,yes,1,,no
+288,picked as strange at first look,Peyton-1102,hook,s,yes,1,,no,hook,s,yes,1,,no
+289,not picked: never seen before,,normal,bow,no,1,,no,normal,chain,yes,1,,no
+290,picked as strange at first look,Peyton-951,hook,bow,yes,1,,no,hook,bow,yes,1,,no
+291,picked as strange at first look,Peyton-761,fan,s,no,2,,no,hook,fan,no,2,,no
+292,picked as strange at first look,Peyton-928,hook,fan,no,1,,no,hook,fan,no,1,,no
+293,not picked: never seen before,,hook,chain,yes,2,,no,hook,s,yes,2,,no
+294,picked as strange at first look,Peyton-987,hook,s,no,2,,no,hook,s,yes,2,,no
+295,picked as strange at first look,Peyton-1135,hook,loop,no,2,,no,hook,loop,yes,2,,no
+296,picked as strange at first look,Peyton-867,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+297,picked as strange at first look,Peyton-924,other,chain,no,3,,no,chain,hook,no,3,,no
+298,picked as strange at first look,Peyton-668,bow,hook,no,1,,no,hook,bow,no,1,,no
+299,picked as strange at first look,Peyton-696,hook,bow,yes,1,,no,hook,bow,yes,1,,no
+300,picked as strange at first look,Peyton-1125,s,hook,yes,2,Z,no,s,corner,yes,2,Z,no
+301,picked as strange at first look,,normal,ring,yes,1,,no,normal,hook,yes,1,,no
+302,picked as strange at first look,Peyton-921,hook,s,yes,1,,no,hook,normal,yes,1,,no
+303,picked as strange at first look,Peyton-959,hook,s,yes,1,,no,hook,normal,yes,1,,no
+304,picked as strange at first look,Peyton-687,other,bow,no,2,,no,other,corner,no,2,,no
+305,picked as strange at first look,Peyton-1109,other,corner,no,2,,no,other,corner,no,2,,no
+306,picked as strange at first look,Peyton-806,hook,bow,yes,2,,no,hook,bow,yes,2,,no
+307,picked as strange at first look,Peyton-796,hook,corner,no,1,,no,hook,corner,no,1,,no
+308,not picked: looked at and passed over,,normal,other,yes,1,,no,normal,bow,no,1,,no
+309,picked as strange at first look,Peyton-710,corner,s,no,2,,no,corner,hook,yes,2,,no
+310,picked as strange at first look,Peyton-833,hook,bow,yes,1,,no,hook,bow,yes,1,,no
+311,picked as strange at first look,Peyton-717,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+312,not picked: never seen before,,normal,other,no,0,,no,normal,other,no,0,,no
+313,picked as strange at first look,Peyton-899,hook,fan,no,1,,no,hook,fan,yes,1,,no
+314,not picked: never seen before,,other,hook,no,1,,no,other,hook,no,1,,no
+315,picked as strange at first look,Peyton-739,s,corner,yes,2,S,no,s,corner,yes,2,S,no
+316,not picked: looked at and passed over,,corner,other,no,1,,no,corner,hook,no,1,,no
+317,not picked: never seen before,,fan,hook,yes,1,,no,fan,hook,yes,1,,no
+318,picked as strange at first look,Peyton-978,other,corner,no,0,,no,other,fan,no,0,,no
+319,picked as strange at first look,Peyton-908,loop,ring,yes,1,,no,loop,ring,yes,1,,no
+320,picked as strange at first look,Peyton-1136,hook,s,no,2,,no,hook,s,yes,2,,no
+321,picked as strange at first look,Peyton-986,other,bow,no,0,,no,bow,fan,no,0,,no
+322,picked as strange at first look,Peyton-824,corner,,yes,1,,no,corner,,yes,1,,no
+323,picked as strange at first look,Peyton-1022,hook,s,yes,1,,no,hook,bow,yes,1,,no
+324,picked as strange at first look,Peyton-1133,s,hook,yes,2,Z,no,s,hook,no,2,Z,no
+325,picked as strange at first look,Peyton-780,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+326,picked as strange at first look,Peyton-721,s,hook,no,2,Z,no,s,hook,no,3,Z,no
+327,picked as strange at first look,Peyton-711,hook,s,yes,2,,no,hook,s,yes,1,,no
+328,picked as strange at first look,,ring,other,no,1,,yes,ring,other,no,1,,yes
+329,picked as strange at first look,Peyton-1129,hook,s,yes,1,,no,hook,s,yes,1,,no
+330,ring from Paper II,,normal,,yes,1,,no,normal,,yes,1,,no
+331,picked as strange at first look,Peyton-1111,fan,loop,yes,1,,no,fan,loop,yes,1,,no
+332,picked as strange at first look,Peyton-801,loop,hook,no,2,,no,hook,normal,no,1,,no
+333,ring from Paper II,,loop,fan,no,1,,no,loop,fan,no,1,,no
+334,picked as strange at first look,Peyton-767,bow,,yes,1,,no,bow,hook,yes,0,,no
+335,picked as strange at first look,Peyton-1117,loop,bow,no,1,,no,loop,fan,no,2,,no
+336,picked as strange at first look,Peyton-1093,other,corner,no,2,,no,bow,other,no,2,,no
+337,picked as strange at first look,Peyton-735,fan,bow,no,1,,no,fan,other,no,1,,no
+338,not picked: never seen before,,s,hook,yes,1,S,no,s,,yes,1,S,no
+339,picked as strange at first look,Peyton-1051,hook,s,yes,2,,no,hook,s,yes,2,,no
+340,picked as strange at first look,Peyton-981,corner,fan,no,1,,no,corner,hook,no,1,,no
+341,picked as strange at first look,Peyton-818,other,hook,no,1,,no,hook,s,no,1,,no
+342,picked as strange at first look,Peyton-917,bow,hook,yes,1,,no,hook,bow,yes,1,,no
+343,picked as strange at first look,Peyton-1114,bow,other,no,2,,yes,bow,hook,yes,2,,yes
+344,picked as strange at first look,Peyton-828,hook,s,yes,2,,no,hook,chain,yes,2,,no
+345,picked as strange at first look,Peyton-942,other,fan,no,2,,no,other,corner,no,2,,no
+346,picked as strange at first look,Peyton-887,s,hook,yes,2,S,no,s,hook,yes,2,S,no
+347,picked as strange at first look,Peyton-980,s,hook,yes,2,S,no,s,hook,yes,2,S,no
+348,picked as strange at first look,Peyton-654,hook,loop,no,2,,no,hook,corner,no,2,,no
+349,picked as strange at first look,Peyton-1116,s,hook,yes,2,Z,no,s,hook,no,2,Z,no
+350,picked as strange at first look,Peyton-963,s,,yes,2,Z,no,s,hook,yes,2,Z,no
+351,picked as strange at first look,Peyton-1063,bow,hook,no,0,,no,bow,hook,yes,0,,no
+352,picked as strange at first look,Peyton-789,hook,bow,yes,2,,no,hook,s,no,2,,no
+353,picked as strange at first look,,normal,other,no,3,,no,normal,chain,no,3,,no
+354,picked as strange at first look,Peyton-1146,other,hook,no,0,,no,other,bow,no,0,,no
+355,picked as strange at first look,Peyton-738,hook,s,yes,1,,no,hook,s,yes,2,,no
+356,picked as strange at first look,Peyton-777,corner,bow,no,2,,no,corner,hook,yes,2,,no
+357,picked as strange at first look,Peyton-975,corner,other,no,1,,no,corner,other,no,1,,no
+358,picked as strange at first look,Peyton-787,corner,hook,yes,1,,no,corner,hook,yes,1,,no
+359,picked as strange at first look,Peyton-709,s,hook,yes,1,Z,no,s,hook,yes,1,Z,no
+360,picked as strange at first look,,normal,ring,no,1,,no,normal,ring,no,1,,no
+361,picked as strange at first look,Peyton-896,fan,other,no,1,,no,fan,other,no,1,,no
+362,picked as strange at first look,Peyton-812,other,s,no,2,,no,other,normal,no,2,,no
+363,ring from Paper II,,ring,normal,no,1,,no,ring,normal,no,1,,no
+364,picked as strange at first look,Peyton-902,corner,other,yes,1,,no,corner,chain,yes,1,,no
+365,picked as strange at first look,Peyton-691,corner,loop,no,1,,no,corner,fan,yes,1,,no
+366,picked as strange at first look,Peyton-665,hook,loop,yes,1,,no,hook,other,no,1,,yes
+367,picked as strange at first look,Peyton-791,other,fan,no,2,,no,fan,other,no,1,,no
+368,picked as strange at first look,,normal,other,no,1,,no,normal,other,no,1,,no
+369,picked as strange at first look,Peyton-768,hook,other,no,2,,no,hook,loop,yes,2,,no
+370,picked as strange at first look,Peyton-745,other,hook,no,2,,no,hook,fan,no,1,,no
+371,picked as strange at first look,Peyton-894,hook,bow,no,2,,no,hook,bow,yes,2,,no
+372,picked as strange at first look,Peyton-983,corner,hook,no,2,,no,corner,hook,no,2,,no
+373,picked as strange at first look,Peyton-766,loop,chain,no,3,,no,loop,ring,no,3,,yes
+374,picked as strange at first look,Peyton-930,hook,s,yes,2,,no,hook,s,yes,2,,no
+375,not picked: looked at and passed over,,other,chain,no,2,,no,hook,normal,no,2,,no
+376,picked as strange at first look,Peyton-1075,bow,hook,no,1,,no,bow,hook,yes,0,,no
+377,picked as strange at first look,Peyton-1013,loop,normal,no,2,,no,other,loop,no,2,,no
+378,picked as strange at first look,Peyton-974,loop,hook,yes,1,,no,loop,hook,yes,1,,no
+379,picked as strange at first look,Peyton-883,s,hook,no,2,S,no,s,hook,no,2,S,no
+380,picked as strange at first look,Peyton-1084,corner,hook,no,1,,no,hook,corner,no,1,,no
+381,picked as strange at first look,Peyton-786,hook,bow,yes,1,,no,hook,corner,yes,1,,no
+382,picked as strange at first look,Peyton-863,hook,loop,no,1,,no,loop,hook,yes,1,,no
+383,picked as strange at first look,Peyton-712,corner,chain,no,2,,no,corner,chain,yes,2,,no
+384,picked as strange at first look,Peyton-674,hook,loop,no,2,,no,hook,ring,no,2,,no
+385,picked as strange at first look,Peyton-852,corner,hook,no,2,,no,hook,corner,yes,1,,no
+386,picked as strange at first look,Peyton-971,other,fan,no,2,,no,other,fan,no,2,,no
+387,picked as strange at first look,Peyton-854,s,hook,yes,2,Z,no,s,hook,yes,2,Z,no
+388,picked as strange at first look,Peyton-1055,s,,yes,2,S,no,s,loop,yes,2,S,no
+389,picked as strange at first look,Peyton-1134,loop,hook,no,2,,no,loop,hook,yes,2,,no
+390,picked as strange at first look,Peyton-1027,hook,corner,yes,1,,no,hook,corner,yes,1,,no
+391,ring from Paper II,,ring,normal,no,2,,no,normal,ring,no,1,,no
+392,picked as strange at first look,Peyton-733,hook,s,yes,2,,no,s,hook,no,2,Z,no
+393,not picked: never seen before,,other,hook,no,2,,no,other,normal,no,1,,no
+394,picked as strange at first look,Peyton-999,hook,corner,yes,1,,no,hook,s,yes,1,,no
+395,picked as strange at first look,Peyton-845,hook,loop,yes,2,,no,hook,corner,yes,2,,no
+396,picked as strange at first look,,ring,normal,no,1,,no,ring,normal,no,1,,no
+397,picked as strange at first look,Peyton-1062,hook,bow,yes,1,,no,hook,s,yes,1,,no
+398,not picked: never seen before,,s,,yes,1,S,no,s,hook,yes,1,S,no
+399,picked as strange at first look,Peyton-714,hook,bow,yes,2,,no,hook,other,yes,2,,no
+400,picked as strange at first look,Peyton-826,hook,s,no,2,,no,hook,loop,no,2,,no
+401,picked as strange at first look,Peyton-1076,hook,bow,no,2,,no,hook,bow,yes,2,,no
+402,picked as strange at first look,Peyton-742,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+403,picked as strange at first look,Peyton-797,corner,hook,yes,1,,no,corner,hook,yes,1,,no
+404,not picked: never seen before,,hook,normal,no,1,,no,normal,hook,no,1,,no
+405,picked as strange at first look,Peyton-1073,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+406,ring from Paper II,,normal,,yes,0,,no,normal,,yes,0,,no
+407,picked as strange at first look,Peyton-675,hook,fan,no,1,,no,hook,fan,no,1,,no
+408,picked as strange at first look,,hook,normal,no,1,,no,normal,hook,no,1,,no
+409,picked as strange at first look,Peyton-869,corner,hook,no,2,,no,corner,hook,no,2,,no
+410,picked as strange at first look,Peyton-913,loop,other,no,1,,no,loop,other,no,2,,no
+411,picked as strange at first look,Peyton-656,s,hook,yes,2,S,no,s,hook,no,2,S,no
+412,picked as strange at first look,Peyton-1096,bow,hook,no,1,,no,hook,bow,no,1,,no
+413,not picked: looked at and passed over,,s,normal,yes,1,S,no,s,normal,yes,1,S,no
+414,picked as strange at first look,Peyton-945,hook,corner,no,2,,no,loop,hook,no,2,,no
+415,picked as strange at first look,Peyton-958,s,other,no,2,Z,no,chain,bow,no,2,,no
+416,picked as strange at first look,Peyton-1123,hook,corner,no,1,,no,corner,hook,no,1,,no
+417,picked as strange at first look,Peyton-646,loop,hook,no,1,,no,loop,hook,no,1,,no
+418,ring from Paper II,,hook,loop,no,1,,no,hook,normal,yes,1,,no
+419,picked as strange at first look,Peyton-754,hook,other,no,1,,no,hook,other,no,2,,no
+420,picked as strange at first look,Peyton-817,hook,bow,yes,2,,no,hook,fan,yes,1,,no
+421,not picked: looked at and passed over,,corner,hook,no,2,,no,corner,hook,no,2,,no
+422,picked as strange at first look,Peyton-685,other,s,no,2,,no,s,hook,no,2,S,no
+423,ring from Paper II,,ring,loop,yes,2,,no,ring,loop,no,2,,no
+424,picked as strange at first look,Peyton-783,other,ring,no,2,,no,bow,loop,no,2,,no
+425,ring from Paper II,,normal,ring,no,1,,no,ring,loop,no,1,,no
+426,picked as strange at first look,Peyton-957,s,hook,yes,2,S,no,s,hook,yes,2,S,no
+427,picked as strange at first look,Peyton-970,loop,hook,no,2,,no,hook,loop,yes,2,,no
+428,picked as strange at first look,,hook,normal,no,2,,no,normal,other,no,2,,no
+429,picked as strange at first look,Peyton-693,other,hook,no,2,,no,hook,other,no,2,,no
+430,picked as strange at first look,Peyton-848,loop,ring,yes,1,,no,loop,ring,yes,1,,no
+431,not picked: looked at and passed over,,fan,normal,no,2,,no,other,fan,no,1,,no
+432,picked as strange at first look,Peyton-973,s,other,no,2,Z,no,s,corner,no,2,Z,no
+433,picked as strange at first look,Peyton-698,bow,hook,no,0,,no,bow,hook,no,0,,no
+434,picked as strange at first look,Peyton-1113,s,hook,yes,2,S,no,s,hook,yes,2,S,no
+435,picked as strange at first look,Peyton-751,fan,s,no,1,,no,fan,s,no,1,,no
+436,not picked: never seen before,,s,chain,no,2,Z,no,s,hook,no,2,Z,no
+437,picked as strange at first look,Peyton-1145,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+438,picked as strange at first look,Peyton-944,hook,bow,no,1,,no,hook,chain,no,2,,no
+439,picked as strange at first look,Peyton-1038,s,corner,no,2,S,no,hook,corner,no,2,,no
+440,picked as strange at first look,Peyton-707,hook,other,no,2,,no,hook,s,no,2,,no
+441,picked as strange at first look,Peyton-670,corner,other,yes,1,,no,corner,other,yes,1,,no
+442,picked as strange at first look,Peyton-784,hook,other,yes,1,,no,hook,fan,yes,1,,no
+443,picked as strange at first look,Peyton-793,hook,chain,no,2,,no,hook,chain,yes,2,,no
+444,picked as strange at first look,Peyton-1039,hook,s,yes,1,,no,hook,s,yes,2,,no
+445,not picked: never seen before,,bow,chain,no,1,,no,chain,s,no,1,,no
+446,picked as strange at first look,Peyton-897,hook,s,no,2,,no,hook,chain,no,2,,no
+447,picked as strange at first look,Peyton-744,hook,other,yes,1,,no,hook,,yes,1,,no
+448,ring from Paper II,,loop,ring,yes,1,,no,loop,ring,yes,1,,no
+449,picked as strange at first look,,normal,other,yes,0,,no,normal,other,no,0,,no
+450,picked as strange at first look,Peyton-860,hook,other,yes,2,,no,hook,chain,yes,2,,no
+451,picked as strange at first look,Peyton-947,loop,hook,no,1,,no,loop,hook,no,1,,no
+452,picked as strange at first look,Peyton-1144,corner,hook,no,2,,no,corner,bow,no,2,,no
+453,picked as strange at first look,Peyton-1066,s,chain,no,2,Z,no,s,chain,no,3,Z,no
+454,picked as strange at first look,Peyton-946,s,normal,no,1,S,no,hook,normal,no,1,,no
+455,picked as strange at first look,,other,fan,no,2,,no,normal,other,no,2,,no
+456,picked as strange at first look,,normal,other,no,2,,no,fan,other,no,1,,no
+457,picked as strange at first look,Peyton-1054,bow,other,no,2,,no,bow,ring,no,1,,no
+458,picked as strange at first look,Peyton-679,s,hook,yes,1,Z,no,s,hook,yes,1,Z,no
+459,picked as strange at first look,Peyton-962,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+460,picked as strange at first look,Peyton-666,hook,s,no,1,,no,hook,corner,yes,1,,no
+461,picked as strange at first look,Peyton-725,hook,s,yes,1,,no,hook,s,yes,1,,no
+462,picked as strange at first look,Peyton-760,loop,hook,yes,1,,no,loop,hook,yes,1,,no
+463,picked as strange at first look,Peyton-1119,hook,s,yes,2,,no,s,hook,yes,2,S,no
+464,picked as strange at first look,Peyton-653,hook,ring,no,1,,no,hook,normal,no,1,,no
+465,picked as strange at first look,Peyton-1118,s,hook,yes,2,Z,no,s,hook,yes,2,Z,no
+466,picked as strange at first look,Peyton-732,corner,chain,no,3,,no,corner,chain,yes,3,,no
+467,picked as strange at first look,,normal,ring,no,1,,no,normal,other,no,1,,no
+468,picked as strange at first look,Peyton-955,hook,s,no,2,,no,hook,s,yes,1,,no
+469,ring from Paper II,,loop,ring,yes,1,,no,loop,hook,yes,1,,no
+470,picked as strange at first look,Peyton-1105,hook,bow,yes,1,,no,hook,fan,no,1,,no
+471,picked as strange at first look,Peyton-1069,hook,bow,no,1,,no,hook,bow,yes,1,,no
+472,picked as strange at first look,Peyton-701,bow,fan,no,1,,no,bow,hook,no,1,,no
+473,not picked: never seen before,,hook,normal,no,1,,no,hook,normal,yes,1,,no
+474,picked as strange at first look,Peyton-1002,hook,fan,no,2,,no,hook,loop,no,2,,no
+475,picked as strange at first look,Peyton-843,s,corner,yes,1,S,no,s,corner,yes,1,S,no
+476,picked as strange at first look,Peyton-859,hook,ring,no,1,,no,hook,ring,no,1,,no
+477,picked as strange at first look,Peyton-912,s,hook,no,1,Z,no,hook,s,no,1,,no
+478,picked as strange at first look,Peyton-839,hook,s,no,2,,no,hook,s,no,2,,no
+479,picked as strange at first look,Peyton-819,loop,hook,no,2,,no,hook,loop,no,2,,no
+480,picked as strange at first look,Peyton-1050,hook,s,no,2,,no,hook,s,no,1,,no
+481,picked as strange at first look,Peyton-1008,bow,normal,no,2,,no,hook,other,no,2,,no
+482,ring from Paper II,,hook,loop,no,1,,no,hook,loop,no,1,,no
+483,picked as strange at first look,Peyton-770,other,hook,no,1,,no,hook,normal,no,1,,no
+484,picked as strange at first look,,ring,other,no,2,,no,normal,other,no,2,,no
+485,not picked: never seen before,,hook,bow,yes,1,,no,hook,fan,no,1,,no
+486,picked as strange at first look,Peyton-705,other,fan,no,2,,no,other,corner,no,2,,no
+487,picked as strange at first look,Peyton-991,s,,yes,2,Z,no,s,hook,yes,2,Z,no
+488,picked as strange at first look,Peyton-718,other,s,no,2,,no,other,hook,no,2,,no
+489,picked as strange at first look,Peyton-901,corner,hook,no,1,,no,corner,hook,no,1,,no
+490,picked as strange at first look,Peyton-895,chain,hook,no,2,,no,hook,corner,no,1,,no
+491,picked as strange at first look,Peyton-672,corner,hook,no,1,,no,corner,hook,no,1,,no
+492,picked as strange at first look,Peyton-762,other,normal,no,1,,no,fan,normal,no,1,,no
+493,picked as strange at first look,Peyton-660,fan,normal,no,1,,no,fan,other,no,1,,no
+494,picked as strange at first look,Peyton-778,hook,corner,no,2,,no,corner,hook,no,1,,no
+495,picked as strange at first look,,ring,other,no,1,,yes,other,normal,no,2,,yes
+496,picked as strange at first look,Peyton-750,hook,loop,yes,2,,no,hook,loop,yes,2,,no
+497,picked as strange at first look,Peyton-820,other,corner,no,1,,no,other,corner,no,1,,no
+498,picked as strange at first look,Peyton-748,hook,loop,yes,1,,no,hook,,yes,1,,no
+499,picked as strange at first look,Peyton-669,s,hook,no,2,Z,no,hook,s,no,2,,no
+500,picked as strange at first look,Peyton-834,hook,loop,no,2,,no,hook,normal,no,2,,no
+501,picked as strange at first look,Peyton-1104,hook,corner,yes,1,,no,hook,bow,yes,1,,no
+502,picked as strange at first look,Peyton-1090,hook,s,no,1,,no,hook,fan,no,1,,no
+503,picked as strange at first look,Peyton-977,hook,fan,no,1,,no,fan,loop,no,1,,no
+504,picked as strange at first look,Peyton-749,hook,loop,yes,1,,no,hook,,yes,1,,no
+505,picked as strange at first look,Peyton-1078,hook,fan,yes,1,,no,hook,,yes,1,,no
+506,picked as strange at first look,,normal,corner,no,1,,no,normal,corner,no,1,,no
+507,picked as strange at first look,Peyton-950,s,corner,yes,2,Z,no,s,hook,yes,2,Z,no
+508,picked as strange at first look,Peyton-795,other,bow,no,2,,no,s,corner,no,2,S,no
+509,picked as strange at first look,Peyton-996,s,hook,yes,2,Z,no,s,hook,yes,2,Z,no
+510,picked as strange at first look,Peyton-781,hook,corner,yes,1,,no,hook,corner,yes,1,,no
+511,picked as strange at first look,Peyton-779,loop,hook,yes,1,,no,loop,hook,yes,1,,no
+512,ring from Paper II,,ring,loop,no,1,,no,loop,ring,no,1,,no
+513,picked as strange at first look,Peyton-775,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+514,picked as strange at first look,Peyton-844,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+515,picked as strange at first look,,ring,other,no,2,,no,ring,loop,no,2,,no
+516,picked as strange at first look,Peyton-1112,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+517,not picked: never seen before,,normal,bow,no,1,,no,normal,bow,no,1,,no
+518,not picked: never seen before,,normal,hook,no,1,,no,normal,,no,1,,no
+519,picked as strange at first look,,hook,ring,no,2,,no,normal,ring,no,1,,no
+520,ring from Paper II,,ring,normal,no,2,,yes,ring,normal,no,2,,yes
+521,picked as strange at first look,Peyton-673,hook,bow,no,1,,no,hook,loop,yes,1,,no
+522,picked as strange at first look,Peyton-715,s,hook,yes,2,S,no,s,hook,yes,2,S,no
+523,ring from Paper II,,hook,ring,no,1,,yes,ring,hook,no,1,,yes
+524,picked as strange at first look,Peyton-866,loop,s,no,2,,no,s,hook,yes,2,S,no
+525,picked as strange at first look,Peyton-651,hook,s,no,1,,no,hook,s,yes,1,,no
+526,picked as strange at first look,Peyton-1030,chain,hook,no,2,,no,chain,hook,no,2,,no
+527,picked as strange at first look,Peyton-759,hook,other,no,1,,no,hook,corner,no,1,,no
+528,picked as strange at first look,Peyton-719,other,fan,no,1,,no,hook,fan,no,1,,no
+529,picked as strange at first look,Peyton-952,s,hook,yes,2,Z,no,s,hook,yes,2,Z,no
+530,picked as strange at first look,Peyton-723,s,hook,yes,2,Z,no,s,hook,yes,2,Z,no
+531,picked as strange at first look,Peyton-680,fan,loop,no,2,,no,hook,loop,no,2,,no
+532,picked as strange at first look,Peyton-650,other,corner,no,1,,no,other,hook,no,1,,no
+533,picked as strange at first look,Peyton-1029,hook,s,yes,1,,no,hook,bow,yes,1,,no
+534,picked as strange at first look,Peyton-1018,hook,bow,no,2,,no,hook,normal,yes,1,,no
+535,picked as strange at first look,Peyton-1014,hook,normal,yes,1,,no,hook,,yes,1,,no
+536,picked as strange at first look,Peyton-1046,bow,hook,yes,0,,no,bow,ring,yes,0,,no
+537,picked as strange at first look,Peyton-992,hook,bow,yes,1,,no,hook,bow,yes,1,,no
+538,picked as strange at first look,Peyton-911,bow,chain,yes,2,,no,bow,chain,yes,1,,no
+539,picked as strange at first look,Peyton-998,chain,s,no,2,,no,s,chain,no,2,Z,no
+540,picked as strange at first look,Peyton-1130,hook,corner,no,1,,no,hook,corner,no,1,,no
+541,ring from Paper II,,ring,normal,no,1,,no,fan,ring,no,1,,no
+542,picked as strange at first look,Peyton-794,chain,hook,yes,3,,no,chain,hook,no,3,,no
+543,picked as strange at first look,,ring,hook,no,1,,yes,hook,ring,no,1,,yes
+544,ring from Paper II,,loop,ring,yes,1,,no,loop,ring,yes,1,,no
+545,picked as strange at first look,Peyton-968,hook,s,no,2,,no,hook,s,no,2,,no
+546,not picked: looked at and passed over,,hook,normal,no,1,,no,normal,s,no,1,,no
+547,picked as strange at first look,Peyton-949,s,hook,yes,1,S,no,s,corner,yes,1,S,no
+548,picked as strange at first look,Peyton-802,s,normal,yes,1,S,no,s,,yes,1,S,no
+549,picked as strange at first look,Peyton-919,s,loop,no,2,S,no,loop,s,no,2,,no
+550,picked as strange at first look,,ring,normal,no,1,,no,ring,hook,no,1,,no
+551,picked as strange at first look,Peyton-1037,other,corner,no,3,,no,corner,s,no,2,,no
+552,not picked: never seen before,,fan,other,yes,1,,no,fan,,yes,1,,no
+553,not picked: looked at and passed over,,fan,normal,no,2,,no,normal,fan,no,1,,no
+554,not picked: never seen before,,hook,normal,yes,1,,no,hook,,yes,1,,no
+555,picked as strange at first look,Peyton-776,loop,corner,no,1,,no,loop,ring,yes,1,,no
+556,picked as strange at first look,Peyton-788,hook,s,yes,2,,no,hook,s,yes,2,,no
+557,picked as strange at first look,Peyton-961,chain,hook,no,3,,no,hook,chain,no,1,,no
+558,picked as strange at first look,Peyton-855,hook,bow,yes,1,,no,hook,loop,yes,1,,no
+559,picked as strange at first look,,normal,other,yes,1,,no,normal,,no,1,,no
+560,not picked: never seen before,,normal,,yes,1,,no,normal,,yes,1,,no
+561,picked as strange at first look,Peyton-658,hook,chain,no,2,,no,hook,bow,no,1,,no
+562,picked as strange at first look,Peyton-1000,hook,bow,no,1,,no,hook,bow,no,1,,no
+563,picked as strange at first look,Peyton-764,corner,other,no,2,,no,corner,other,no,2,,no
+564,ring from Paper II,,loop,ring,no,1,,no,loop,ring,no,1,,no
+565,ring from Paper II,,normal,hook,no,1,,no,normal,other,no,1,,no
+566,picked as strange at first look,Peyton-699,other,corner,no,2,,no,other,corner,no,2,,no
+567,picked as strange at first look,Peyton-997,hook,fan,no,2,,no,hook,s,no,2,,no
+568,not picked: looked at and passed over,,normal,hook,no,1,,no,normal,hook,yes,1,,no
+569,picked as strange at first look,Peyton-1040,s,corner,yes,2,Z,no,s,corner,yes,2,Z,no
+570,picked as strange at first look,,normal,hook,no,2,,yes,hook,other,no,1,,yes
+571,picked as strange at first look,Peyton-858,hook,bow,yes,2,,no,hook,chain,yes,2,,no
+572,ring from Paper II,,ring,normal,no,1,,no,ring,normal,no,1,,no
+573,picked as strange at first look,,hook,normal,no,2,,no,normal,hook,no,2,,no
+574,ring from Paper II,,other,ring,no,2,,no,other,hook,no,2,,no
+575,picked as strange at first look,Peyton-722,s,,yes,2,S,no,s,hook,yes,2,S,no
+576,picked as strange at first look,Peyton-1127,hook,other,no,2,,no,hook,s,no,1,,no
+577,picked as strange at first look,Peyton-914,bow,hook,no,1,,no,hook,corner,yes,1,,no
+578,picked as strange at first look,Peyton-758,hook,bow,yes,1,,no,hook,loop,yes,1,,no
+579,picked as strange at first look,Peyton-1052,fan,loop,no,1,,no,loop,fan,no,1,,no
+580,picked as strange at first look,Peyton-875,other,normal,no,2,,no,other,normal,no,2,,no
+581,picked as strange at first look,Peyton-1021,loop,ring,no,1,,no,loop,hook,no,2,,no
+582,ring from Paper II,,ring,normal,no,1,,yes,ring,normal,no,1,,yes
+583,picked as strange at first look,,hook,other,no,2,,no,normal,other,no,2,,no
+584,picked as strange at first look,Peyton-720,hook,loop,yes,1,,no,hook,loop,yes,1,,no
+585,picked as strange at first look,Peyton-910,chain,hook,no,2,,no,chain,loop,no,2,,no
+586,picked as strange at first look,Peyton-920,loop,hook,no,2,,no,loop,hook,yes,2,,no
+587,not picked: looked at and passed over,,hook,s,no,1,,no,hook,normal,no,1,,no
+588,picked as strange at first look,Peyton-1082,s,hook,no,2,Z,no,s,hook,no,2,Z,no
+589,picked as strange at first look,Peyton-746,hook,bow,yes,1,,no,hook,loop,yes,1,,no
+590,not picked: never seen before,,normal,ring,yes,1,,no,normal,,yes,1,,no
+591,picked as strange at first look,Peyton-727,hook,bow,no,1,,no,bow,hook,no,0,,no
+592,picked as strange at first look,,normal,ring,no,1,,no,ring,normal,no,1,,no
+593,picked as strange at first look,Peyton-1141,hook,bow,no,2,,no,corner,hook,no,2,,no
+594,not picked: looked at and passed over,,bow,other,no,0,,no,hook,bow,no,0,,no
+595,picked as strange at first look,Peyton-873,s,hook,yes,3,S,no,s,hook,yes,3,S,no
+596,picked as strange at first look,Peyton-906,loop,ring,yes,1,,no,loop,ring,yes,1,,no
+597,picked as strange at first look,Peyton-774,hook,s,yes,1,,no,hook,s,yes,1,,no
+598,not picked: looked at and passed over,,fan,other,yes,1,,no,fan,,yes,1,,no
+599,not picked: looked at and passed over,,normal,s,no,1,,no,normal,s,no,1,,no
+600,picked as strange at first look,Peyton-922,hook,s,yes,2,,no,s,hook,yes,2,S,no
+601,picked as strange at first look,Peyton-1094,hook,s,yes,2,,no,s,hook,no,2,Z,no
+602,picked as strange at first look,,normal,other,yes,0,,no,normal,,yes,1,,no
+603,picked as strange at first look,Peyton-1057,hook,bow,no,2,,no,hook,loop,yes,2,,no
+604,picked as strange at first look,Peyton-936,s,hook,yes,2,S,no,s,hook,yes,2,S,no
+605,picked as strange at first look,Peyton-1124,hook,loop,yes,3,,yes,hook,bow,yes,1,,yes
+606,picked as strange at first look,Peyton-849,hook,fan,yes,1,,no,loop,hook,no,1,,no
+607,picked as strange at first look,Peyton-1077,bow,s,no,1,,no,s,bow,yes,1,S,no
+608,picked as strange at first look,Peyton-929,hook,bow,no,2,,no,corner,hook,no,1,,no
+609,picked as strange at first look,Peyton-688,fan,loop,yes,1,,no,fan,other,no,1,,no
+610,picked as strange at first look,Peyton-755,hook,corner,yes,2,,no,hook,corner,no,2,,no
+611,picked as strange at first look,Peyton-804,hook,ring,no,1,,no,hook,loop,yes,1,,no
+612,picked as strange at first look,Peyton-1072,fan,normal,no,1,,no,loop,normal,no,1,,no
+613,picked as strange at first look,Peyton-728,other,normal,no,0,,no,other,normal,no,0,,no
+614,picked as strange at first look,Peyton-931,hook,other,yes,1,,no,hook,,yes,1,,no
+615,picked as strange at first look,Peyton-1059,hook,bow,yes,1,,no,hook,corner,yes,1,,no
+616,picked as strange at first look,Peyton-1011,hook,s,yes,1,,no,s,hook,yes,1,S,no
+617,picked as strange at first look,Peyton-1034,hook,corner,no,1,,no,hook,s,no,1,,no
+618,picked as strange at first look,,normal,chain,no,1,,no,normal,other,no,1,,no
+619,picked as strange at first look,Peyton-1101,hook,loop,no,2,,no,hook,loop,no,2,,no
+620,picked as strange at first look,,normal,,no,1,,no,normal,,no,1,,no
+621,picked as strange at first look,Peyton-937,hook,bow,yes,1,,no,hook,corner,yes,1,,no
+622,picked as strange at first look,Peyton-868,hook,loop,no,2,,no,hook,loop,no,2,,no
+623,picked as strange at first look,Peyton-905,other,hook,no,2,,no,other,normal,no,2,,no
+624,picked as strange at first look,Peyton-1019,fan,loop,no,1,,no,fan,loop,no,1,,no
+625,picked as strange at first look,Peyton-771,hook,s,yes,1,,no,hook,,yes,1,,no
+626,picked as strange at first look,Peyton-756,hook,s,yes,1,,no,hook,s,yes,1,,no
+627,picked as strange at first look,Peyton-956,bow,hook,no,1,,no,bow,hook,no,1,,no
+628,picked as strange at first look,Peyton-857,hook,bow,yes,2,,no,hook,bow,yes,2,,no
+629,picked as strange at first look,Peyton-1126,loop,hook,no,2,,no,loop,hook,no,1,,no
+630,picked as strange at first look,Peyton-1142,hook,s,yes,1,,no,s,hook,yes,1,S,no
+631,picked as strange at first look,Peyton-1070,s,corner,yes,0,S,no,s,,yes,0,S,no
+632,ring from Paper II,,loop,ring,yes,1,,no,loop,ring,yes,1,,no
+633,picked as strange at first look,Peyton-730,bow,hook,no,1,,no,fan,bow,no,1,,no
+634,picked as strange at first look,Peyton-969,hook,corner,yes,2,,no,hook,loop,yes,1,,no
+635,picked as strange at first look,Peyton-1071,hook,other,no,2,,no,hook,corner,no,2,,no
+636,picked as strange at first look,,normal,s,no,1,,no,normal,s,no,1,,no
+637,picked as strange at first look,Peyton-1036,loop,chain,no,2,,no,loop,chain,no,2,,no
+638,picked as strange at first look,,normal,ring,no,2,,no,normal,ring,no,2,,no
+639,not picked: looked at and passed over,,normal,other,yes,1,,no,normal,s,no,0,,no
+640,picked as strange at first look,Peyton-1131,hook,s,yes,1,,no,hook,,yes,1,,no
+641,picked as strange at first look,Peyton-667,hook,other,no,2,,no,hook,loop,yes,2,,no
+642,ring from Paper II,,normal,chain,no,2,,no,chain,normal,no,3,,no
+643,not picked: looked at and passed over,,hook,normal,yes,1,,no,hook,fan,no,1,,no
+644,picked as strange at first look,Peyton-1087,hook,bow,yes,1,,no,hook,bow,yes,1,,no
+645,picked as strange at first look,Peyton-888,s,hook,no,2,S,no,s,hook,yes,2,S,no
+646,picked as strange at first look,Peyton-847,hook,loop,no,2,,no,hook,s,no,1,,no
+647,picked as strange at first look,Peyton-890,bow,hook,yes,1,,no,bow,corner,yes,1,,no
+648,picked as strange at first look,Peyton-677,hook,corner,no,1,,no,hook,loop,no,1,,no
+649,picked as strange at first look,Peyton-939,hook,loop,no,2,,no,hook,loop,no,2,,no
+650,picked as strange at first look,Peyton-1010,s,bow,yes,0,S,no,s,bow,yes,1,S,no
+651,picked as strange at first look,Peyton-965,s,hook,yes,2,Z,no,s,chain,yes,2,Z,no
+652,ring from Paper II,,normal,other,no,1,,no,normal,ring,no,1,,no
+653,picked as strange at first look,Peyton-731,corner,hook,yes,2,,no,corner,hook,yes,2,,no
+654,picked as strange at first look,Peyton-838,hook,s,yes,2,,no,hook,chain,yes,2,,no
+655,picked as strange at first look,Peyton-853,loop,hook,no,1,,no,loop,hook,yes,1,,no
+656,picked as strange at first look,Peyton-880,hook,s,yes,2,,no,hook,s,yes,1,,no
+657,picked as strange at first look,Peyton-816,hook,s,no,1,,no,hook,loop,no,1,,no
+658,picked as strange at first look,Peyton-1091,corner,hook,yes,1,,no,corner,hook,yes,1,,no
+659,not picked: never seen before,,hook,other,no,1,,no,hook,s,no,2,,no
+660,picked as strange at first look,,hook,normal,no,1,,no,normal,hook,no,1,,no

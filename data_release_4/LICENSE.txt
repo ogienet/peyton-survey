@@ -1,0 +1,16 @@
+Peyton Survey, Data Release 4
+Copyright (c) 2026 Jason Peyton
+
+The lists, measurements, text, figures and programs in this package are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt them for any purpose, also commercially, as long as you give
+credit, link to the license and say what you changed.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full text:       https://creativecommons.org/licenses/by/4.0/legalcode
+
+The pictures were made from the mosaics of Euclid Data Release 1 (ESA, Euclid Consortium),
+and most redshifts and the shape-score columns come from its catalogs. Those
+data stay under the terms of the Euclid mission. Please credit them as well.
+The names of the missions and archives do not mean that they endorse this work.
