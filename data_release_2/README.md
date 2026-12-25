@@ -2,7 +2,7 @@
 
 Version 1.1, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
-The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 575 galaxies that look like a ring or a closed loop, Peyton-68 to Peyton-642, found in the pictures of Euclid Data Release 1. **Every ring is a candidate. No astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the paper. Two fresh copies of the model looked at every ring a second time without knowing which pictures came from the list: they call 415 rings clear and 160 doubtful. Jason Peyton started the survey and set its goals.
+The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 575 galaxies that look like a ring or a closed loop, Peyton-68 to Peyton-642, found in the pictures of Euclid Data Release 1. **Every ring is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the paper. Two fresh copies of the model looked at every ring a second time without knowing which pictures came from the list: they call 415 rings clear and 160 doubtful. Jason Peyton started the survey and set its goals.
 
 **Others had 16 of the 575 first.** The columns `listed_before`, `first_report` and `first_report_link` in `tables/ring_galaxies.csv` say who, when and where. Another 14 stand on lists of possible gravitational lenses; the column `note` names the list. Please cite them, not us, for those galaxies. More may be known: we could not read every list.
 

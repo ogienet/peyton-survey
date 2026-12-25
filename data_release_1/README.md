@@ -2,7 +2,7 @@
 
 Version 1.0, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
-The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 67 finds (Peyton-1 to Peyton-67) and 30 Voyager pictures (Peyton-P1 to Peyton-P30). **Every find is a candidate. No astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton started the survey and set its goals.
+The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 67 finds (Peyton-1 to Peyton-67) and 30 Voyager pictures (Peyton-P1 to Peyton-P30). **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton started the survey and set its goals.
 
 **Others came first for 24 of the 37 stars.** The columns `first_report` and `first_report_link` in `tables/peyton_catalog.csv` say who, when and where. Please cite them, not us, for the discovery of those stars.
 

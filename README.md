@@ -2,7 +2,7 @@
 
 The Peyton Survey goes through public space data, from Voyager to Euclid and Roman and the radio sky, and looks for whatever does not fit: stars that change once and never again, galaxies with strange shapes, faint radio light that no list explains, pictures unlike all others. This repository holds the lists, measurements, pictures, papers and programs of each round.
 
-**Every find is a candidate. No astronomer has reviewed any of it yet.** The papers are on alphaXiv and have not been peer reviewed.
+**Every find is a candidate. No professional astronomer has reviewed any of it yet.** The papers are on alphaXiv and have not been peer reviewed.
 
 **Others were first for some of the finds.** Where we know of an earlier report, the columns `listed_before`, `first_report` and `first_report_link` name it. Please cite those people for these objects, not us. We could not read every list, so more may be known.
 
