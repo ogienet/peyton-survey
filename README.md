@@ -40,6 +40,7 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 | Release | Date | Changes |
 | --- | --- | --- |
+| License note for Data Releases 2 and 4 | December 24, 2026 | The pictures made from Euclid data are for noncommercial use only, as ESA's license asks. The data are unchanged |
 | Data Release 4 | December 24, 2026 | First version. `peyton_catalog_all.csv` has its 505 finds too, 1,184 in all |
 | Data Release 2, version 1.1 | December 24, 2026 | Credit for seven earlier listings that the first version missed (Peyton-83, 230, 308, 352, 420, 488 and 508), and version 2 of the paper. No ring was added, taken out or measured again |
 | Data Release 3 | December 24, 2026 | First version. `peyton_catalog_all.csv` has the 37 radio finds too, 679 in all |
@@ -70,5 +71,7 @@ ESA Gaia DR4; ZTF, NEOWISE, WISE, 2MASS and the unTimely catalog through IRSA; A
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the lists, fits, figures, texts and programs. You may use and share them if you credit the Peyton Survey (Jason Peyton) and link to the paper. The measurements and pictures come from public archives, which ask for their own credit: Euclid pictures ESA/Euclid/Euclid Consortium/NASA, Roman pictures NASA, STScI, Caltech/IPAC, Voyager pictures NASA/JPL.
+
+The color pictures of Euclid galaxies (`data_release_2/pictures`, `data_release_4/pictures`, and the figures and paper pages that show them) are made from Euclid Data Release 1, which ESA licenses under [CC BY-NC 3.0 IGO](https://creativecommons.org/licenses/by-nc/3.0/igo/). They are free for noncommercial use with the credit "Data from ESA Euclid/Euclid Consortium/NASA/DR1-2026" ([doi:10.57780/esa-d079c51](https://doi.org/10.57780/esa-d079c51)). Before any commercial use, please ask ESA.
 
 In `data_release_3`, everything that shows LOFAR's radio light (the map, the pictures and parts of the figures) is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like the maps it is made from, and the pictures of glowing oxygen, sulfur and hydrogen are under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Its `LICENSE.txt` has the details.
