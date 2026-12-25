@@ -1,0 +1,200 @@
+{
+ "made": "2026-12-25T05:31:22.388141+00:00",
+ "method": "20 arcsec LoTSS DR3 map. Compact sources found in the sharp map (5 sigma seeds, 2 sigma islands, local 60 arcsec median off), brought to 20 arcsec; pixels where that light exceeds 1.5 sigma are masked (2 to 9% of the outline) and filled from their surroundings with a 60 arcsec normalised convolution. Outline: 3 sigma of the 60 arcsec map. Zero level: ring 2 to 8 arcmin outside. total_mJy = [mask and fill, subtraction of the DR3 source list]; includes the source's own jets. wide_only: own jets cut and filled from the sides. rand_err: scatter of the same outline at 60 random places.",
+ "table": {
+  "R30": {
+   "total_mJy": [
+    2273,
+    2175
+   ],
+   "wide_only_mJy": 2271,
+   "if_map_zero_mJy": [
+    1766,
+    1930
+   ],
+   "rand_err_mJy": 57,
+   "extent_arcmin": {
+    "s3": 42.4,
+    "s2": 47.6,
+    "s5": "breaks into two lobes, 33.1 for the west lobe"
+   },
+   "home": "UGC 3911",
+   "z": 0.02945,
+   "home_offset_arcmin": {
+    "flux_centroid": 1.7,
+    "geometric": 2.6
+   },
+   "core": "none clear: raw 0.37 mJy/b, but 0.14 of it is the glow; excess 0.23+-0.08 (2.9 sigma)",
+   "note": "negative bowl of -0.07 to -0.08 mJy/b around it, so flux depends on the zero level",
+   "Mpc_at_3s": 1.501,
+   "Mpc_at_2s": 1.685,
+   "kpc_per_arcmin": 35.4
+  },
+  "R31": {
+   "total_mJy": [
+    349,
+    316
+   ],
+   "wide_only_mJy": 347,
+   "rand_err_mJy": 14,
+   "extent_arcmin": {
+    "s3": 22.2,
+    "s2": 24.4,
+    "s5": 21.4
+   },
+   "home": "WISEA J235159.08+144504.0 (centre of MSPM 01177)",
+   "z": 0.04657,
+   "home_offset_arcmin": {
+    "flux_centroid": 0.4,
+    "geometric": 0.7
+   },
+   "core": "4.3 mJy/b, 43 sigma (map beam 9 arcsec here)",
+   "Mpc_at_3s": 1.218,
+   "Mpc_at_2s": 1.338,
+   "kpc_per_arcmin": 54.8
+  },
+  "R32": {
+   "total_mJy": [
+    725,
+    710
+   ],
+   "wide_only_mJy": 276,
+   "rand_err_mJy": 6,
+   "extent_arcmin": {
+    "s3": 27.0,
+    "s2": 28.7
+   },
+   "home": "WISEA J180737.77+563151.4 (cluster RXGCC 766)",
+   "z": 0.05933,
+   "home_offset_arcmin": {
+    "root": 0.0
+   },
+   "core": "8.6 mJy/b at the galaxy, both jets start there",
+   "Mpc_at_3s": 1.858,
+   "Mpc_at_2s": 1.975,
+   "kpc_per_arcmin": 68.8
+  },
+  "R33": {
+   "total_mJy": [
+    1467,
+    1499
+   ],
+   "wide_only_mJy": 761,
+   "rand_err_mJy": 18,
+   "extent_arcmin": {
+    "s3": 29.6,
+    "s2": 36.8
+   },
+   "home": "IC 383",
+   "z": 0.02698,
+   "home_offset_arcmin": {
+    "root": 0.0
+   },
+   "core": "91 to 110 mJy/b (beam 9 arcsec), both jets start there",
+   "Mpc_at_3s": 0.963,
+   "Mpc_at_2s": 1.197,
+   "kpc_per_arcmin": 32.5
+  },
+  "R34": {
+   "total_mJy": [
+    342,
+    330
+   ],
+   "wide_only_mJy": 285,
+   "rand_err_mJy": 8,
+   "extent_arcmin": {
+    "s3": 13.9,
+    "s2": 15.1,
+    "s5": 11.8
+   },
+   "home": "WISEA J220258.13+115620.0",
+   "z": 0.10714,
+   "home_offset_arcmin": {
+    "root": 0.0,
+    "flux_centroid": 3.5
+   },
+   "core": "12.6 mJy/b, 78 sigma (beam 9 arcsec), two jets start there",
+   "Mpc_at_3s": 1.635,
+   "Mpc_at_2s": 1.776,
+   "kpc_per_arcmin": 117.6
+  },
+  "R35": {
+   "total_mJy": [
+    4968,
+    4853
+   ],
+   "wide_only_mJy": 990,
+   "rand_err_mJy": 24,
+   "extent_arcmin": {
+    "s3": 24.1,
+    "s2": 27.4,
+    "s5": 21.6
+   },
+   "home": "no single galaxy: a cluster with at least four radio galaxies; heads J045543.07+594446.4 (zphot .153), J045538.04+594926.8 (.082), J045534.98+594701.4 (.116), J045513.19+594847.2 (.091)",
+   "z": "only photometric, 0.08 to 0.15",
+   "home_offset_arcmin": {
+    "J045534_98": 1.05,
+    "J045535_09": 0.65,
+    "J045543_07": 3.5,
+    "J045538_04": 1.9
+   },
+   "core": "J045535.09 has none (0.44, 2 sigma); the others have compact light of 5 to 42 mJy/b",
+   "note": "patches at RA 74.36, Dec 59.60 and Dec 59.975 cut as separate sources",
+   "Mpc_at_3s": {
+    "0.08": 2.18,
+    "0.107": 2.83,
+    "0.116": 3.04,
+    "0.153": 3.84
+   }
+  },
+  "R36": {
+   "total_mJy": [
+    616,
+    565
+   ],
+   "wide_only_mJy": 595,
+   "rand_err_mJy": 10,
+   "extent_arcmin": {
+    "s3": 22.3,
+    "s2": 25.2,
+    "s5": 21.9
+   },
+   "home": "IC 1259 NED02 (brightest of the group; IC 1258 second choice)",
+   "z": 0.02785,
+   "home_offset_arcmin": {
+    "flux_centroid": 1.0,
+    "geometric": 3.5,
+    "south_end": 7.6,
+    "brightest_part": 4.7
+   },
+   "core": "IC 1259 NED02 9.0 mJy/b, 105 sigma; IC 1258 1.0 mJy/b, extended",
+   "note": "north-west tip (261.76 +58.775) is the south lobe of a known giant, J172715.85+585220.5, z .146, 13.2 arcmin (Oei+ 2023); cut. With it 24.9 arcmin and 625 mJy",
+   "Mpc_at_3s": 0.748,
+   "Mpc_at_2s": 0.845,
+   "kpc_per_arcmin": 33.5
+  },
+  "R37": {
+   "total_mJy": [
+    242,
+    211
+   ],
+   "wide_only_mJy": 242,
+   "rand_err_mJy": 12,
+   "extent_arcmin": {
+    "s3": 16.9,
+    "s2": 24.1,
+    "s5": 12.1
+   },
+   "home": "V Zw 87",
+   "z": 0.05119,
+   "home_offset_arcmin": {
+    "flux_centroid": 3.5,
+    "geometric": 3.6
+   },
+   "core": "1.1 mJy/b, 13.6 sigma",
+   "Mpc_at_3s": 1.013,
+   "Mpc_at_2s": 1.445,
+   "kpc_per_arcmin": 60.0
+  }
+ }
+}

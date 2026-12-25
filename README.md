@@ -31,7 +31,7 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 - **Peyton-1** (Gaia DR4 4379409552792501376) brightened by 35% in September 2017 while Gaia saw its position shift, as a heavy object passing in front would make it do. We estimate 2.0 solar masses for the lens (1.5 to 3.1), at least 0.8 of them dark. J. J. Kim reported the brightening first, and B. Jordan tested the star for a companion.
 - **Peyton-2** (TYC 5360-1167-1) is a star with warm dust that keeps losing part of its light. It dipped in 2001, 2005, 2019, 2020 and again in late 2026. J. J. Kim reported it first. The next dip may come in the middle of January 2027.
-- **Peyton-R30** is a pair of faint radio lobes 42 arcminutes long, wider on the sky than the full Moon, that touch at the nearby galaxy UGC 3911. If this galaxy made them, they are 1.5 megaparsecs long. The Murchison Widefield Array sees them too. We found no earlier report.
+- **Peyton-R30** is a pair of faint radio lobes 42 arcminutes long, wider on the sky than the full Moon. The nearby galaxy UGC 3911 lies close to the center of their light. If it made them, they are 1.5 megaparsecs long. The Murchison Widefield Array sees them too. We found no earlier report.
 - **Peyton-R2** is an arc in Auriga 8 degrees long that shines in radio and in sulfur light, on a circle 10 degrees across. It may be the edge of a very old supernova remnant that is on no list. LOFAR and Westerbork both see it.
 - **Peyton-1051** is a galaxy bent into a question mark: a hook of blue light with an orange spot at its lower end, where the dot would be. The paper of round IV shows more of these chance likenesses, among them an S, a V, a T, a heart and an umbrella.
 - **Peyton-811** looks like a balloon on a string. It is a galaxy with one long, thin tail, 135 kiloparsecs or about 440,000 light-years from the top to the end of the tail.
@@ -40,6 +40,7 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 | Release | Date | Changes |
 | --- | --- | --- |
+| Data Release 3, version 1.1 | December 24, 2026 | Corrections after the second check of the widest glows, and version 2 of the paper. Peyton-R35 is not one giant radio galaxy but several radio galaxies in one glow at an unknown distance. The light of Peyton-R36 is about 600 millijanskys and not 344. UGC 3911 does not lie where the lobes of Peyton-R30 touch. Earlier lists are credited for Peyton-R9, R15 and R29 |
 | License note for Data Releases 2 and 4 | December 24, 2026 | The pictures made from Euclid data are for noncommercial use only, as ESA's license asks. The data are unchanged |
 | Data Release 4 | December 24, 2026 | First version. `peyton_catalog_all.csv` has its 505 finds too, 1,184 in all |
 | Data Release 2, version 1.1 | December 24, 2026 | Credit for seven earlier listings that the first version missed (Peyton-83, 230, 308, 352, 420, 488 and 508), and version 2 of the paper. No ring was added, taken out or measured again |
