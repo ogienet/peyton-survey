@@ -17,7 +17,7 @@ The finds are on SkyDex, too: https://skydex.org/peyton-survey-3-radio-sky
 
 ## What changed in version 1.2
 
-The paper and the texts changed. In the tables no number changed, only the name of this group in `blind_check.csv` and `pictures/captions.csv`.
+The paper and the texts changed. In the tables no number changed, only the name of this group in `blind_check.csv` and `pictures/captions.csv`, and the text on Peyton-R5, which counts all five radio maps now.
 
 - **Peyton-R30 to R37 are no longer called the eight widest glows.** They come from the LOFAR team's list of wide patches, but two of the odd shapes, Peyton-R29 (35 arcminutes) and Peyton-R19 (17), are wider than some of them.
 - The abstract of the paper says that nine finds have no known home galaxy, that the patch of Peyton-R30 is in the LOFAR team's glow map, and that Proctor (2016) has the inner part of Peyton-R33.

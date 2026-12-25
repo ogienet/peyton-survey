@@ -20,7 +20,7 @@ dict(no=4,kind='radio rim of a remnant',object='Supernova remnant G159.6+7.3, no
 dict(no=5,kind='radio rim of a remnant',object='Supernova remnant G70.0-21.5, west rim',trace='G70.0-21.5 west rim',
  what='Weak radio light along 3.9 degrees of the remnant\'s western rim',seen_by='LOFAR, NVSS and ASKAP (RACS), all weakly',
  listed_before='The remnant is known: found in hydrogen light by Fesen et al. 2015. No earlier radio detection was found',
- evidence='fair',note='Between 2.4 and 3.3 sigma in each of four maps: LOFAR, NVSS and two of ASKAP. One of the four parts of the rim lies 3.1 sigma below the sky in NVSS'),
+ evidence='fair',note='Between 2.4 and 3.3 sigma in each of four maps: LOFAR, NVSS and two of ASKAP. A fifth, GLEAM, has 1.6. One of the four parts of the rim lies 3.1 sigma below the sky in NVSS'),
 dict(no=6,kind='radio thread',object='Filament beside G190.4+12.5',trace='Gemini twin',
  what='Radio light along 1.7 degrees of a filament of oxygen light',seen_by='LOFAR, weakly also MWA (GLEAM)',
  listed_before='The filament is known: found in oxygen light by B. Falls (Fesen et al. 2026). No earlier radio detection was found',
