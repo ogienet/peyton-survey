@@ -1,4 +1,4 @@
-"""One color picture for each of the widest glows: LOFAR's wide light in orange over the visible sky, and the entries of the web gallery."""
+"""One color picture for each of the wide glows: LOFAR's wide light in orange over the visible sky, and the entries of the web gallery."""
 import sys, os, json; sys.path.insert(0,os.getcwd())
 import numpy as np, pandas as pd, widelist, widelobes, shapepics, gridpic; from PIL import Image, ImageDraw, ImageFont; from scipy import ndimage as nd
 N=900; SIZE={30:60,31:34,32:34,33:42,34:20,35:28,36:32,37:26}; JETS={32,33,34,35,36}

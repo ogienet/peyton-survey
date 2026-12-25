@@ -6,7 +6,7 @@ The Peyton Survey goes through public space data, from Voyager to Euclid and Rom
 
 **Others were first for some of the finds.** Where we know of an earlier report, the columns `listed_before`, `first_report` and `first_report_link` name it. Please cite those people for these objects, not us. We could not read every list, so more may be known.
 
-**Who did what.** Jason Peyton started the Peyton Survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), ran the searches, looked at the pictures, wrote the programs and drafted the texts. If you find a mistake, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)).
+**Who did what.** Jason Peyton, an amateur astronomer, started the Peyton Survey and set its goals. Claude, an AI model made by Anthropic (Claude Opus 5.6), ran the searches, looked at the pictures, wrote the programs and drafted the texts. If you find a mistake, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)).
 
 ## The rounds
 
@@ -14,7 +14,7 @@ The Peyton Survey goes through public space data, from Voyager to Euclid and Rom
 | --- | --- | --- | --- | --- |
 | The Peyton Survey | 1 | 28 stars that brightened once as if a gravitational lens had passed, 9 stars that dimmed or changed, 30 odd galaxies in the first public Roman pictures, 30 Voyager pictures | Peyton-1 to Peyton-67, pictures P1 to P30 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities) |
 | The Peyton Survey II | 2 | 575 ring-shaped galaxies in Euclid's first data release | Peyton-68 to Peyton-642 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies) |
-| The Peyton Survey III | 3 | Faint, spread-out radio light in the northern sky (LOFAR): 7 threads and shells in our galaxy, 22 radio sources with odd shapes and the 8 widest glows beyond it | Peyton-R1 to Peyton-R37 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula) |
+| The Peyton Survey III | 3 | Faint, spread-out radio light in the northern sky (LOFAR): 7 threads and shells in our galaxy, 22 radio sources with odd shapes and 8 wide glows from the LOFAR team's list | Peyton-R1 to Peyton-R37 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula) |
 | The Peyton Survey IV | 4 | 504 bent galaxies in Euclid's first data release (hooks, S shapes, corners, loops, bows, fans and chains), and one gravitational arc that others had listed first | Peyton-643 to Peyton-1147 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies) |
 
 A number is never reused or changed once it is public. Radio finds have a list of their own, with an R. A find that turns out to be someone else's keeps its row, with the credit.
@@ -40,7 +40,8 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 | Release | Date | Changes |
 | --- | --- | --- |
-| Data Release 3, version 1.1 | December 24, 2026 | Corrections after the second check of the widest glows, and version 2 of the paper. Peyton-R35 is not one giant radio galaxy but several radio galaxies in one glow at an unknown distance. The light of Peyton-R36 is about 600 millijanskys and not 344. UGC 3911 does not lie where the lobes of Peyton-R30 touch. Earlier lists are credited for Peyton-R9, R15 and R29 |
+| Data Release 3, version 1.2 | December 24, 2026 | Version 3 of the paper, and its source in `paper/source`. Peyton-R30 to R37 are no longer called the eight widest glows, because Peyton-R29 and R19 are wider than some of them. The abstract says that nine finds have no known home galaxy and that others had listed the patch of Peyton-R30 and the inner part of Peyton-R33. No number in the tables changed |
+| Data Release 3, version 1.1 | December 24, 2026 | Corrections after the second check of the wide glows, and version 2 of the paper. Peyton-R35 is not one giant radio galaxy but several radio galaxies in one glow at an unknown distance. The light of Peyton-R36 is about 600 millijanskys and not 344. UGC 3911 does not lie where the lobes of Peyton-R30 touch. Earlier lists are credited for Peyton-R9, R15 and R29 |
 | License note for Data Releases 2 and 4 | December 24, 2026 | The pictures made from Euclid data are for noncommercial use only, as ESA's license asks. The data are unchanged |
 | Data Release 4 | December 24, 2026 | First version. `peyton_catalog_all.csv` has its 505 finds too, 1,184 in all |
 | Data Release 2, version 1.1 | December 24, 2026 | Credit for seven earlier listings that the first version missed (Peyton-83, 230, 308, 352, 420, 488 and 508), and version 2 of the paper. No ring was added, taken out or measured again |

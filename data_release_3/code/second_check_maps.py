@@ -1,5 +1,5 @@
 
-"""Helpers of the second check of the widest glows, written from scratch by the instance of the AI that made it."""
+"""Helpers of the second check of the wide glows, written from scratch by the instance of the AI that made it."""
 import numpy as np, warnings
 warnings.filterwarnings('ignore')
 from astropy.io import fits

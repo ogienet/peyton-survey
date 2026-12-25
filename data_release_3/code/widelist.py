@@ -1,4 +1,4 @@
-"""The widest glows on the list: place and size of the field (degrees, arcminutes), points on the glow, likely home galaxy (name, right ascension, declination, redshift), join: gaps in arcminutes that are closed when pieces are put together."""
+"""The wide glows on the list: place and size of the field (degrees, arcminutes), points on the glow, likely home galaxy (name, right ascension, declination, redshift), join: gaps in arcminutes that are closed when pieces are put together."""
 WIDE=[
  dict(no=30,key='w3',ra=113.56,dec=23.1,size=64,seeds=[(113.45, 23.03), (113.7, 23.22)],home=('UGC 3911', 113.529801, 23.094488, 0.029447),join=0),
  dict(no=31,key='w49',ra=357.99,dec=14.75,size=46,seeds=[(358.07, 14.8), (357.9, 14.68)],home=('WISEA J235159.08+144504.0', 357.996203, 14.751128, 0.046568),join=0),

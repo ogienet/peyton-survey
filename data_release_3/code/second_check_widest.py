@@ -1,5 +1,5 @@
 
-"""Second check of the widest glows: light and sizes, measured by another instance of the AI with code of its own. The maps are cutouts of LoTSS DR3 (20 arcsecond and sharp) around each find, saved as .cache/check3/maps/R30_dr3-low.fits and so on."""
+"""Second check of the wide glows: light and sizes, measured by another instance of the AI with code of its own. The maps are cutouts of LoTSS DR3 (20 arcsecond and sharp) around each find, saved as .cache/check3/maps/R30_dr3-low.fits and so on."""
 import second_check_maps as M, numpy as np, json
 from astropy.io import fits; from astropy.wcs import WCS
 from scipy import ndimage as nd

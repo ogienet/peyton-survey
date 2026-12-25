@@ -1,4 +1,4 @@
-"""The 37 finds of the Peyton Survey III, in words: WIDE holds the seven in our galaxy, ODD the 22 odd shapes, GLOW the eight widest glows."""
+"""The 37 finds of the Peyton Survey III, in words: WIDE holds the seven in our galaxy, ODD the 22 odd shapes, GLOW the eight wide glows from the LOFAR team's list."""
 NSNS='Northern Sky Narrowband Survey (S. Ziegenbalg)'
 WIDE=[
 dict(no=1,kind='radio thread',object='Silk Nebula, main strand',trace='Silk Nebula, main strand',

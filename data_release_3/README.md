@@ -1,8 +1,8 @@
 # Peyton Survey, Data Release 3
 
-Version 1.1, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.2, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
-The Peyton Survey looks for anomalies, oddities and curiosities in public space data. Its third round searched a map of the northern sky in radio light, the third data release of the LOFAR Two-metre Sky Survey (LoTSS). This release holds 37 finds, Peyton-R1 to Peyton-R37: seven in our galaxy and 30 beyond it. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton started the survey and set its goals.
+The Peyton Survey looks for anomalies, oddities and curiosities in public space data. Its third round searched a map of the northern sky in radio light, the third data release of the LOFAR Two-metre Sky Survey (LoTSS). This release holds 37 finds, Peyton-R1 to Peyton-R37: seven in our galaxy and 30 beyond it. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton, an amateur astronomer, started the survey and set its goals.
 
 **Others found some of these objects first, in other light.** The columns `first_report` and `first_report_link` in `tables/peyton_catalog_3.csv` say who, when and where. Please cite them, not us, for the discovery of those objects.
 
@@ -10,14 +10,23 @@ Data Release 2, of the survey's second round, holds ring-shaped galaxies in Eucl
 
 ## How to cite
 
-- Paper: Peyton, J. 2026, The Peyton Survey III: giant radio lobes around UGC 3911, radio light from the Silk Nebula, and other faint oddities in the LOFAR sky, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula (version 2 goes with this release)
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 3, version 1.1.
+- Paper: Peyton, J. 2026, The Peyton Survey III: giant radio lobes around UGC 3911, radio light from the Silk Nebula, and other faint oddities in the LOFAR sky, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula (version 3 goes with this release)
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 3, version 1.2.
 
 The finds are on SkyDex, too: https://skydex.org/peyton-survey-3-radio-sky
 
+## What changed in version 1.2
+
+The paper and the texts changed. In the tables no number changed, only the name of this group in `blind_check.csv` and `pictures/captions.csv`.
+
+- **Peyton-R30 to R37 are no longer called the eight widest glows.** They come from the LOFAR team's list of wide patches, but two of the odd shapes, Peyton-R29 (35 arcminutes) and Peyton-R19 (17), are wider than some of them.
+- The abstract of the paper says that nine finds have no known home galaxy, that the patch of Peyton-R30 is in the LOFAR team's glow map, and that Proctor (2016) has the inner part of Peyton-R33.
+- The paper says which finds the list of Lao et al. (2026), which we could not read, could hold.
+- New: `paper/source`, the text of the paper with the program that makes the PDF.
+
 ## What changed in version 1.1
 
-The second check of the eight widest glows was finished after version 1.0. It led to these corrections.
+The second check of the eight wide glows was finished after version 1.0. It led to these corrections.
 
 - **Peyton-R35 is not one giant radio galaxy.** Its bright chain holds at least two radio galaxies with tails, inside one wide glow. The distance is unknown, so its home galaxy, redshift and length are gone.
 - **The light of Peyton-R36 is about 600 millijanskys at 144 MHz, not 344.** Our program had cut out most of the bright southern end. That end is in older radio catalogs, and NVSS and WENSS show it.
@@ -30,7 +39,7 @@ The second check of the eight widest glows was finished after version 1.0. It le
 
 | Folder | Holds |
 |---|---|
-| `paper` | The paper as a PDF |
+| `paper` | The paper as a PDF, and in `source` its text, its figures in the size of the page and the program that makes the PDF |
 | `tables` | The lists and measurements described below |
 | `maps` | The LoTSS map without its compact sources |
 | `figures` | The eight figures of the paper |
@@ -79,7 +88,7 @@ Positions are in degrees (J2000). Brightness is per beam: 20 arcseconds for LOFA
 
 **`odd_shapes.csv`**, 22 rows. Radio light at 144 and 1,400 MHz over the same area, size, spectral index, the likely home galaxy with its redshift, length in kiloparsecs, and the score of the second check. Where NVSS shows less than twice its error, `flux_1400_limit_mJy` and the index come from the measured value plus twice the error. `nearest_radio_peak_to_home_arcsec` is the distance from the home galaxy to the nearest peak in the sharper map.
 
-*The eight widest glows*
+*The eight wide glows*
 
 **`wide_glows.csv`**, 11 rows. Peyton-R30 to R37, and three glows that others had reported before us. The light at 144 MHz inside the outline without compact sources and bright jets, the outline's area, longest extent and direction (north through east), the likely home galaxy with its redshift, the length in kiloparsecs, the power, the highest value within 6 arcseconds of the galaxy in the sharper map, and the light in GLEAM, WENSS and NVSS from a fit of LOFAR's picture, with its error, its height in sigma and the number of 200 moved copies that are as high. `bright_source_size_arcmin` is the length of the bright inner part, where there is one. The columns that begin with `second_check` hold what another instance of the AI measured with a program of its own: the wide light alone (for R32 only the hooks, for R33 only the outer lobes), all light of the source in two ways, and the size. `correction` says what changed in version 1.1.
 
@@ -123,7 +132,7 @@ In the last two lists, seven pairs of columns name a known object that could exp
 
 ## Programs
 
-They read the public archives and keep what they download in a folder `.cache`. `rlib.py` and `hips.py` read the maps, `coarse.py` masks the compact sources, `filfind.py`, `run_fil.py` and `run_sr.py` look for threads, `ringnet.py`, `train_ring.py`, `fit_ring.py` and `scan_ring.py` train and run the ring detector, `glowfind.py` finds glows, and `known.py` compares positions with the lists of known objects. `ridge.py`, `measure.py`, `othersky.py` and `othertest.py` draw and test the paths, `morecopies.py`, `gleam.py` and `planesurveys.py` make the further tests, `arccircle.py`, `uvtest.py`, `xray.py`, `hicube.py`, `hiarc.py`, `pulsarchance.py`, `planejoint.py` and `copywhere.py` look closer at the finds in our galaxy, `oddlist.py`, `oddmeas.py` and `homepeaks.py` measure the odd shapes, `widelist.py`, `widelobes.py`, `widetest.py` and `widetable.py` the widest glows, `lobe_profile.py` makes the profile of Peyton-R30, `second_check_maps.py` and `second_check_widest.py` are the programs of the second check, and `finds.py` holds the words of the catalog. `skymap.py`, `arcfig.py`, `oddfig.py`, `widefig.py` and the notebook draw the figures, and `shapepics.py`, `widepics.py` and `glowpics.py` the color pictures. The notebook holds the first 400 steps of the search. Later steps, with corrections and the widest glows, were made with the programs in this folder.
+They read the public archives and keep what they download in a folder `.cache`. `rlib.py` and `hips.py` read the maps, `coarse.py` masks the compact sources, `filfind.py`, `run_fil.py` and `run_sr.py` look for threads, `ringnet.py`, `train_ring.py`, `fit_ring.py` and `scan_ring.py` train and run the ring detector, `glowfind.py` finds glows, and `known.py` compares positions with the lists of known objects. `ridge.py`, `measure.py`, `othersky.py` and `othertest.py` draw and test the paths, `morecopies.py`, `gleam.py` and `planesurveys.py` make the further tests, `arccircle.py`, `uvtest.py`, `xray.py`, `hicube.py`, `hiarc.py`, `pulsarchance.py`, `planejoint.py` and `copywhere.py` look closer at the finds in our galaxy, `oddlist.py`, `oddmeas.py` and `homepeaks.py` measure the odd shapes, `widelist.py`, `widelobes.py`, `widetest.py` and `widetable.py` the wide glows, `lobe_profile.py` makes the profile of Peyton-R30, `second_check_maps.py` and `second_check_widest.py` are the programs of the second check, and `finds.py` holds the words of the catalog. `skymap.py`, `arcfig.py`, `oddfig.py`, `widefig.py` and the notebook draw the figures, and `shapepics.py`, `widepics.py` and `glowpics.py` the color pictures. The notebook holds the first 400 steps of the search. Later steps, with corrections and the widest glows, were made with the programs in this folder.
 
 ## Where the data come from, and terms
 
@@ -137,6 +146,6 @@ Our own part, the lists, measurements, text, figures and programs, is under the 
 - Peyton-R3 and Peyton-R7 were found in the LOFAR map alone and tested on paths drawn on the same map, which flatters them. Peyton-R7 may be a flaw.
 - For Peyton-R1, R4, R5 and R6 the line of the path comes from visible light, but the stretch was chosen after both maps had been seen.
 - None of the seven finds in our galaxy has a measured distance or speed.
-- The home galaxies of the odd shapes and the widest glows are likely choices, not certain ones, and both were picked by eye.
-- The light of the widest glows depends on how one takes compact sources and jets away. For most of them the second check got values up to 16% lower or higher, for Peyton-R34 28% higher, and for Peyton-R35 two thirds higher. For Peyton-R31, R32, R33 and R37 other telescopes give hints at best.
-- Our program could not read Zenodo, the SIMBAD database was down, and we could not compare positions with the giant radio source candidates of Lao et al. (2026). More of the finds may be known.
+- The home galaxies of the odd shapes and the wide glows are likely choices, not certain ones, and both were picked by eye.
+- The light of the wide glows depends on how one takes compact sources and jets away. For most of them the second check got values up to 16% lower or higher, for Peyton-R34 28% higher, and for Peyton-R35 two thirds higher. For Peyton-R31, R32, R33 and R37 other telescopes give hints at best.
+- Our program could not read Zenodo, the SIMBAD database was down, and the table of the giant radio source candidates of Lao et al. (2026) was not open to us. By the limits of that list, 13 of the 30 finds beyond our galaxy could be in it: Peyton-R8, R10, R12, R13, R15, R16, R20, R21, R22, R25, R27, R28 and R34. More of the finds may be known.
