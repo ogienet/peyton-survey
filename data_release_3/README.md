@@ -2,7 +2,7 @@
 
 Version 1.2, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
-The Peyton Survey looks for anomalies, oddities and curiosities in public space data. Its third round searched a map of the northern sky in radio light, the third data release of the LOFAR Two-metre Sky Survey (LoTSS). This release holds 37 finds, Peyton-R1 to Peyton-R37: seven in our galaxy and 30 beyond it. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton, an amateur astronomer, started the survey and set its goals.
+The Peyton Survey looks for anomalies, oddities and curiosities in public space data. Its third round searched a map of the northern sky in radio light, the third data release of the LOFAR Two-metre Sky Survey (LoTSS). This release holds 37 finds, Peyton-R1 to Peyton-R37: seven in our galaxy and 30 beyond it, nine of them only probably, because we know no home galaxy for them. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton, an amateur astronomer, started the survey and set its goals.
 
 **Others found some of these objects first, in other light.** The columns `first_report` and `first_report_link` in `tables/peyton_catalog_3.csv` say who, when and where. Please cite them, not us, for the discovery of those objects.
 
@@ -148,4 +148,4 @@ Our own part, the lists, measurements, text, figures and programs, is under the 
 - None of the seven finds in our galaxy has a measured distance or speed.
 - The home galaxies of the odd shapes and the wide glows are likely choices, not certain ones, and both were picked by eye.
 - The light of the wide glows depends on how one takes compact sources and jets away. For most of them the second check got values up to 16% lower or higher, for Peyton-R34 28% higher, and for Peyton-R35 two thirds higher. For Peyton-R31, R32, R33 and R37 other telescopes give hints at best.
-- Our program could not read Zenodo, the SIMBAD database was down, and the table of the giant radio source candidates of Lao et al. (2026) was not open to us. By the limits of that list, 13 of the 30 finds beyond our galaxy could be in it: Peyton-R8, R10, R12, R13, R15, R16, R20, R21, R22, R25, R27, R28 and R34. More of the finds may be known.
+- Our program could not read Zenodo, the SIMBAD database was down, and the table of the giant radio source candidates of Lao et al. (2026) was not open to us. By the limits of that list, 13 of the other 30 finds could be in it: Peyton-R8, R10, R12, R13, R15, R16, R20, R21, R22, R25, R27, R28 and R34. More of the finds may be known.
