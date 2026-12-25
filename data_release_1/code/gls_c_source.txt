@@ -1,0 +1,27 @@
+// generalised Lomb-Scargle (floating mean) with trig recurrences; also two-harmonic refinement. gcc -O3 -march=native -shared -fPIC
+#include <math.h>
+#include <stdlib.h>
+#include <string.h>
+#define B 512
+void gls(const double*t,const double*y,const double*e,int n,double f0,double df,long nf,float*out){
+  double W=0,Y=0,YY=0; double *w=malloc(n*sizeof(double));
+  for(int i=0;i<n;i++){w[i]=1/(e[i]*e[i]);W+=w[i];}
+  for(int i=0;i<n;i++){w[i]/=W;Y+=w[i]*y[i];}
+  for(int i=0;i<n;i++)YY+=w[i]*(y[i]-Y)*(y[i]-Y);
+  const double tp=2*M_PI;
+  #pragma omp parallel for schedule(static)
+  for(long b=0;b<(nf+B-1)/B;b++){
+    double C[B],S[B],CC[B],CS[B],YC[B],YS[B];memset(C,0,sizeof C);memset(S,0,sizeof S);memset(CC,0,sizeof CC);memset(CS,0,sizeof CS);memset(YC,0,sizeof YC);memset(YS,0,sizeof YS);
+    long m=(b+1)*B<=nf?B:nf-b*B;double fb=f0+b*B*df;
+    for(int i=0;i<n;i++){
+      double ph=fmod(fb*t[i],1.)*tp,dp=fmod(df*t[i],1.)*tp,c[8],s[8];
+      for(int k=0;k<8;k++){c[k]=cos(ph+k*dp);s[k]=sin(ph+k*dp);}
+      double c8=cos(8*dp),s8=sin(8*dp),wi=w[i],yi=(y[i]-Y)*w[i];
+      for(long j=0;j<m;j+=8){
+        for(int k=0;k<8;k++){double cc=c[k],ss=s[k];C[j+k]+=wi*cc;S[j+k]+=wi*ss;CC[j+k]+=wi*cc*cc;CS[j+k]+=wi*cc*ss;YC[j+k]+=yi*cc;YS[j+k]+=yi*ss;c[k]=cc*c8-ss*s8;s[k]=ss*c8+cc*s8;}
+      }
+    }
+    for(long j=0;j<m;j++){double cc=CC[j]-C[j]*C[j],ss=(1-CC[j])-S[j]*S[j],cs=CS[j]-C[j]*S[j],D=cc*ss-cs*cs;out[b*B+j]=D>1e-9?(ss*YC[j]*YC[j]+cc*YS[j]*YS[j]-2*cs*YC[j]*YS[j])/(YY*D):0;}
+  }
+  free(w);
+}

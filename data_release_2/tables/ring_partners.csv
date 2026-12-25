@@ -1,0 +1,14 @@
+number,redshift,partner_ra_deg,partner_dec_deg,distance_arcsec,distance_kpc,partner_redshift,partner
+Peyton-92,0.43,26.08522,-47.68646,4.5,26,0.36,ring or closed loop
+Peyton-100,0.66,28.62204,-59.2334,4.7,34,0.65,ring or closed loop
+Peyton-127,0.45,35.75579,-58.93984,2.7,16,0.5,ring or closed loop
+Peyton-301,0.78,64.37413,-24.4273,2.8,21,0.79,ring or closed loop
+Peyton-353,0.78,69.82644,-39.72244,4.8,37,0.71,ring or closed loop
+Peyton-526,0.38,138.0384,65.28329,5.2,28,0.42,ring or closed loop
+Peyton-598,0.31,225.08041,76.9622,2.4,11,0.3,ring or closed loop
+Peyton-624,0.38,273.97838,63.66638,5.1,27,0.32,ring or closed loop
+Peyton-626,0.31,274.61265,60.15561,5.0,23,0.42,ring or closed loop
+Peyton-637,0.25,278.88962,66.55141,4.6,19,0.26,ring or closed loop
+Peyton-638,0.31,278.97061,67.66234,6.8,32,0.36,ring or closed loop
+Peyton-327,0.43,66.64421,-35.5575,3.4,20,0.47,disk seen from the side
+Peyton-561,0.17,174.73864,77.56061,3.1,9,0.2,disk seen from the side

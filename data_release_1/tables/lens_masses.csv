@@ -1,0 +1,8 @@
+number,gaia_dr4,einstein_radius_mas,einstein_radius_low,einstein_radius_high,mass_dark_lens,mass_dark_low,mass_dark_high,mass_lens_may_shine,mass_may_shine_low,mass_may_shine_high,gaia_passes,chi2_positions_without_lens,chi2_positions_with_lens,remark
+Peyton-1,4379409552792501376,2.89,2.77,3.01,2.0,1.5,3.1,2.3,1.7,3.6,69,525.0,34.0,"no upper limit, see Table 3 of the paper. Chi-square is from our first program"
+Peyton-3,3292310414861319936,2.36,1.83,2.9,0.46,0.35,0.58,0.49,0.37,0.63,57,57.0,38.0,clear. With the infrared light 0.35 (0.32 to 0.39)
+Peyton-4,5580352296461827584,1.71,1.41,2.02,1.01,0.82,1.21,1.12,0.91,1.35,85,112.0,79.0,clear
+Peyton-5,4201161465044088576,0.96,0.82,1.1,0.09,0.06,0.12,0.1,0.07,0.15,82,111.0,61.0,clear
+Peyton-6,5952322268527918208,1.1,0.94,1.28,0.21,0.17,0.24,0.19,0.16,0.22,74,115.0,76.0,clear. First weighed by Project Aletheia (2026)
+Peyton-7,5958944416543307648,4.75,3.41,6.04,2.9,2.1,3.8,2.9,2.0,3.9,55,106.0,86.0,"tentative, peak at the start of the record. First weighed by Myung (2026)"
+Peyton-16,4106769770557398016,1.92,1.27,2.6,0.64,0.42,0.88,0.76,0.47,1.12,47,34.0,24.0,"tentative, weak shift"
