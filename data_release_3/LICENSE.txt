@@ -1,0 +1,30 @@
+Peyton Survey, Data Release 3
+Copyright (c) 2026 Jason Peyton
+
+The lists, measurements, text and programs in this package are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt them for any purpose, also commercially, as long as you give
+credit, link to the license and say what you changed.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full text:       https://creativecommons.org/licenses/by/4.0/legalcode
+
+What is made from other people's pictures stays under their licenses:
+
+1. LOFAR's radio light. The map in "maps", the pictures in "pictures" and the radio
+   panels of the figures are made from the third data release of the LOFAR Two-metre Sky
+   Survey (Shimwell et al. 2026, doi:10.25606/SURF.LoTSS-DR3), which is under CC BY-SA 4.0,
+   https://creativecommons.org/licenses/by-sa/4.0/ and so are they. We took out the
+   compact sources or left them in, smoothed the maps, joined them and added the colors.
+
+2. The glow of oxygen, sulfur and hydrogen. The blue panels in the pictures of Peyton-R1
+   to R7, Figure 2 (panel b), Figure 3 (panel c) and Figure 4 (panels b and d) show the
+   Northern Sky Narrowband Survey (NSNS DR0.2) by Stefan Ziegenbalg. Those panels stay
+   under his license, CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+3. The visible sky in the pictures of Peyton-R8 to R37 and in Figures 7 and 8:
+   Legacy Surveys / D. Lang (Perimeter Institute), CC BY 4.0, and the Pan-STARRS1 Surveys.
+
+The Westerbork panels of the figures are from WENSS, and panel b of Figure 8 is from GLEAM.
+The names of the surveys and archives do not mean that they endorse this work.

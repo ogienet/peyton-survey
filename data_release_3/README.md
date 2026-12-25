@@ -1,0 +1,125 @@
+# Peyton Survey, Data Release 3
+
+Version 1.0, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+
+The Peyton Survey looks for anomalies, oddities and curiosities in public space data. Its third round searched a map of the northern sky in radio light, the third data release of the LOFAR Two-metre Sky Survey (LoTSS). This release holds 37 finds, Peyton-R1 to Peyton-R37: seven in our galaxy and 30 beyond it. **Every find is a candidate. No astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton started the survey and set its goals.
+
+**Others found some of these objects first, in other light.** The columns `first_report` and `first_report_link` in `tables/peyton_catalog_3.csv` say who, when and where. Please cite them, not us, for the discovery of those objects.
+
+Data Release 2, of the survey's second round, holds ring-shaped galaxies in Euclid's first data release. All releases are at https://github.com/ogienet/peyton-survey.
+
+## How to cite
+
+- Paper: Peyton, J. 2026, The Peyton Survey III: giant radio lobes around UGC 3911, radio light from the Silk Nebula, and other faint oddities in the LOFAR sky.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 3, version 1.0.
+
+## What is in here
+
+| Folder | Holds |
+|---|---|
+| `paper` | The paper as a PDF |
+| `tables` | The lists and measurements described below |
+| `maps` | The LoTSS map without its compact sources |
+| `figures` | The eight figures of the paper |
+| `pictures` | One color picture for each find. Radio light is orange. For the seven finds in our galaxy the glow of oxygen, sulfur or hydrogen stands beside it in blue, and for the others the visible sky lies behind it. `captions.csv` has a caption for each picture and says whose light it shows |
+| `code` | The programs, and a notebook with every cell of the search and what it printed |
+
+Positions are in degrees (J2000). Brightness is per beam: 20 arcseconds for LOFAR, and the beam of the survey named for the others.
+
+**Sigma** is the height of a value above the middle of its copies, divided by their scatter. The copies are the same path moved and turned at random to nearby sky. The scatter is half the width that holds the middle 68% of them. The copies have more outliers than a bell curve, so a sigma cannot be turned into odds, and the number of copies that are as high is the safer guide.
+
+## Tables
+
+**`peyton_catalog_3.csv`**, 37 rows. The columns of the first catalog (`kind`, `object`, position, `what` was seen, `seen_by`, `listed_before`, `evidence`, `note`, `first_report`), and `size`, `redshift`, `size_kpc` (length in kiloparsecs), radio light at 144 and 1,400 MHz and `spectral_index`. `evidence` says how sure we are that the light and its shape are real, not what the thing is: `strong` when a second telescope confirms it or, for a shape, when it stands far above the noise, `fair` when it is probably real but the second telescope is weak or missing, `thin` when it may be a flaw of the map. For Peyton-R30 to R37 the position is that of the likely home galaxy, and the light at 144 MHz is the wide light alone.
+
+*The seven finds in our galaxy*
+
+**`thread_measurements.csv`**, 46 rows. Brightness on each path in every survey that covers it. Light was counted within `half_width_deg` of the path, and the sky beside it from `sky_from_deg` to `sky_to_deg`. `excess_microJy_per_beam` is the mean on the path less that sky. `middle_of_copies`, `scatter_of_copies`, `sigma`, `copies` and `copies_as_high` are the test against the copies. For LOFAR there are four more columns: the highest copy, the sigma with the ordinary standard deviation as the unit, and the count in a second set of 1,500 copies. `path_covered` is the share of the path with data.
+
+**`thread_parts.csv`**, 61 rows. The same for each part of a path.
+
+**`thread_copies_lofar.csv`**, 16,500 rows. The value of each copy in the LOFAR tests. `set` 1 holds the 300 copies that every sigma is based on, `set` 2 the 1,500 more that were drawn for the eight main paths.
+
+**`thread_profiles.csv`**, 313 rows. Brightness in strips beside the paths, by distance, east positive.
+
+**`thread_paths.csv`**, 1,102 rows. The paths, point by point.
+
+**`gleam_test.csv`**, 15 rows. Peyton-R1, R5 and R6 in the four bands of GLEAM, the survey of the Murchison Widefield Array, after the sources of the LoTSS list were taken out. The last row of each find puts the bands together, as a share of the light that LOFAR's value predicts.
+
+**`galactic_plane_surveys.csv`**, 8 rows. Peyton-R3 and R7 in four surveys of the plane of the Milky Way at 1.4 to 4.8 GHz, in millikelvins, beside what an ordinary spectrum and warm gas would give.
+
+**`arc_radius.csv`**, 8 rows. The distance from the center of the circle at which Peyton-R2 is brightest, in eight pieces, in radio and in sulfur light.
+
+**`offset_control.csv`**, 5 rows. How far the radio light lies from the visible light on the five paths drawn on visible light, in degrees. For Peyton-R2 it is measured from the center of the circle, so a negative value is farther in.
+
+**`xray_test.csv`**, 3 rows. ROSAT's soft X-ray background inside the circle of Peyton-R2 divided by that around it, in three bands, and the same at other places as far from the plane of the Milky Way.
+
+**`hydrogen_receding.csv`**, 4 rows. Hydrogen within 3 degrees of the center of that circle in four ranges of velocity, in 10^18 atoms per square centimeter, beside twelve discs of the same size outside it (HI4PI).
+
+**`hydrogen_on_the_arc.csv`**, 257 rows. The 21 cm line of hydrogen on the path of Peyton-R2 less the sky beside it, velocity by velocity, in kelvins, and its height above the copies in sigma.
+
+**`ultraviolet_test.csv`**, 8 rows. The same test on the far-ultraviolet map of GALEX.
+
+**`warm_gas_test.csv`**, 8 rows. The radio light in kelvins (K) beside the most that warm gas could give, worked out from its hydrogen light in rayleighs (R), without dust and with all the dust in front.
+
+*The 22 odd shapes*
+
+**`odd_shapes.csv`**, 22 rows. Radio light at 144 and 1,400 MHz over the same area, size, spectral index, the likely home galaxy with its redshift, length in kiloparsecs, and the score of the second check. Where NVSS shows less than twice its error, `flux_1400_limit_mJy` and the index come from the measured value plus twice the error. `nearest_radio_peak_to_home_arcsec` is the distance from the home galaxy to the nearest peak in the 6 arcsecond map.
+
+*The eight widest glows*
+
+**`wide_glows.csv`**, 11 rows. Peyton-R30 to R37, and three glows that others had reported before us. The light at 144 MHz inside the outline without compact sources and bright jets, the outline's area, longest extent and direction (north through east), the likely home galaxy with its redshift, the length in kiloparsecs, the power, the highest value within 6 arcseconds of the galaxy in the 6 arcsecond map, and the light in GLEAM, WENSS and NVSS from a fit of LOFAR's picture, with its error, its height in sigma and the number of 200 moved copies that are as high. `bright_source_size_arcmin` is the length of the bright inner part, where there is one.
+
+**`widest_patches.csv`**, 257 rows. All patches of the glow map of Stuardi et al. (2026) that are larger than 50 square arcminutes, the largest first, with known objects nearby. `find` names the eight finds and the three that others had reported.
+
+*The tests*
+
+**`high_copies.csv`**, 36 rows. The copies that are as high as the real path in the LOFAR tests, and the place on each of them where the light is brightest.
+
+**`copies_without_spots.csv`**, 10 rows. The same tests after the places behind the high copies were left out.
+
+**`home_peaks.csv`**, 13 rows. For each odd shape with a home galaxy, how close the nearest radio peak lies to it, and how often a random place in the same shape lies within 2.5 arcseconds of one.
+
+**`blind_check.csv`**, 58 rows. Scores that a second instance of the AI gave pictures without knowing which ones were finds.
+
+**`known_objects_found_again.csv`**, 18 rows. Known objects that the search came upon.
+
+*The full lists*
+
+**`long_radio_threads.csv`**, 2,479 rows. Long, thin features in the map, with the answer of the line filter (`strength_in_local_scatter`). The direction on the sky, from north through east, is 90 + 5 x `angle_index_of_36` degrees, less 180 where it comes to 180 or more. Fields overlap, so a thread can be listed twice. Rows with the same number in `place` lie at the same place.
+
+**`threads_with_optical_partner.csv`**, 2,178 rows. Places where a radio thread runs along a thread of oxygen (`oiii`), hydrogen (`halpha`) or sulfur (`sii`) light. `weaker_of_the_two` is the weaker of the two answers, and rows with the same number in `place` lie at the same place.
+
+**`threads_with_mirrored_optical_map.csv`**, 1,386 rows. The same with each optical map mirrored, which shows how many matches chance makes.
+
+**`ring_candidates.csv`**, 25,058 rows. Answers of the ring detector, with its score from 0 to 1. `size_class` 1 is for rings of about 0.7 to 3 arcminutes, 2 for 1.4 to 6 and 4 for 3 to 11. `looked_at_by_eye` marks the ones that were looked at.
+
+**`smooth_glows.csv.gz`**, 48,934 rows. Faint glows found by our own program. `peak` is the highest signal over noise, `area` is in square arcminutes, `rad` is the radius in arcseconds of a circle of that area, `axr` the axis ratio (1 is round), `fill` the share that the glow fills of the circle around it, `sat` the share at the bright end of the scale, `masked` the share behind compact sources, `sb` and `hsb` the median brightness in the 20 and 6 arcsecond maps in millijanskys per beam, `rim` and `rimd` how much brighter the edge is than the middle, in units of the noise (as seen, and smoothed), `noise` the local noise, `bignear` the number of bright pixels close by, `tile` the HEALPix tile (order 6, nested), and `ai` the share that the glow map of Stuardi et al. (2026) marks too.
+
+**`ai_map_patches.csv.gz`**, 149,943 rows. The patches of that glow map, with their position, area and reach.
+
+In the last two lists, seven pairs of columns name a known object that could explain a glow, with its distance in arcminutes (`_sep`): `cluster3822` (galaxy clusters of Stuardi et al. 2026), `wh24` (galaxy clusters of Wen & Han 2024), `galaxy` (nearby galaxies in HyperLEDA), `giant` (giant radio galaxies of Oei et al. 2023 and Mostert et al. 2024), `snr` (supernova remnants of Green 2024), `ring` (known odd radio circles) and `strong` (NVSS sources above 0.7 janskys). `l` and `b` are galactic coordinates.
+
+## Map
+
+`maps/lotss_dr3_without_compact_sources.fits.gz` is the 20 arcsecond map of LoTSS DR3 with bright and compact sources masked, averaged over pixels of 3.4 arcminutes. Our tests used the same map with pixels of 51.5 arcseconds, which `coarse.py` makes. It is a HEALPix map (order 10, NSIDE 1024, nested, equatorial). Values are microjanskys per beam, and -32768 marks places without data.
+
+## Programs
+
+They read the public archives and keep what they download in a folder `.cache`. `rlib.py` and `hips.py` read the maps, `coarse.py` masks the compact sources, `filfind.py`, `run_fil.py` and `run_sr.py` look for threads, `ringnet.py`, `train_ring.py`, `fit_ring.py` and `scan_ring.py` train and run the ring detector, `glowfind.py` finds glows, and `known.py` compares positions with the lists of known objects. `ridge.py`, `measure.py`, `othersky.py` and `othertest.py` draw and test the paths, `morecopies.py`, `gleam.py` and `planesurveys.py` make the further tests, `arccircle.py`, `uvtest.py`, `xray.py`, `hicube.py`, `hiarc.py`, `pulsarchance.py`, `planejoint.py` and `copywhere.py` look closer at the finds in our galaxy, `oddlist.py`, `oddmeas.py` and `homepeaks.py` measure the odd shapes, `widelist.py`, `widelobes.py`, `widetest.py` and `widetable.py` the widest glows, and `finds.py` holds the words of the catalog. `skymap.py`, `arcfig.py`, `oddfig.py`, `widefig.py` and the notebook draw the figures, and `shapepics.py`, `widepics.py` and `glowpics.py` the color pictures. The notebook holds the first 400 steps of the search. Later steps, with corrections and the widest glows, were made with the programs in this folder.
+
+## Where the data come from, and terms
+
+Everything here was made from public archives: LoTSS DR3 (lofar-surveys.org), the Northern Sky Narrowband Survey DR0.2 of Stefan Ziegenbalg, WENSS, GLEAM, TGSS, RACS and NVSS, the Canadian Galactic Plane Survey, the surveys of the Effelsberg and Urumqi telescopes, GALEX, ROSAT, HI4PI, the ATNF pulsar catalog, the Legacy Surveys, Pan-STARRS, NED and the dust maps at IRSA. If you use their measurements, please acknowledge them as each asks.
+
+Our own part, the lists, measurements, text, figures and programs, is under the license CC BY 4.0 (see `LICENSE.txt`). Everything that shows LOFAR's radio light, which is the map, the pictures and the radio panels of the figures, is made from LoTSS DR3 and stays under its license, CC BY-SA 4.0. The blue panels in the pictures of Peyton-R1 to R7 and the visible light in Figures 2, 3 and 4 are from the Northern Sky Narrowband Survey and stay under its license, CC BY-NC-SA 4.0. `LICENSE.txt` has the details.
+
+## Known limits
+
+- LoTSS holds back light that is wider than about half a degree. Wide, smooth glows are fainter in this map than in the sky, or missing.
+- Peyton-R3 and Peyton-R7 were found in the LOFAR map alone and tested on paths drawn on the same map, which flatters them. Peyton-R7 may be a flaw.
+- For Peyton-R1, R4, R5 and R6 the line of the path comes from visible light, but the stretch was chosen after both maps had been seen.
+- None of the seven finds in our galaxy has a measured distance or speed.
+- The home galaxies of the odd shapes and the widest glows are likely choices, not certain ones, and both were picked by eye.
+- The light of the widest glows is uncertain by about 20%. They were found last and have not been through the second check. For Peyton-R31 and R32 no other telescope shows the faint light.
+- Our program could not read Zenodo, the SIMBAD database was down, and we could not compare positions with the giant radio source candidates of Lao et al. (2026). More of the finds may be known.

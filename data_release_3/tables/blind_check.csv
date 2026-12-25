@@ -1,0 +1,59 @@
+test,picture,what,kind,score_of_100
+threads,1,Peyton-R7,same shape moved to empty sky,8
+threads,2,"Peyton-R2, western half",same shape moved to empty sky,4
+threads,3,"Peyton-R1, southern half",real place,89
+threads,4,"Peyton-R2, western half",real place,94
+threads,5,Peyton-R3,same shape moved to empty sky,5
+threads,6,"Peyton-R1, southern half",same shape moved to empty sky,5
+threads,7,Peyton-R4,same shape moved to empty sky,22
+threads,8,Peyton-R6,same shape moved to empty sky,14
+threads,9,"Peyton-R2, eastern half",same shape moved to empty sky,7
+threads,10,Peyton-R5,real place,70
+threads,11,Peyton-R7,same shape moved to empty sky,7
+threads,12,Peyton-R3,real place,93
+threads,13,Peyton-R6,same shape moved to empty sky,7
+threads,14,"Peyton-R2, western half",same shape moved to empty sky,8
+threads,15,ring of Calvera (known),real place,95
+threads,16,Peyton-R5,same shape moved to empty sky,10
+threads,17,"Peyton-R1, northern half",real place,90
+threads,18,Peyton-R7,same shape moved to empty sky,7
+threads,19,Peyton-R4,same shape moved to empty sky,4
+threads,20,"Peyton-R1, northern half",same shape moved to empty sky,12
+threads,21,"Peyton-R1, southern half",same shape moved to empty sky,10
+threads,22,"Peyton-R2, eastern half",same shape moved to empty sky,7
+threads,23,Peyton-R5,same shape moved to empty sky,13
+threads,24,"Peyton-R1, northern half",same shape moved to empty sky,5
+threads,25,Peyton-R3,same shape moved to empty sky,8
+threads,26,Peyton-R3,same shape moved to empty sky,6
+threads,27,"Peyton-R2, western half",same shape moved to empty sky,4
+threads,28,Peyton-R6,real place,88
+threads,29,Peyton-R7,real place,88
+threads,30,Peyton-R4,real place,93
+threads,31,"Peyton-R1, northern half",same shape moved to empty sky,5
+threads,32,"Peyton-R2, eastern half",real place,90
+shapes,1,Peyton-R24,real place,82
+shapes,2,Peyton-R12,real place,93
+shapes,3,Peyton-R19,real place,85
+shapes,4,Peyton-R11,real place,88
+shapes,5,Peyton-R25,real place,96
+shapes,6,Peyton-R20,real place,94
+shapes,7,Peyton-R27,real place,95
+shapes,8,Peyton-R8,real place,97
+shapes,9,planted flaw in the map,planted flaw,3
+shapes,10,Peyton-R26,real place,97
+shapes,11,Peyton-R18,real place,95
+shapes,12,Peyton-R16,real place,84
+shapes,13,Peyton-R15,real place,96
+shapes,14,Peyton-R9,real place,96
+shapes,15,planted flaw in the map,planted flaw,4
+shapes,16,Peyton-R21,real place,87
+shapes,17,Peyton-R22,real place,48
+shapes,18,Peyton-R14,real place,92
+shapes,19,Peyton-R23,real place,96
+shapes,20,Peyton-R13,real place,94
+shapes,21,planted flaw in the map,planted flaw,30
+shapes,22,Peyton-R28,real place,92
+shapes,23,Peyton-R10,real place,62
+shapes,24,Peyton-R29,real place,93
+shapes,25,Peyton-R17,real place,91
+shapes,26,relics of ClG 0217+70 (known),real place,88

@@ -1,0 +1,9 @@
+number,survey,frequency_MHz,beam_arcmin,excess_mK,middle_of_copies,scatter_of_copies,sigma,copies,copies_as_high,path_covered,expected_ordinary_low_mK,expected_ordinary_high_mK,expected_warm_gas_mK,copies_low_enough_to_hide_warm_gas
+Peyton-R3,Canadian Galactic Plane Survey,1420,1.0,29.84,-4.52,22.77,1.5,300,25,0.91,13.51,42.41,105.93,11
+Peyton-R3,"Effelsberg, 21 cm",1408,9.4,60.14,-8.86,35.1,2.0,300,18,0.76,13.85,43.32,107.84,39
+Peyton-R3,"Effelsberg, 11 cm",2695,4.3,13.93,-1.76,8.17,1.9,300,23,0.62,1.98,8.55,27.58,37
+Peyton-R3,"Urumqi, 6 cm",4800,9.5,2.99,-0.53,2.04,1.7,300,17,0.83,0.35,2.02,8.21,16
+Peyton-R7,Canadian Galactic Plane Survey,1420,1.0,65.81,-3.61,34.12,2.0,300,9,0.88,27.27,85.64,213.91,1
+Peyton-R7,"Effelsberg, 21 cm",1408,9.4,18.42,-7.82,47.74,0.5,300,70,1.0,27.97,87.48,217.76,5
+Peyton-R7,"Effelsberg, 11 cm",2695,4.3,1.9,-1.91,11.77,0.3,300,106,1.0,3.99,17.26,55.7,6
+Peyton-R7,"Urumqi, 6 cm",4800,9.5,0.03,-0.57,2.7,0.2,300,112,1.0,0.71,4.08,16.57,5

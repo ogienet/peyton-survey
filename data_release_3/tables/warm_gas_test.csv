@@ -1,0 +1,9 @@
+number,path,radio_excess_K,oxygen_excess_R,oxygen_scatter_R,hydrogen_excess_R,hydrogen_scatter_R,sulfur_excess_R,sulfur_scatter_R,warm_gas_ceiling_K,dust_EBV_lowest,dust_EBV_highest,ceiling_with_all_dust_in_front_K,radio_over_ceiling,radio_over_ceiling_with_dust
+Peyton-R1,drawn on the oxygen light,7.1,0.776,0.029,0.555,0.108,0.468,0.07,0.36,0.035,0.047,0.4,19.7,17.7
+Peyton-R2,drawn on the LOFAR map,8.9,-0.006,0.032,0.538,0.109,0.429,0.064,0.35,0.058,0.164,0.51,25.2,17.5
+Peyton-R2,drawn on the sulfur light,6.8,0.02,0.037,1.369,0.118,1.189,0.069,0.75,0.087,0.164,1.08,9.1,6.3
+Peyton-R3,drawn on the LOFAR map,13.0,0.11,0.093,0.388,0.362,0.333,0.191,0.52,1.008,1.659,20.35,24.9,0.6
+Peyton-R4,drawn on the sulfur light,8.5,0.025,0.05,1.441,0.193,1.317,0.092,0.85,0.313,0.397,2.06,9.9,4.1
+Peyton-R5,drawn on the oxygen light,7.8,1.651,0.063,1.769,0.249,0.836,0.131,1.06,0.077,0.122,1.39,7.3,5.6
+Peyton-R6,drawn on the oxygen light,8.6,0.505,0.058,0.671,0.236,0.414,0.157,0.53,0.054,0.068,0.62,16.1,13.8
+Peyton-R7,drawn on the LOFAR map,26.2,0.142,0.185,-3.735,2.105,-1.435,1.039,1.97,1.089,1.589,66.07,13.3,0.4

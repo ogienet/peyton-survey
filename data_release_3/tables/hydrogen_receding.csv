@@ -1,0 +1,5 @@
+velocity_range_km_s,inside_3_degrees_1e18_per_cm2,median_of_12_discs_outside,lowest_disc,highest_disc
++40 to +165,0.95,1.1,0.16,10.42
++50 to +165,0.47,0.51,-0.15,2.77
++50 to +110,0.08,0.6,0.15,2.56
++60 to +165,0.08,0.61,-0.2,1.19

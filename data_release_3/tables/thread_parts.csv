@@ -1,0 +1,62 @@
+number,path,part,survey,excess_microJy_per_beam,scatter_of_copies,sigma,copies,copies_as_high
+Peyton-R1,drawn on the oxygen light,1,"LOFAR (LoTSS DR3), 144 MHz",27.7,10.6,2.7,120,2
+Peyton-R1,drawn on the oxygen light,2,"LOFAR (LoTSS DR3), 144 MHz",49.3,10.4,4.9,120,0
+Peyton-R1,drawn on the oxygen light,3,"LOFAR (LoTSS DR3), 144 MHz",69.3,14.2,4.9,120,3
+Peyton-R1,drawn on the oxygen light,4,"LOFAR (LoTSS DR3), 144 MHz",61.8,12.7,4.8,120,0
+Peyton-R1,drawn on the oxygen light,5,"LOFAR (LoTSS DR3), 144 MHz",34.1,13.0,2.8,120,2
+Peyton-R2,drawn on the LOFAR map,1,"ASKAP (RACS-low), 888 MHz",2.9,5.4,0.6,120,30
+Peyton-R2,drawn on the LOFAR map,1,"ASKAP (RACS-mid), 1367 MHz",0.9,1.2,0.7,120,30
+Peyton-R2,drawn on the LOFAR map,1,"LOFAR (LoTSS DR3), 144 MHz",61.9,9.3,6.8,120,1
+Peyton-R2,drawn on the LOFAR map,1,"Westerbork (WENSS), 325 MHz",365.3,224.1,1.8,120,5
+Peyton-R2,drawn on the LOFAR map,2,"ASKAP (RACS-low), 888 MHz",1.8,7.3,0.2,120,45
+Peyton-R2,drawn on the LOFAR map,2,"ASKAP (RACS-mid), 1367 MHz",10.3,1.3,8.1,120,0
+Peyton-R2,drawn on the LOFAR map,2,"LOFAR (LoTSS DR3), 144 MHz",49.1,11.0,4.6,120,1
+Peyton-R2,drawn on the LOFAR map,2,"Westerbork (WENSS), 325 MHz",514.7,196.1,2.7,120,1
+Peyton-R2,drawn on the LOFAR map,3,"ASKAP (RACS-low), 888 MHz",0.5,8.5,0.0,120,60
+Peyton-R2,drawn on the LOFAR map,3,"ASKAP (RACS-mid), 1367 MHz",16.1,1.6,10.3,120,0
+Peyton-R2,drawn on the LOFAR map,3,"LOFAR (LoTSS DR3), 144 MHz",63.1,12.1,5.5,120,1
+Peyton-R2,drawn on the LOFAR map,3,"Westerbork (WENSS), 325 MHz",1150.9,206.4,5.7,120,0
+Peyton-R2,drawn on the LOFAR map,4,"ASKAP (RACS-low), 888 MHz",10.3,8.8,1.3,120,15
+Peyton-R2,drawn on the LOFAR map,4,"ASKAP (RACS-mid), 1367 MHz",-1.3,1.3,-0.9,120,100
+Peyton-R2,drawn on the LOFAR map,4,"LOFAR (LoTSS DR3), 144 MHz",47.9,15.5,3.1,120,1
+Peyton-R2,drawn on the LOFAR map,4,"Westerbork (WENSS), 325 MHz",732.1,184.8,4.1,120,0
+Peyton-R2,drawn on the LOFAR map,5,"ASKAP (RACS-low), 888 MHz",32.3,12.8,2.7,120,3
+Peyton-R2,drawn on the LOFAR map,5,"ASKAP (RACS-mid), 1367 MHz",2.9,1.4,2.0,120,5
+Peyton-R2,drawn on the LOFAR map,5,"LOFAR (LoTSS DR3), 144 MHz",76.3,15.1,5.0,120,2
+Peyton-R2,drawn on the LOFAR map,5,"Westerbork (WENSS), 325 MHz",818.2,190.3,4.3,120,1
+Peyton-R3,drawn on the LOFAR map,1,"LOFAR (LoTSS DR3), 144 MHz",85.1,27.7,2.9,120,3
+Peyton-R3,drawn on the LOFAR map,1,"VLA (NVSS), 1400 MHz",22.5,25.8,0.8,120,27
+Peyton-R3,drawn on the LOFAR map,1,"Westerbork (WENSS), 325 MHz",408.0,406.8,0.9,120,20
+Peyton-R3,drawn on the LOFAR map,2,"LOFAR (LoTSS DR3), 144 MHz",108.2,30.2,3.6,120,1
+Peyton-R3,drawn on the LOFAR map,2,"VLA (NVSS), 1400 MHz",54.3,23.0,2.6,120,0
+Peyton-R3,drawn on the LOFAR map,2,"Westerbork (WENSS), 325 MHz",1177.8,448.2,2.6,120,1
+Peyton-R3,drawn on the LOFAR map,3,"LOFAR (LoTSS DR3), 144 MHz",55.2,30.8,1.8,120,6
+Peyton-R3,drawn on the LOFAR map,3,"VLA (NVSS), 1400 MHz",15.3,26.9,0.4,120,42
+Peyton-R3,drawn on the LOFAR map,3,"Westerbork (WENSS), 325 MHz",327.3,429.0,0.4,120,38
+Peyton-R4,drawn on the sulfur light,1,"LOFAR (LoTSS DR3), 144 MHz",30.6,16.4,1.9,120,11
+Peyton-R4,drawn on the sulfur light,1,"VLA (NVSS), 1400 MHz",33.8,19.0,1.9,120,4
+Peyton-R4,drawn on the sulfur light,1,"Westerbork (WENSS), 325 MHz",756.1,205.4,3.8,120,0
+Peyton-R4,drawn on the sulfur light,2,"LOFAR (LoTSS DR3), 144 MHz",85.5,15.3,5.5,120,1
+Peyton-R4,drawn on the sulfur light,2,"VLA (NVSS), 1400 MHz",16.9,22.5,0.8,120,23
+Peyton-R4,drawn on the sulfur light,2,"Westerbork (WENSS), 325 MHz",586.0,195.4,2.9,120,1
+Peyton-R4,drawn on the sulfur light,3,"LOFAR (LoTSS DR3), 144 MHz",54.5,15.5,3.3,120,5
+Peyton-R4,drawn on the sulfur light,3,"VLA (NVSS), 1400 MHz",2.9,19.7,0.2,120,58
+Peyton-R4,drawn on the sulfur light,3,"Westerbork (WENSS), 325 MHz",483.2,222.1,2.3,120,5
+Peyton-R5,drawn on the oxygen light,1,"ASKAP (RACS-low), 888 MHz",25.3,10.1,2.4,120,5
+Peyton-R5,drawn on the oxygen light,1,"ASKAP (RACS-mid), 1367 MHz",2.3,1.7,1.2,120,12
+Peyton-R5,drawn on the oxygen light,1,"LOFAR (LoTSS DR3), 144 MHz",48.8,26.5,1.9,120,5
+Peyton-R5,drawn on the oxygen light,1,"VLA (NVSS), 1400 MHz",68.0,20.8,3.0,120,0
+Peyton-R5,drawn on the oxygen light,2,"ASKAP (RACS-low), 888 MHz",1.5,9.2,0.1,120,55
+Peyton-R5,drawn on the oxygen light,2,"ASKAP (RACS-mid), 1367 MHz",-1.3,1.2,-1.0,120,103
+Peyton-R5,drawn on the oxygen light,2,"LOFAR (LoTSS DR3), 144 MHz",24.6,22.7,1.1,120,17
+Peyton-R5,drawn on the oxygen light,2,"VLA (NVSS), 1400 MHz",-56.5,17.8,-3.1,120,119
+Peyton-R5,drawn on the oxygen light,3,"ASKAP (RACS-low), 888 MHz",26.1,8.4,3.0,120,0
+Peyton-R5,drawn on the oxygen light,3,"ASKAP (RACS-mid), 1367 MHz",1.4,1.3,1.0,120,23
+Peyton-R5,drawn on the oxygen light,3,"LOFAR (LoTSS DR3), 144 MHz",68.3,30.2,2.3,120,3
+Peyton-R5,drawn on the oxygen light,3,"VLA (NVSS), 1400 MHz",42.8,16.2,2.5,120,2
+Peyton-R5,drawn on the oxygen light,4,"ASKAP (RACS-low), 888 MHz",5.4,8.0,0.5,120,35
+Peyton-R5,drawn on the oxygen light,4,"ASKAP (RACS-mid), 1367 MHz",3.5,1.2,3.0,120,0
+Peyton-R5,drawn on the oxygen light,4,"LOFAR (LoTSS DR3), 144 MHz",71.6,26.6,2.6,120,0
+Peyton-R5,drawn on the oxygen light,4,"VLA (NVSS), 1400 MHz",49.4,16.0,3.1,120,2
+Peyton-R6,drawn on the oxygen light,1,"LOFAR (LoTSS DR3), 144 MHz",73.3,13.9,5.4,120,1
+Peyton-R6,drawn on the oxygen light,2,"LOFAR (LoTSS DR3), 144 MHz",39.1,15.5,2.6,120,5

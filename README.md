@@ -1,6 +1,6 @@
 # The Peyton Survey: oddities in public space data
 
-The Peyton Survey goes through public space data, from Voyager to Euclid and Roman, and looks for whatever does not fit: stars that change once and never again, galaxies with strange shapes, pictures unlike all others. This repository holds the lists, measurements, pictures, papers and programs of each round.
+The Peyton Survey goes through public space data, from Voyager to Euclid and Roman and the radio sky, and looks for whatever does not fit: stars that change once and never again, galaxies with strange shapes, faint radio light that no list explains, pictures unlike all others. This repository holds the lists, measurements, pictures, papers and programs of each round.
 
 **Every find is a candidate. No astronomer has reviewed any of it yet.** The papers are on alphaXiv and have not been peer reviewed.
 
@@ -14,25 +14,30 @@ The Peyton Survey goes through public space data, from Voyager to Euclid and Rom
 | --- | --- | --- | --- | --- |
 | The Peyton Survey | 1 | 28 stars that brightened once as if a gravitational lens had passed, 9 stars that dimmed or changed, 30 odd galaxies in the first public Roman pictures, 30 Voyager pictures | Peyton-1 to Peyton-67, pictures P1 to P30 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities) |
 | The Peyton Survey II | 2 | 575 ring-shaped galaxies in Euclid's first data release | Peyton-68 to Peyton-642 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies) |
+| The Peyton Survey III | 3 | Faint, spread-out radio light in the northern sky (LOFAR): 7 threads and shells in our galaxy, 22 radio sources with odd shapes and the 8 widest glows beyond it | Peyton-R1 to Peyton-R37 | [PDF](data_release_3/paper/Peyton%20Survey%20Data%20Release%203%20paper.pdf) |
 
-A number is never reused or changed once it is public. A find that turns out to be someone else's keeps its row, with the credit.
+A number is never reused or changed once it is public. Radio finds have a list of their own, with an R. A find that turns out to be someone else's keeps its row, with the credit.
 
 ## Start here
 
 - `peyton_catalog_all.csv`: every find so far, one row each, with position, what it is, how good the evidence is and who had it first. `data_release` says which round it comes from.
 - `peyton_pictures.csv`: the Voyager pictures, with spacecraft, date and frame number.
-- `data_release_1/` and `data_release_2/`: one folder for each round. Each has its own `README.md`, which explains every table and column, and the paper as a PDF.
-- `data_release_2/pictures/`: one color picture for each of the 575 rings.
+- `data_release_1/`, `data_release_2/` and `data_release_3/`: one folder for each round. Each has its own `README.md`, which explains every table and column, and the paper as a PDF.
+- `data_release_2/pictures/` and `data_release_3/pictures/`: one color picture for each of the 575 rings and each of the 37 radio finds.
+- `data_release_3/maps/`: the northern sky in radio light without its compact sources, as a HEALPix map.
 
-## Two to look at first
+## Four to look at first
 
 - **Peyton-1** (Gaia DR4 4379409552792501376) brightened by 35% in September 2017 while Gaia saw its position shift, as a heavy object passing in front would make it do. We estimate 2.0 solar masses for the lens (1.5 to 3.1), at least 0.8 of them dark. J. J. Kim reported the brightening first, and B. Jordan tested the star for a companion.
 - **Peyton-2** (TYC 5360-1167-1) is a star with warm dust that keeps losing part of its light. It dipped in 2001, 2005, 2019, 2020 and again in late 2026. J. J. Kim reported it first. The next dip may come in the middle of January 2027.
+- **Peyton-R30** is a pair of faint radio lobes 42 arcminutes long, wider on the sky than the full Moon, that touch at the nearby galaxy UGC 3911. If this galaxy made them, they are 1.5 megaparsecs long. The Murchison Widefield Array sees them too. We found no earlier report.
+- **Peyton-R2** is an arc in Auriga 8 degrees long that shines in radio and in sulfur light, on a circle 10 degrees across. It may be the edge of a very old supernova remnant that is on no list. LOFAR and Westerbork both see it.
 
 ## Releases
 
 | Release | Date | Changes |
 | --- | --- | --- |
+| Data Release 3 | December 24, 2026 | First version. `peyton_catalog_all.csv` has the 37 radio finds too, 679 in all |
 | Data Releases 1 and 2 | December 24, 2026 | First version of both. The caption of picture P1 is corrected; the first paper still has the old wording |
 
 Later rounds will be added here as new folders. Published files are not changed without a note in this table.
@@ -43,8 +48,10 @@ Each `code/` folder holds the programs as they were run, with a notebook of the 
 
 ## Sources
 
-ESA Gaia DR4; ZTF, NEOWISE, WISE, 2MASS and the unTimely catalog through IRSA; ASAS-SN; ASAS-3; ATLAS (Peyton-1 only, from J. J. Kim, [doi:10.5281/zenodo.25308510](https://doi.org/10.5281/zenodo.25308510), CC BY 4.0); the Fermi Science Support Center; the Roman archive at the Space Telescope Science Institute; the Voyager pictures of the Planetary Data System's Ring-Moon Systems Node; Euclid Data Release 1 through the NASA/IPAC Infrared Science Archive; the NASA/IPAC Extragalactic Database.
+ESA Gaia DR4; ZTF, NEOWISE, WISE, 2MASS and the unTimely catalog through IRSA; ASAS-SN; ASAS-3; ATLAS (Peyton-1 only, from J. J. Kim, [doi:10.5281/zenodo.25308510](https://doi.org/10.5281/zenodo.25308510), CC BY 4.0); the Fermi Science Support Center; the Roman archive at the Space Telescope Science Institute; the Voyager pictures of the Planetary Data System's Ring-Moon Systems Node; Euclid Data Release 1 through the NASA/IPAC Infrared Science Archive; the NASA/IPAC Extragalactic Database. For the radio sky: LoTSS Data Release 3 of the LOFAR surveys collaboration ([doi:10.25606/SURF.LoTSS-DR3](https://doi.org/10.25606/SURF.LoTSS-DR3)), the Northern Sky Narrowband Survey of Stefan Ziegenbalg, WENSS, GLEAM, TGSS, RACS, NVSS, the Canadian Galactic Plane Survey, HI4PI, GALEX, ROSAT, the Legacy Surveys and Pan-STARRS1.
 
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the lists, fits, figures, texts and programs. You may use and share them if you credit the Peyton Survey (Jason Peyton) and link to the paper. The measurements and pictures come from public archives, which ask for their own credit: Euclid pictures ESA/Euclid/Euclid Consortium/NASA, Roman pictures NASA, STScI, Caltech/IPAC, Voyager pictures NASA/JPL.
+
+In `data_release_3`, everything that shows LOFAR's radio light (the map, the pictures and parts of the figures) is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like the maps it is made from, and the pictures of glowing oxygen, sulfur and hydrogen are under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Its `LICENSE.txt` has the details.

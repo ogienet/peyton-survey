@@ -1,0 +1,4 @@
+band,energy,inside_over_around,other_places,median_there,scatter_there,lowest,highest
+RASS Background 2,1/4 keV,1.006,11,0.987,0.065,0.902,1.155
+RASS Background 5,3/4 keV,1.028,8,0.964,0.075,0.891,1.124
+RASS Background 7,1.5 keV,0.938,7,1.016,0.033,0.935,1.059

@@ -1,0 +1,11 @@
+number,path,left_out,value_microJy_per_beam,copies,as_high,highest_copy,height_in_ordinary_scatter
+Peyton-R1,drawn on the oxygen light,,48.2,1800,0,30.0,7.3
+Peyton-R2,drawn on the LOFAR map,,60.4,1800,0,38.4,9.0
+Peyton-R2,drawn on the sulfur light,,46.4,1800,1,47.9,5.4
+Peyton-R3,drawn on the LOFAR map,,87.9,1800,4,113.0,3.4
+Peyton-R4,drawn on the sulfur light,,57.7,1800,14,192.5,3.8
+Peyton-R4,drawn on the sulfur light,75.25 +46.67 within 1.9 degrees,57.7,1800,0,53.6,5.0
+Peyton-R5,drawn on the oxygen light,,52.8,1800,5,64.8,3.3
+Peyton-R6,drawn on the oxygen light,,58.3,1800,12,161.8,3.9
+Peyton-R6,drawn on the oxygen light,110.38 +27.71 within 0.35 degrees; 113.42 +23.07 within 0.35 degrees,58.3,1800,0,51.8,4.6
+Peyton-R7,drawn on the LOFAR map,,177.7,1800,0,169.6,4.7

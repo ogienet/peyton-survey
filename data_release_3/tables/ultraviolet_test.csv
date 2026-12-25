@@ -1,0 +1,9 @@
+number,path,survey,excess_counts_per_s_per_pixel,scatter_of_copies,sigma,copies,copies_as_high,path_covered
+Peyton-R2,drawn on the LOFAR map,"GALEX (GR6/7), far ultraviolet",-1.16e-05,1.65e-05,-0.7,300,230,0.87
+Peyton-R2,drawn on the sulfur light,"GALEX (GR6/7), far ultraviolet",4.62e-06,1.73e-05,0.3,300,123,0.76
+Peyton-R1,drawn on the oxygen light,"GALEX (GR6/7), far ultraviolet",3.69e-05,1.10e-05,3.2,300,0,0.76
+Peyton-R1,"southern half, bright strand, drawn on the oxygen light","GALEX (GR6/7), far ultraviolet",8.96e-05,1.35e-05,6.6,300,0,0.98
+Peyton-R1,"southern half, eastern strand, drawn on the oxygen light","GALEX (GR6/7), far ultraviolet",7.64e-06,1.74e-05,0.4,300,98,0.88
+Peyton-R4,drawn on the sulfur light,"GALEX (GR6/7), far ultraviolet",3.05e-05,2.96e-05,1.1,300,46,0.99
+Peyton-R5,drawn on the oxygen light,"GALEX (GR6/7), far ultraviolet",1.26e-04,1.94e-05,6.5,300,0,0.91
+Peyton-R6,drawn on the oxygen light,"GALEX (GR6/7), far ultraviolet",3.24e-05,2.41e-05,1.3,300,32,1.0
