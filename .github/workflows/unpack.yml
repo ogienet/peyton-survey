@@ -1,0 +1,23 @@
+# A data release is uploaded as zip files into incoming/. This unpacks them into the repository and removes the zips.
+name: unpack
+on:
+  push:
+    branches: [main]
+    paths: ['incoming/*.zip']
+permissions:
+  contents: write
+concurrency: unpack
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -e
+          for z in incoming/*.zip; do unzip -o -q "$z" -x '.github/*' -d .; done
+          rm -rf incoming
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Unpack the uploaded files"
+          git push
