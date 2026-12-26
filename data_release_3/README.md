@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 3
 
-Version 1.2, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.3, December 25, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. Its third round searched a map of the northern sky in radio light, the third data release of the LOFAR Two-metre Sky Survey (LoTSS). This release holds 37 finds, Peyton-R1 to Peyton-R37: seven in our galaxy and 30 beyond it, nine of them only probably, because we know no home galaxy for them. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton, an amateur astronomer, started the survey and set its goals.
 
@@ -10,10 +10,19 @@ Data Release 2, of the survey's second round, holds ring-shaped galaxies in Eucl
 
 ## How to cite
 
-- Paper: Peyton, J. 2026, The Peyton Survey III: giant radio lobes around UGC 3911, radio light from the Silk Nebula, and other faint oddities in the LOFAR sky, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula (version 3 goes with this release)
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 3, version 1.2.
+- Paper: Peyton, J. 2026, The Peyton Survey III: giant radio lobes around UGC 3911, radio light from the Silk Nebula, and other faint oddities in the LOFAR sky, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula (version 4 goes with this release)
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 3, version 1.3.
 
 The finds are on SkyDex, too: https://skydex.org/peyton-survey-3-radio-sky
+
+## What changed in version 1.3
+
+Only texts changed, no measurement.
+
+- **Zenodo has been read,** as far as its smaller files go. No deposit there describes one of the odd shapes or wide glows. Peyton-R9, R15, R23 and R29 are there in a list of ordinary radio galaxies (Wong et al. 2025, Radio Galaxy Zoo Data Release 1).
+- **For 19 of the 22 odd shapes we found no report of their shape.** The paper had said so of all 22, although it names Horton et al. (2025) and Lao et al. (2025) for Peyton-R9, R15 and R29.
+- **The catalog names the LOFAR team's glow map** (Stuardi et al. 2026) at Peyton-R30 to R37, which come from it.
+- Capetti et al. (2022) are credited for an earlier look at Peyton-R29 with LOFAR.
 
 ## What changed in version 1.2
 
@@ -148,4 +157,4 @@ Our own part, the lists, measurements, text, figures and programs, is under the 
 - None of the seven finds in our galaxy has a measured distance or speed.
 - The home galaxies of the odd shapes and the wide glows are likely choices, not certain ones, and both were picked by eye.
 - The light of the wide glows depends on how one takes compact sources and jets away. For most of them the second check got values up to 16% lower or higher, for Peyton-R34 28% higher, and for Peyton-R35 two thirds higher. For Peyton-R31, R32, R33 and R37 other telescopes give hints at best.
-- Our program could not read Zenodo, the SIMBAD database was down, and the table of the giant radio source candidates of Lao et al. (2026) was not open to us. By the limits of that list, 13 of the other 30 finds could be in it: Peyton-R8, R10, R12, R13, R15, R16, R20, R21, R22, R25, R27, R28 and R34. More of the finds may be known.
+- On Zenodo we read only files up to 25 megabytes (359 of them, on December 25, 2026). The SIMBAD database has been down since December 20, and the table of the giant radio source candidates of Lao et al. (2026) was not open to us. By the limits of that list, 13 of the other 30 finds could be in it: Peyton-R8, R10, R12, R13, R15, R16, R20, R21, R22, R25, R27, R28 and R34. More of the finds may be known.
