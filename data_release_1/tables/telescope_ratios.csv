@@ -1,0 +1,31 @@
+number,survey,band,rise_over_model,error,points,share_of_light,note
+Peyton-1,ASAS-SN,V,0.975,0.049,28,0.88,
+Peyton-3,ASAS-SN,V,1.065,0.015,1,1.00,
+Peyton-5,ASAS-SN,V,1.029,0.033,8,0.82,
+Peyton-6,ASAS-SN,V,0.645,0.006,18,0.33,Neighbors shine into the same pixels
+Peyton-6,ASAS-SN,g,0.598,0.005,16,0.33,Neighbors shine into the same pixels
+Peyton-8,ASAS-SN,g,0.142,0.002,82,0.06,Neighbors shine into the same pixels
+Peyton-9,ASAS-SN,V,0.828,0.081,5,0.20,Neighbors shine into the same pixels
+Peyton-9,ASAS-SN,g,0.863,0.079,9,0.20,Neighbors shine into the same pixels
+Peyton-9,ZTF,g,1.125,0.034,4,,
+Peyton-9,ZTF,r,1.004,0.049,3,,
+Peyton-10,ASAS-SN,g,0.811,0.056,34,0.35,Neighbors shine into the same pixels
+Peyton-10,ZTF,g,1.261,0.182,2,,
+Peyton-10,ZTF,r,0.812,0.097,7,,
+Peyton-11,ZTF,g,1.133,0.057,2,,
+Peyton-11,ZTF,r,0.988,0.047,1,,
+Peyton-13,ZTF,r,1.068,0.055,21,,
+Peyton-17,ASAS-SN,g,0.021,0.025,61,0.01,Neighbors shine into the same pixels
+Peyton-19,ASAS-SN,g,0.058,0.005,,0.05,Light of the star that ASAS-SN lists 4.5 arcseconds away; our star falls into the same pixels
+Peyton-19,ZTF,r,1.080,0.038,2,,
+Peyton-20,ASAS-SN,g,1.570,0.284,71,0.76,
+Peyton-20,ZTF,g,1.053,0.040,27,,
+Peyton-20,ZTF,i,0.927,0.072,12,,
+Peyton-20,ZTF,r,0.981,0.032,32,,
+Peyton-23,ASAS-SN,V,0.839,0.658,10,1.00,
+Peyton-23,ASAS-SN,g,-0.008,0.753,15,1.00,
+Peyton-24,ASAS-SN,g,-0.001,0.047,44,0.04,Neighbors shine into the same pixels
+Peyton-26,ASAS-SN,V,0.870,0.142,1,0.24,Neighbors shine into the same pixels
+Peyton-27,ASAS-SN,V,1.142,0.178,12,0.43,Neighbors shine into the same pixels
+Peyton-28,ASAS-SN,V,0.213,0.081,15,0.10,Neighbors shine into the same pixels
+Peyton-29,ASAS-SN,g,1.323,0.050,15,1.00,"ASAS-SN gives the quiet star 15% less light than the colors in Gaia suggest, which makes the rise look larger"

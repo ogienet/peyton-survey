@@ -1,0 +1,33 @@
+dip,source,start_BJD,e_start,start_UT,lowest_BJD,e_lowest,lowest_UT,depth_pct,e_depth,below_normal_pct,end_BJD,fall_d,half_fall_d,half_rise_d,lost_light_from_white_star_arcsec,e_pos,sigma_from_red_star,verdict,shape
+A,TESS S107,2461264.062,0.1175,2026-08-11 13:32,2461264.7307,0.0439,2026-08-12 05:35,1.4748,0.1203,1.5836,2461269.3957,0.6687,0.2798,0.9286,2.1542,0.6754,12.3097,"real, this star","fall 3x faster than recovery, tail of 5 d"
+B,TESS S107,2461274.6978,0.1082,2026-08-22 04:47,2461275.4899,0.2197,2026-08-22 23:47,1.2355,0.1001,1.4609,,0.7921,0.5939,0.4061,0.3771,0.731,9.0885,"real, this star (first part of C)","steep fall, flat floor, partial recovery"
+C,TESS S107,2461276.0489,0.1051,2026-08-23 13:12,2461276.6029,0.0206,2026-08-24 02:30,3.734,0.0822,4.4527,2461277.6184,0.554,0.3735,0.4044,1.1921,0.6824,10.5448,"real, this star; fall cut by a data gap, bright sky, seen from the ground too","half level crossed inside the data gap, so fall 0.13-0.34 d against rise 0.40 d; weak tail 3 d"
+D,TESS S107,2461280.2296,0.0835,2026-08-27 17:32,2461280.3081,0.0117,2026-08-27 19:25,0.7417,0.1076,0.9122,2461280.3964,0.0786,0.0785,0.0743,,,,"below 1%, listed for completeness",
+F,TESS S108,2461300.5666,0.0226,2026-09-17 01:35,2461301.1591,0.0325,2026-09-17 15:48,1.9381,0.0963,2.0237,2461303.1877,0.5925,0.3466,0.4173,1.149,0.4666,13.555,"real, this star","nearly symmetric core, then a 1% shoulder for 1.5 d"
+H,TESS S108,2461308.91,0.1026,2026-09-25 09:48,2461309.2366,0.01,2026-09-25 17:39,1.556,0.1245,2.2037,2461309.4798,0.3266,0.1457,0.1598,0.3327,0.4606,14.3465,"real, this star",symmetric
+I,TESS S108,2461310.736,0.105,2026-09-27 05:38,2461311.0592,0.0282,2026-09-27 13:23,1.3259,0.1014,1.8152,2461311.4661,0.3233,0.2182,0.3096,0.3484,0.5654,12.0115,"real, this star",nearly symmetric
+J,TESS S109,2461324.7138,0.0252,2026-10-11 05:04,2461325.9123,0.01,2026-10-12 09:50,8.6743,0.2411,8.588,2461328.3542,1.1984,0.7805,0.5113,0.4767,0.517,11.8682,"real, this star, seen from the ground too","fall 1.2 d with a step, recovery 2.4 d or more"
+K,TESS S109,2461337.8883,0.0105,2026-10-24 09:14,2461339.3328,0.01,2026-10-25 19:54,19.796,0.2448,19.9294,,1.4444,0.3667,1.939,0.2021,0.5104,12.3457,"real, this star, seen from the ground too","half level crossed inside the data gap (fall 0.38-0.59 d), rise 1.94 d; not over at the end of the sector"
+L,TESS S110,2461350.2302,0.072,2026-11-05 17:25,2461351.2433,0.0479,2026-11-06 17:44,1.116,0.0743,1.8073,2461351.9351,1.0132,0.6277,0.4001,1.9541,0.653,10.3434,"real, this star; lowest point next to a data gap",too shallow to say
+M,TESS S110,2461356.6541,0.0301,2026-11-12 03:35,2461356.8093,0.01,2026-11-12 07:19,1.8545,0.1026,1.9993,2461357.1726,0.1553,0.0812,0.0855,1.0578,0.5247,10.596,"real, this star","symmetric, 0.5 d in all"
+N,TESS S110,2461363.7923,0.0101,2026-11-19 06:54,2461365.0096,0.01,2026-11-20 12:07,17.1884,0.1069,17.1766,,1.2173,0.7396,0.7883,0.87,0.5025,12.7504,"real, this star, seen from the ground too; second low 6.1% on 2026-11-22/23","symmetric at half depth, then second low and long tail; not over at the end of the data"
+P,ASAS-SN g,2461390.3604,0.4453,2026-12-15 20:31,2461391.5163,0.3,2026-12-17 00:15,27.1757,1.0,27.1757,2461395.8,,,,,,,"real, four cameras, ground only; start known only to +-0.45 d","fall within 0.2-1.1 d, recovery about 4 d"
+ground 2018-07-24,ASAS-SN bn_g,,,,2458323.6889,,2018-07-24 04:36,4.0971,1.0,4.0971,,,,,,,,"doubtful, leaning real: 4% low in three cameras on the first two nights of the season, but mostly flagged images",
+ground 2018-09-02,ASAS-SN bb_V,,,,2458364.1209,,2018-09-02 14:55,12.6327,1.0,12.6327,,,,,,,,"very likely real (one camera, one visit)",
+ground 2018-09-15,ASAS-SN bj_g,,,,2458376.8385,,2018-09-15 08:06,6.9347,1.0,6.9347,,,,,,,,"real (two cameras, two nights)",
+ground 2018-12-11,ASAS-SN bj_g,,,,2458463.5757,,2018-12-11 01:41,14.0117,1.0,14.0117,,,,,,,,"real (two cameras, four visits)",
+ground 2019-02-23,ASAS-SN bj_g,,,,2458537.6188,,2019-02-23 02:47,57.476,1.0,57.476,,,,,,,,"real (two cameras, three visits)",
+ground 2019-03-08,ASAS-SN bj_g,,,,2458550.63,,2019-03-08 03:04,94.956,1.0,94.956,,,,,,,,"very likely real (one camera, one visit); look at the images first",
+ground 2020-10-30,ASAS-SN bF_g,,,,2459152.7267,,2020-10-30 05:21,16.0508,1.0,16.0508,,,,,,,,likely real (two cameras) although ASAS-SN marks the images not good,
+ground 2021-11-12,ASAS-SN bn_g,,,,2459531.3903,,2021-11-12 21:15,18.0577,1.5061,18.0577,,,,,,,,"doubtful (image marked not good, the two reductions disagree)",
+ground 2023-04-05,ASAS-SN bF_g,,,,2460039.5481,,2023-04-05 01:09,12.1294,1.6085,12.1294,,,,,,,,"likely real (one good visit, a poor one the night before)",
+ground 2023-11-16,ASAS-SN bj_g,,,,2460264.7048,,2023-11-16 04:48,6.124,1.0,6.124,,,,,,,,likely real (one camera),
+ground 2024-01-06,ASAS-SN cB_g,,,,2460315.9462,,2024-01-06 10:35,4.0508,1.0,4.0508,,,,,,,,real but shallow (two cameras),
+ground 2025-02-19,ASAS-SN bj_g,,,,2460725.6801,,2025-02-19 04:15,10.1888,1.0891,10.1888,,,,,,,,real (four cameras),
+S6 Dec17,TESS S6,,,,2458469.9844,,2018-12-17 11:29,1.3679,0.2,,,,,,3.0257,0.6219,14.827,"real, shallow",
+S6 Jan1,TESS S6,,,,2458484.9009,,2019-01-01 09:29,1.4446,0.2,,,,,,0.6875,0.4841,13.817,"real, shallow",
+S33 short,TESS S33,,,,2459207.5188,,2020-12-24 00:19,1.2132,0.2,,,,,,1.637,0.5196,14.8698,"real, shallow",
+S87 orbit1,TESS S87,,,,2460663.8128,,2024-12-19 07:22,3.0232,0.2,,,,,,16.3139,3.2107,7.0213,artifact of scattered light (position 15 arcsec off),
+S87 orbit2,TESS S87,,,,2460677.8545,,2025-01-02 08:23,2.5273,0.2,,,,,,8.0275,1.1672,12.4716,artifact of scattered light (position 8 arcsec off),
+S87 end,TESS S87,,,,2460687.4793,,2025-01-11 23:23,2.202,0.2,,,,,,0.3548,1.1492,5.8606,"likely real drop, not recovered by the end of the sector",
+S98 Nov25,TESS S98,,,,2461005.2292,,2025-11-25 17:23,2.9744,0.2,,,,,,1.8224,0.6781,9.8374,"likely real, but at the peak of scattered light",

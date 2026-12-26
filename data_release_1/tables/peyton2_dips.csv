@@ -1,0 +1,29 @@
+date,lost_light,seen_by,remarks
+"Sep 2, 2018",12%,ASAS-SN,"One visit of three exposures, in the V band"
+"Sep 15, 2018",7%,ASAS-SN,3% in a second camera the next day
+"Dec 10 and 11, 2018",14%,ASAS-SN,Two cameras
+"Dec 17, 2018",1% to 2%,TESS,
+"Jan 1, 2019",1%,TESS,
+"Feb 22 and 23, 2019",58%,ASAS-SN,"One camera, and 14% in a second one 15 hours later"
+"Mar 8, 2019",95%,ASAS-SN,"Doubtful: one visit, normal a day before, images not looked at"
+late Mar 2019 to Mar 2020,up to 29%,"ASAS-SN, Gaia",Many dips
+"Oct 30, 2020",16%,ASAS-SN,"Two cameras, images marked as not good"
+"Dec 24, 2020",1%,TESS,Seen by volunteers in 2021
+"Apr 5, 2023",12%,ASAS-SN,One visit
+"Nov 16, 2023",6%,ASAS-SN,One camera
+"Jan 6, 2024",4%,ASAS-SN,Two cameras
+"Jan 11, 2025",2%,TESS,Not over when the data end
+"Feb 18 to 25, 2025",11%,ASAS-SN,Four cameras
+"Nov 25, 2025",3%,TESS,While stray light was strong
+"Aug 11, 2026",1.5%,TESS,"Fast start, tail of five days"
+"Aug 22, 2026",1.2%,TESS,Runs into the next one
+"Aug 23, 2026",4%,"TESS, ASAS-SN",
+"Sep 17, 2026",2%,TESS,
+"Sep 25, 2026",1.6%,TESS,
+"Sep 27, 2026",1.5%,TESS,
+"Oct 11, 2026",9%,"TESS, ASAS-SN",Lowest on Oct 12
+"Oct 24, 2026",20%,"TESS, ASAS-SN","Lowest on Oct 25, slow recovery of a week"
+"Nov 5 or 6, 2026",1% to 2%,TESS,Slow start
+"Nov 12, 2026",2%,TESS,Over in half a day
+"Nov 19, 2026",17%,"TESS, ASAS-SN","Lowest on Nov 20, second low point on Nov 22"
+"Dec 15 or 16, 2026",27%,ASAS-SN,"Four cameras, lowest on Dec 17"

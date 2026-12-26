@@ -1,17 +1,17 @@
 # Peyton Survey, Data Release 4: strangely shaped galaxies in Euclid's first data release
 
-Version 1.0, December 24, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.1, December 25, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 504 galaxies, alone, in pairs or in small groups, whose light is bent into a strange shape (hooks, S shapes, corners, loops, bows, fans and chains) and one thin blue arc in a galaxy cluster, which others had listed first: Peyton-643 to Peyton-1147. All were found in the pictures of Euclid Data Release 1. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the paper. Two fresh copies of the model looked at every picture a second time without knowing which ones came from the list. A galaxy is on the list only if both found its shape strange. For 411 they chose the same word for the shape (`clear`), for 93 different ones (`doubtful`). Jason Peyton started the survey and set its goals.
 
-**Others had 21 of the 505 first**, the arc among them. The columns `listed_before`, `listed_by`, `listed_date` and `listed_link` in `tables/strange_galaxies.csv` say who and when. Please cite them, not us, for those galaxies. More may be known: we could not read every list.
+**Others had 25 of the 505 first**, the arc among them. The columns `listed_before`, `listed_by`, `listed_date` and `listed_link` in `tables/strange_galaxies.csv` say who and when. Please cite them, not us, for those galaxies. More may be known: we could not read every list.
 
 Data Release 3 is the survey's search in radio pictures, which has numbers of its own.
 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey IV: 504 hooks, S shapes, loops and other bent galaxies in Euclid's first data release, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 4, version 1.0.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 4, version 1.1.
 
 ## What is in here
 
@@ -41,7 +41,7 @@ Data Release 3 is the survey's search in radio pictures, which has numbers of it
 | `length_arcsec`, `length_kpc` | Longest distance across the outline, in arcseconds and in kiloparsecs, for a flat universe with a Hubble constant of 67.7 km/s/Mpc and a matter density of 0.31 |
 | `outline_level` | Surface brightness at which the outline was drawn, magnitudes per square arcsecond. 25.5 is normal; next to a bright star, an edge or noise it is brighter |
 | `redshift`, `redshift_low`, `redshift_high` | Redshift, and the 68% range where it is Euclid's estimate |
-| `redshift_from`, `redshift_source` | The kind of redshift (a spectrum listed in NED, another value in NED, nearly always from colors, or Euclid's estimate from colors), and the object in NED or the entry in Euclid's catalog that it belongs to. That can be another piece inside the outline than `euclid_object_id` |
+| `redshift_from`, `redshift_source` | The kind of redshift (a spectrum listed in NED or taken by DESI, another value in NED, nearly always from colors, light of the SPHEREx satellite for Peyton-838, or Euclid's estimate from colors), and the object in NED or the entry in Euclid's catalog that it belongs to. That can be another piece inside the outline than `euclid_object_id` |
 | `mag_I_E`, `mag_H` | Brightness of all light inside the outline, AB magnitudes |
 | `color_middle_I_H`, `color_faint_half_I_H` | Color of the brightest 15% and of the faintest 55% of the pixels inside the outline, ranked by their light in H: magnitude in visible light minus magnitude in H. Smaller is bluer |
 | `share_merger`, `share_major_disturbance`, `share_minor_disturbance`, `share_none` | Euclid's own shape scores for the question about merging, as shares of the four answers in percent |
@@ -71,7 +71,7 @@ Each picture is made from Euclid's visible-light band and its near-infrared band
 
 ## Where the data come from, and terms
 
-All pictures, and the measurements made from them, come from Euclid Data Release 1, as served by the NASA/IPAC Infrared Science Archive. Redshifts marked NED come from the NASA/IPAC Extragalactic Database. If you use them, please acknowledge the Euclid mission of the European Space Agency and the Euclid Consortium as they ask. Our own part, the lists, measurements, text, figures and programs, is under the license CC BY 4.0 (see `LICENSE.txt`).
+All pictures, and the measurements made from them, come from Euclid Data Release 1, as served by the NASA/IPAC Infrared Science Archive. Redshifts marked NED come from the NASA/IPAC Extragalactic Database, those marked DESI from Data Release 1 of the Dark Energy Spectroscopic Instrument, as served by the Astro Data Lab of NSF NOIRLab, and that of Peyton-838 from Derek Gathright. If you use them, please acknowledge the Euclid mission of the European Space Agency and the Euclid Consortium as they ask. Our own part, the lists, measurements, text, figures and programs, is under the license CC BY 4.0 (see `LICENSE.txt`).
 
 ## Known limits
 
@@ -80,3 +80,7 @@ All pictures, and the measurements made from them, come from Euclid Data Release
 - Some of the pairs may be two galaxies on the same line of sight.
 - Most distances are estimates from colors.
 - SIMBAD could not be reached, and VizieR only through its mirror at Harvard, where 66 of 77 catalogs were available. The tables of Li et al. (2026) and Guerrette et al. (2026) could not be opened.
+
+## Changes
+
+- Version 1.1, December 25, 2026, with version 2 of the paper: credit for four earlier reports that version 1.0 missed (Peyton-665, 770 and 1114 in the forum of Space Warps, Peyton-838 by Derek Gathright); ten new redshifts, nine from spectra of DESI; and exact lengths for 22 galaxies whose length had been worked out with a rounded redshift. The largest change is that of Peyton-1072, from 108 to 139 kiloparsecs. The neighbors were counted with the older redshifts.
