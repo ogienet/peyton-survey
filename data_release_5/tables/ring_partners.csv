@@ -1,0 +1,12 @@
+number,redshift,redshift_kind,partner_ra_deg,partner_dec_deg,distance_arcsec,distance_kpc,partner_redshift
+Peyton-1181,0.29,Euclid photometric,19.26454,-53.71652,3.6,16.0,
+Peyton-1266,0.2136,spectrum (NED),37.60523,-35.29379,2.7,10.0,
+Peyton-1578,0.6,Euclid photometric,70.51279,-36.11869,4.4,30.0,0.64
+Peyton-1595,0.42,Euclid photometric,71.69316,-45.52721,4.3,24.0,0.42
+Peyton-1623,0.62,Euclid photometric,74.6507,-54.45955,2.8,20.0,
+Peyton-1636,0.31,Euclid photometric,75.34393,-34.39366,2.5,12.0,0.35
+Peyton-1684,0.49,Euclid photometric,80.22634,-31.86433,3.6,22.0,0.39
+Peyton-1771,0.11,Euclid photometric,92.06445,-44.50127,4.1,9.0,
+Peyton-1784,0.41,Euclid photometric,94.78264,-50.15522,6.1,34.0,0.38
+Peyton-1820,0.5857,spectrum (NED),146.08518,62.05962,2.4,16.0,
+Peyton-1902,0.64,Euclid photometric,210.26031,71.63243,3.7,26.0,0.7
