@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 5: more ring galaxies in Euclid's first data release
 
-Version 1.0, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.1, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 853 more galaxies that look like a ring or a closed loop, Peyton-1148 to Peyton-2000, found in a second search through the pictures of Euclid Data Release 1. The first 575, called the first list below, are in Data Release 2 of this survey (Peyton-68 to Peyton-642). **Every ring is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the paper. Two fresh copies of the model looked at every ring a second time, mixed with rings of the first list: both call 667 rings clear, and 186 are doubtful. A test shows that two clear votes point to a ring that is really in the picture, but not whether it is a ring galaxy or an ordinary disk with a ring in it. Jason Peyton started the survey and set its goals.
 
@@ -9,7 +9,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey V: 853 more ring-shaped galaxies in Euclid's first data release, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 5, version 1.0.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 5, version 1.1.
 
 ## What is in here
 
@@ -100,4 +100,9 @@ Pictures and measurements were made from Euclid Data Release 1, as served by the
 - The core is right only as far as the model could see: 71 cores were changed after looking.
 - The list is far from complete. The last 500 pictures that we looked at held almost as many new rings as the second 500, though fewer clear ones.
 - Most distances are estimates from colors. Sizes in kiloparsecs, masses and neighbors depend on them.
-- SIMBAD, which has been down since December 20, could not be reached, and VizieR only through its mirror at Harvard, where 56 of 61 catalogs were available. The rings were not compared with the two newest lists of lens candidates (Li et al. 2026, Ma et al. 2026).
+- SIMBAD could not be reached, and VizieR only through its copy at Harvard. Of 61 catalogs that we asked for, 56 could be compared. Four are missing there, and one gives no positions. The rings were not compared with the two newest lists of lens candidates (Li et al. 2026, Ma et al. 2026).
+
+## Changes
+
+- Version 1.1, December 26, 2026, with version 2 of the paper. The finds were compared with the 236 odd objects of Simon (2026, doi:10.5281/zenodo.24531470), too, 48 of them rings, and none is within an arcminute of one. The paper and this page say more exactly which catalogs could not be read. The tables are unchanged.
+- Version 1.0, December 26, 2026: first version.

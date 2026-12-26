@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 4: strangely shaped galaxies in Euclid's first data release
 
-Version 1.2, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.3, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 504 galaxies, alone, in pairs or in small groups, whose light is bent into a strange shape (hooks, S shapes, corners, loops, bows, fans and chains) and one thin blue arc in a galaxy cluster, which others had listed first: Peyton-643 to Peyton-1147. All were found in the pictures of Euclid Data Release 1. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the paper. Two fresh copies of the model looked at every picture a second time without knowing which ones came from the list. A galaxy is on the list only if both found its shape strange. For 411 they chose the same word for the shape (`clear`), for 93 different ones (`doubtful`). Jason Peyton started the survey and set its goals.
 
@@ -11,7 +11,7 @@ Data Release 3 is the survey's search in radio pictures, which has numbers of it
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey IV: 504 hooks, S shapes, loops and other bent galaxies in Euclid's first data release, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 4, version 1.2.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 4, version 1.3.
 
 ## What is in here
 
@@ -79,9 +79,10 @@ All pictures, and the measurements made from them, come from Euclid Data Release
 - The list is far from complete, and the eye of the model may see strangeness too easily: of 59 galaxies that we had not picked, both copies called 41 strange as well.
 - Some of the pairs may be two galaxies on the same line of sight.
 - Most distances are estimates from colors.
-- SIMBAD could not be reached, and VizieR only through its mirror at Harvard, where 66 of 77 catalogs were available. The tables of Li et al. (2026) and Guerrette et al. (2026) could not be opened.
+- SIMBAD could not be reached, and VizieR only through its copy at Harvard. Of 77 catalogs that we asked for, 66 could be compared. Eight are missing there and in the copy in South Africa, and three give no positions. The tables of Li et al. (2026), Ma et al. (2026) and Guerrette et al. (2026) could not be opened. We know from their paper that Ma et al. list the arc Peyton-757.
 
 ## Changes
 
+- Version 1.3, December 26, 2026, with version 5 of the paper, which joins two texts that went out on that day. It says more exactly which databases and catalogs could not be read. The remark that no other find lies within 40 arcseconds of an entry of Ma et al. (2026) is gone, because our records do not show how it was checked. The tables are those of version 1.2.
 - Version 1.2, December 26, 2026, with version 3 of the paper: redshifts from Euclid's own spectra for eleven galaxies (Peyton-648, 655, 676, 691, 696, 790, 795, 830, 849, 886 and 985), with the lengths that follow. The largest change is that of Peyton-849, from 139 to 71 kiloparsecs. The neighbors were counted with the older redshifts.
 - Version 1.1, December 25, 2026, with version 2 of the paper: credit for four earlier reports that version 1.0 missed (Peyton-665, 770 and 1114 in the forum of Space Warps, Peyton-838 by Derek Gathright); ten new redshifts, nine from spectra of DESI; and exact lengths for 22 galaxies whose length had been worked out with a rounded redshift. The largest change is that of Peyton-1072, from 108 to 139 kiloparsecs. The neighbors were counted with the older redshifts.

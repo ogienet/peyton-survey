@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 1
 
-Version 1.1, December 25, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.2, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. This release holds 67 finds (Peyton-1 to Peyton-67) and 30 Voyager pictures (Peyton-P1 to Peyton-P30). **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton started the survey and set its goals.
 
@@ -9,7 +9,7 @@ The Peyton Survey looks for anomalies, oddities and curiosities in public space 
 ## How to cite
 
 - Paper: Peyton, J. 2026, The Peyton Survey: an unseen lens at least as heavy as the Sun, a dusty star with dips since 2001, and other oddities in public space data, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 1, version 1.1.
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 1, version 1.2.
 
 ## What is in here
 
@@ -25,7 +25,7 @@ Dates are Julian dates in days, positions are in degrees (J2000, Gaia epoch 2016
 
 ## Tables
 
-**`peyton_catalog.csv`**, 67 rows. `kind`, `object` (Gaia DR4 number or name in NED), position, `magnitude` and its band, `when`, `what` was seen, `seen_by` (telescopes that saw it), `listed_before`, `evidence`, `note`, and who reported it first. `evidence` is `strong` (a telescope other than Gaia saw the event as well, and the height of the rise in its data agrees with the lens model within 10% or two standard errors once the light of neighboring stars is allowed for, or the thing is plain in a picture) or `fair` (clean data from one telescope, or a larger mismatch between two). It is about the event, not about the explanation.
+**`peyton_catalog.csv`**, 67 rows. `kind`, `object` (Gaia DR4 number or name in NED), position, `magnitude` and its band, `when`, `what` was seen, `seen_by` (telescopes that saw it), `listed_before`, `evidence`, `note`, and who reported it first. `evidence` is `strong` (a telescope other than Gaia saw the event as well, at three standard errors or more, and the height of the rise in its data agrees with the lens model within 10% or two standard errors once the light of neighboring stars is allowed for, or the thing is plain in a picture) or `fair` (clean data from one telescope, or a larger mismatch between two). It is about the event, not about the explanation.
 
 **`peyton_pictures.csv`**, 30 rows. The Voyager pictures: title, what it shows, spacecraft, date and frame number.
 
@@ -37,7 +37,7 @@ Dates are Julian dates in days, positions are in degrees (J2000, Gaia epoch 2016
 
 **`lens_like_rises_394.csv`**, 394 rows. Every star whose rise looked like lensing in the first quick fit, known events included. `chi2_per_point_lens` and `chi2_per_point_constant` compare a lens with a steady star. `blue_rise_over_model` and `red_rise_over_model` are the test of color. `same_in_all_colors` says whether an event that was on no list passed that test. `known_events` names matches on the first list of known events.
 
-**`telescope_ratios.csv`**. For each lensing candidate that a camera on the ground could measure during its rise: the rise in the light of ASAS-SN or ZTF divided by that of the lens model, with its error and the number of points. Where neighbors shine into the same pixels, the ratio is lower, and `share_of_light` gives the part of the light within 16 arcseconds that belongs to the star, from the Gaia catalog. The infrared ratios are in `lens_fits.csv`.
+**`telescope_ratios.csv`**. For each lensing candidate that a camera on the ground could measure during its rise: the rise in the light of ASAS-SN or ZTF divided by that of the lens model, with its error and the number of points. Where neighbors shine into the same pixels, the ratio is lower, and `share_of_light` gives the part of the light within 16 arcseconds that belongs to the star, from the Gaia catalog. The infrared ratios are in `lens_fits.csv`. `gain_over_model` and `gain_error` leave the steady light of the neighbors out: they compare the light gained in ASAS-SN, in millijanskys, with what the lens model gives for the star’s own light, worked out from Gaia’s brightness and color. For the three stars without neighbors these formulas miss the light of the quiet star by 1% to 16%, which the errors leave out. For Peyton-17 and 24 it is no test, because the level of their neighbors drifts by more than the star’s rise.
 
 **`peyton2_dips.csv`**, 28 rows. The dips of Peyton-2 since September 2018, as in Table A1 of the paper: date, lost light, telescopes and remarks.
 
@@ -65,7 +65,7 @@ ASAS-SN's pixels are large, so its light includes that of neighboring stars. Sin
 
 ## Programs
 
-Run them from the survey folder. Two settings say where files are: `PEYTON_WORK` is a folder for downloads and results, `PEYTON_SURVEY` the one with the lists. Put your own contact address where a program says CONTACT_EMAIL. The main ones are `gcone.py` and `gbulk.py` (read Gaia DR4), `final3.py` (light of an event), `joint3.py` (light and positions together), `untimely_reader.py` and `utlib.py` (stacked infrared visits), `roman_cut.py`, `roman_embed.py` and `plate.py` (Roman galaxies) and `voyager_embed.py`. The folder `second_check` holds the separate programs that measured Peyton-1 and Peyton-2 again. `peyton2_tess_dips.py` measures the dips of Peyton-2 in the TESS pictures, and `fig2_dusty_star.py` and `fig4_changing_stars.py` draw Figures 2 and 4.
+Run them from the survey folder. Two settings say where files are: `PEYTON_WORK` is a folder for downloads and results, `PEYTON_SURVEY` the one with the lists. Put your own contact address where a program says CONTACT_EMAIL. The main ones are `gcone.py` and `gbulk.py` (read Gaia DR4), `final3.py` (light of an event), `joint3.py` (light and positions together), `untimely_reader.py` and `utlib.py` (stacked infrared visits), `roman_cut.py`, `roman_embed.py` and `plate.py` (Roman galaxies) and `voyager_embed.py`. The folder `second_check` holds the separate programs that measured Peyton-1 and Peyton-2 again. `peyton2_tess_dips.py` measures the dips of Peyton-2 in the TESS pictures, `asassn_gain.py` works out `gain_over_model`, `second_check/mass_by_telescope.py` shows which telescope moves the mass of the lens of Peyton-1, and `fig2_dusty_star.py` and `fig4_changing_stars.py` draw Figures 2 and 4.
 
 ## Where the data come from, and terms
 
@@ -75,10 +75,11 @@ Our own part, the lists, fits, text, figures and programs, is under the license 
 
 ## Known limits
 
-- SIMBAD, which has been down since December 20, and MOA's list of alerts could not be read, and one list from ZTF only in part. More of the finds may be known.
+- SIMBAD, which has given only limited access since a security incident in December 2026, and MOA's list of alerts could not be read, and one list from ZTF only in part. More of the finds may be known.
 - Seven of the 28 lensing candidates rest on a single rise and its color, because the data cannot tell a lens from another shape: Peyton-10, 12, 19, 21, 25, 27 and 28.
 - The 30 galaxies were chosen by eye. Their descriptions are impressions.
 
 ## Changes
 
+- Version 1.2, December 26, 2026, with version 3 of the paper. Peyton-36 stands in a second list of Yuriy Kochenin, of 5,229 stars, and not in the first one. `telescope_ratios.csv` has two new columns, `gain_over_model` and `gain_error`, which show how the light of neighbors was allowed for in the grades of Peyton-8, 26 and 27. The note on Peyton-29 says that it may be an outburst. The infrared rise of Peyton-2 is no longer called new, because a table of Yuriy Kochenin’s project has it, too. New program: `code/second_check/mass_by_telescope.py`. No find, no grade and no fit changed.
 - Version 1.1, December 25, 2026, with version 2 of the paper. Peyton-2: version 1.0 had set aside real low nights of ASAS-SN as bad data and therefore gave the wrong order for 2019, called the years after 2020 quiet and expected the next dip in the middle of January. The dips measured by TESS and ASAS-SN, and another forecast, are in now. Credit for earlier reports that version 1.0 missed: Alan Shortz (Oddsky), Marino Kühne, Yuriy Kochenin, Carson Olafson, two volunteers of Planet Hunters TESS, R. Xu, the OGLE survey, Medford et al. and the project Exploring the Universe. The grades follow one rule: Peyton-15, 17 and 25 are `strong` now, Peyton-16, 23 and 29 `fair`. ASAS-SN also saw Peyton-19. New: light of Peyton-32 from OGLE, the light of Peyton-2 from TESS, and three tables.
