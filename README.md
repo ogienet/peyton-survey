@@ -16,6 +16,7 @@ The Peyton Survey goes through public space data, from Voyager to Euclid and Rom
 | The Peyton Survey II | 2 | 575 ring-shaped galaxies in Euclid's first data release | Peyton-68 to Peyton-642 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies) |
 | The Peyton Survey III | 3 | Faint, spread-out radio light in the northern sky (LOFAR): 7 threads and shells in our galaxy, 22 radio sources with odd shapes and 8 wide glows from the LOFAR team's list | Peyton-R1 to Peyton-R37 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula) |
 | The Peyton Survey IV | 4 | 504 bent galaxies in Euclid's first data release (hooks, S shapes, corners, loops, bows, fans and chains), and one gravitational arc that others had listed first | Peyton-643 to Peyton-1147 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies) |
+| The Peyton Survey V | 5 | 853 more ring-shaped galaxies in Euclid's first data release, from a second search. Eight of them may be gravitational lenses and are on no list of lenses that we could read | Peyton-1148 to Peyton-2000 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies) |
 
 A number is never reused or changed once it is public. Radio finds have a list of their own, with an R. A find that turns out to be someone else's keeps its row, with the credit.
 
@@ -23,11 +24,12 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 - `peyton_catalog_all.csv`: every find so far, one row each, with position, what it is, how good the evidence is and who had it first. `data_release` says which round it comes from.
 - `peyton_pictures.csv`: the Voyager pictures, with spacecraft, date and frame number.
-- `data_release_1/` to `data_release_4/`: one folder for each round. Each has its own `README.md`, which explains every table and column, and the paper as a PDF.
-- `data_release_2/pictures/`, `data_release_3/pictures/` and `data_release_4/pictures/`: one color picture for each of the 575 rings, the 37 radio finds and the 505 finds of round IV.
+- `data_release_1/` to `data_release_5/`: one folder for each round. Each has its own `README.md`, which explains every table and column, and the paper as a PDF.
+- `data_release_2/pictures/` to `data_release_5/pictures/`: one color picture for each of the 575 rings of round II, the 37 radio finds, the 505 finds of round IV and the 853 rings of round V.
+- `data_release_5/tables/pictures_ranked.csv.gz`: 155,910 Euclid pictures in the order of their likeness to a ring. Only the best 4,736 have been looked at, so there are more rings to find.
 - `data_release_3/maps/`: the northern sky in radio light without its compact sources, as a HEALPix map.
 
-## Six to look at first
+## Eight to look at first
 
 - **Peyton-1** (Gaia DR4 4379409552792501376) brightened by 35% in September 2017 while Gaia saw its position shift, as a heavy object passing in front would make it do. We estimate 2.0 solar masses for the lens (1.5 to 3.1), at least 0.8 of them dark. J. J. Kim reported the brightening first, and B. Jordan tested the star for a companion. The project Exploring the Universe weighed the lens two days before us, and gets 3.3 solar masses (2.3 to 5.6) with the same assumption and up to 5.4 with others.
 - **Peyton-2** (TYC 5360-1167-1) is a star with warm dust that keeps losing part of its light. It dipped in 2001 and 2005, again and again since September 2018, and four times by 9% to 27% since October 2026. Two volunteers of Planet Hunters TESS noted dips in 2021, and J. J. Kim studied the star first. The four deep dips began about 13, 26 and 26 days apart. That may be chance. If it is not, the next ones begin around December 28, 2026 and January 10, 2027.
@@ -35,11 +37,16 @@ A number is never reused or changed once it is public. Radio finds have a list o
 - **Peyton-R2** is an arc in Auriga 8 degrees long that shines in radio and in sulfur light, on a circle 10 degrees across. It may be the edge of a very old supernova remnant that is on no list. LOFAR and Westerbork both see it.
 - **Peyton-1051** is a galaxy bent into a question mark: a hook of blue light with an orange spot at its lower end, where the dot would be. The paper of round IV shows more of these chance likenesses, among them an S, a V, a T, a heart and an umbrella.
 - **Peyton-811** looks like a balloon on a string. It is a galaxy with one long, thin tail, 135 kiloparsecs or about 440,000 light-years from the top to the end of the tail.
+- **Peyton-1317** is a thin blue ring around an almost empty middle, with one yellow spot near its lower edge. A galaxy that fell straight through a disk could leave such a ring.
+- **Peyton-1323** is a ring of blue knots around two yellow galaxies. It may be a gravitational lens, in which the two galaxies bend the light of another one far behind them. A spectrum would tell.
 
 ## Releases
 
 | Release | Date | Changes |
 | --- | --- | --- |
+| Data Release 5 | December 26, 2026 | First version. `peyton_catalog_all.csv` has its 853 finds too, 2,037 in all |
+| Data Release 2, version 1.3 | December 26, 2026 | Version 4 of the paper. Redshifts from Euclid's own spectra for eleven rings, with the sizes that follow. No ring was added, taken out or measured again |
+| Data Release 4, version 1.2 | December 26, 2026 | Version 3 of the paper. Redshifts from Euclid's own spectra for eleven galaxies. Peyton-849 is 71 kiloparsecs long and not 139 |
 | Data Release 1, version 1.1 | December 25, 2026 | Version 2 of the paper. Peyton-2: version 1 had set aside real low nights as bad data, so its order of events in 2019, its quiet years and its forecast were wrong. Credit for others at 18 stars; 29 of the 37 stars were on lists of others first, and not 24. One rule for all grades, which changes six. Light of Peyton-2 from TESS and of Peyton-32 from OGLE |
 | Data Release 2, version 1.2 | December 25, 2026 | Version 3 of the paper. Credit for volunteers of Space Warps, who had noted eight of the rings, and 19 new redshifts from spectra, 18 of them from DESI. No ring was added, taken out or measured again |
 | Data Release 4, version 1.1 | December 25, 2026 | Version 2 of the paper. Credit for four earlier reports, ten new redshifts, and exact lengths for 22 galaxies |
@@ -66,13 +73,13 @@ Jason Peyton's three sky surveys are published in the same places: papers on alp
 | --- | --- | --- | --- |
 | Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates) |
 | Marion Survey | Small, rocky planets, best of all with mild light | [marion-survey](https://github.com/ogienet/marion-survey) | [I](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates), [II](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2), [III](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2), [IV](https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited) |
-| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies) |
+| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies), [V](https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies) |
 
 **To cite a find,** give its number and the paper that lists it. `CITATION.cff` has the details, and GitHub shows them under "Cite this repository".
 
 ## Sources
 
-ESA Gaia DR4; ZTF, NEOWISE, WISE, 2MASS and the unTimely catalog through IRSA; ASAS-SN; ASAS-3; TESS through the Mikulski Archive for Space Telescopes; OGLE; ATLAS (Peyton-1 only, from J. J. Kim, [doi:10.5281/zenodo.25308510](https://doi.org/10.5281/zenodo.25308510), CC BY 4.0); the Fermi Science Support Center; the Roman archive at the Space Telescope Science Institute; the Voyager pictures of the Planetary Data System's Ring-Moon Systems Node; Euclid Data Release 1 through the NASA/IPAC Infrared Science Archive; the NASA/IPAC Extragalactic Database; DESI Data Release 1 through the Astro Data Lab of NSF NOIRLab. For the radio sky: LoTSS Data Release 3 of the LOFAR surveys collaboration ([doi:10.25606/SURF.LoTSS-DR3](https://doi.org/10.25606/SURF.LoTSS-DR3)), the Northern Sky Narrowband Survey of Stefan Ziegenbalg, WENSS, GLEAM, TGSS, RACS, NVSS, the Canadian Galactic Plane Survey, HI4PI, GALEX, ROSAT, the Legacy Surveys and Pan-STARRS1.
+ESA Gaia DR4; ZTF, NEOWISE, WISE, 2MASS and the unTimely catalog through IRSA; ASAS-SN; ASAS-3; TESS through the Mikulski Archive for Space Telescopes; OGLE; ATLAS (Peyton-1 only, from J. J. Kim, [doi:10.5281/zenodo.25308510](https://doi.org/10.5281/zenodo.25308510), CC BY 4.0); the Fermi Science Support Center; the Roman archive at the Space Telescope Science Institute; the Voyager pictures of the Planetary Data System's Ring-Moon Systems Node; Euclid Data Release 1 through the NASA/IPAC Infrared Science Archive, and its spectra through the Euclid archive of ESA; the NASA/IPAC Extragalactic Database; DESI Data Release 1 through the Astro Data Lab of NSF NOIRLab. For the radio sky: LoTSS Data Release 3 of the LOFAR surveys collaboration ([doi:10.25606/SURF.LoTSS-DR3](https://doi.org/10.25606/SURF.LoTSS-DR3)), the Northern Sky Narrowband Survey of Stefan Ziegenbalg, WENSS, GLEAM, TGSS, RACS, NVSS, the Canadian Galactic Plane Survey, HI4PI, GALEX, ROSAT, the Legacy Surveys and Pan-STARRS1.
 
 ## License
 
