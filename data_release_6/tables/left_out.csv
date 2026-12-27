@@ -1,0 +1,13 @@
+object,ra_deg,dec_deg,why,light_144MHz_mJy,size_arcmin,redshift,second_light_144MHz_mJy,second_size_arcmin
+none known,27.4932,35.7285,Two dim patches near NGC 679 that may be two unrelated sources,64.9,9.03,,84.3,9.5
+WISEA J211922.85+335026.4,319.8523,33.8537,"Ordinary double with round lobes, B2 2117+33",860.1,10.25,0.04932,878,10.1
+2MASX J00194994+4513429,5.0114,45.2206,Ordinary one-sided tail of V Zw 012,192.4,6.84,0.06664,207,6.8
+WISEA J041104.81+244629.1,62.7734,24.7808,Ordinary bent double. Its redshift is doubtful behind the dust of Taurus,371.5,5.97,0.13194,406,6.0
+WISEA J070037.59+222941.6,105.0924,22.4985,"Ordinary bent tails, listed by Proctor (2016)",1346.0,8.88,0.05815,1430,9.1
+WISEA J042827.38+114630.9,67.1523,11.7761,"Ordinary bent double, listed by Proctor (2016)",1759.1,7.29,0.07454,1780,7.1
+WISEA J084433.41+260615.2,131.0908,26.1064,Listed bent radio galaxy,734.4,6.97,0.10836,765,7.1
+2MASX J14401795+0556341,220.0696,5.9001,Listed bent radio galaxy,810.9,7.85,0.06111,833,7.6
+WISEA J135302.05+330528.6,208.2744,33.0568,Listed bent radio galaxy,753.0,7.75,0.06098,769,7.7
+MCG +08-22-064a,181.1999,48.6018,Two listed radio galaxies that overlap,2733.9,11.03,0.06492,2760,10.7
+WISEA J153209.70+585418.4,233.0155,58.9283,Listed bent radio galaxy,207.0,6.79,0.06807,210,6.8
+WISEA J175750.61+414414.6,269.4421,41.7313,Lobe of the giant radio galaxy J175841.29+415638.0 (Oei et al. 2023). The redshift is that of a group of galaxies far behind it (DESI),92.2,9.14,0.112,93.5,8.5

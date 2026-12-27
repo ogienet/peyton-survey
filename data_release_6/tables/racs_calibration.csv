@@ -1,0 +1,15 @@
+number,beam_area_arcsec2,beam_width_arcsec,from,sources,error_percent
+Peyton-R38,505.9,21.1,LoTSS and NVSS,17,2.8
+Peyton-R41,304.5,16.4,RACS source list,36,1.1
+Peyton-R42,478.1,20.5,RACS source list,24,1.2
+Peyton-R44,345.1,17.5,RACS source list,23,1.4
+Peyton-R48,368.1,18.0,RACS source list,35,1.6
+Peyton-R49,340.2,17.3,RACS source list,30,3.9
+Peyton-R50,373.3,18.2,RACS source list,25,1.2
+Peyton-R53,418.8,19.2,RACS source list,32,3.4
+Peyton-R54,465.0,20.3,LoTSS and NVSS,4,4.4
+Peyton-R55,433.1,19.5,RACS source list,30,2.3
+Peyton-R57,446.8,19.9,LoTSS and NVSS,11,3.1
+Peyton-R65,348.7,17.5,RACS source list,27,1.6
+Peyton-R66,480.4,20.6,RACS source list,24,1.4
+Peyton-R67,462.2,20.2,RACS source list,20,1.9

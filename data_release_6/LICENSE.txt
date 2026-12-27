@@ -1,0 +1,26 @@
+Peyton Survey, Data Release 6
+Copyright (c) 2026 Jason Peyton
+
+The lists, measurements, text and programs in this package are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt them for any purpose, also commercially, as long as you give
+credit, link to the license and say what you changed.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full text:       https://creativecommons.org/licenses/by/4.0/legalcode
+
+What is made from other people's pictures stays under their licenses:
+
+1. LOFAR's radio light. The pictures in "pictures" and the radio panels of Figures 1 to 3
+   are made from the third data release of the LOFAR Two-metre Sky Survey (Shimwell et al.
+   2026, doi:10.25606/SURF.LoTSS-DR3), which is under CC BY-SA 4.0,
+   https://creativecommons.org/licenses/by-sa/4.0/ and so are they, and so are the contours
+   in Figures 1 and 4. We took out compact sources or left them in, smoothed the maps and
+   added the colors.
+
+2. The visible sky in the pictures and in Figures 1 and 4:
+   Legacy Surveys / D. Lang (Perimeter Institute), CC BY 4.0, and the Pan-STARRS1 Surveys,
+   color by CDS. The file "captions.csv" says which of the two each picture shows.
+
+The names of the surveys and archives do not mean that they endorse this work.

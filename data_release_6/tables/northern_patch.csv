@@ -1,0 +1,8 @@
+telescope,MHz,light_mJy,error_mJy,sigma,copies_as_high_of_200,note
+LOFAR,144,17.0,,,,inside the outline of our program
+LOFAR,144,23.0,,,,inside the outline of Figure 1
+LOFAR,144,26.4,,,,within 3.5 arcminutes of the middle
+LOFAR,144,46,7,,,second check
+WENSS,325,11.4,7.7,1.5,20,fit of the light inside the outline of our program
+ASKAP (RACS),888,5.3,3.3,1.6,12,fit of the light inside the outline of our program
+NVSS,1400,8.3,2.6,3.2,0,fit of the light inside the outline of our program

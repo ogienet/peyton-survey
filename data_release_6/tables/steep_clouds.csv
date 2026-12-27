@@ -1,0 +1,11 @@
+number,part,light_144MHz_mJy,gleam_200MHz_mJy,gleam_200MHz_error_mJy,wenss_325MHz_mJy,wenss_325MHz_error_mJy,racs_888MHz_mJy,racs_888MHz_error_mJy,nvss_1400MHz_mJy,nvss_1400MHz_error_mJy,slope
+Peyton-R65,all,550,197,44,,,15.6,4.3,6.0,4.0,-1.96 +/- 0.15
+Peyton-R66,all,844,505,48,,,32.5,4.5,13.2,4.6,-1.79 +/- 0.08
+Peyton-R67,two galaxies,208.8,,,,,62.1,1.3,43.5,1.7,-0.69 +/- 0.05
+Peyton-R67,band,200.4,,,,,2.4,3.3,0.4,3.1,< -1.7
+Peyton-R68,patch,392.9,,,197.9,10.2,,,49.6,1.8,-0.91 +/- 0.05
+Peyton-R68,arm,293.6,,,113.0,23.4,,,0.3,3.7,< -1.6
+Peyton-R69,double,766.3,,,270.8,6.6,,,42.1,1.2,-1.28 +/- 0.05
+Peyton-R69,arc,167.2,,,44.0,12.0,,,2.0,2.6,< -1.4
+Peyton-R70,jets,326.0,,,190.6,8.9,,,60.2,1.2,-0.74 +/- 0.04
+Peyton-R70,tails,140.2,,,29.6,30.7,,,-12.0,8.5,< -0.9
