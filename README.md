@@ -53,6 +53,7 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 | Release | Date | Changes |
 | --- | --- | --- |
+| Data Release 3, version 1.6 | December 27, 2026 | Version 7 of the paper. The light of the 22 odd shapes is measured anew at both frequencies, because we had missed part of it. At 1.4 GHz the old values were 2 to 37 percent too low for the 16 shapes that NVSS shows. Of their spectral indices 14 are flatter now, by up to 0.21. NVSS gives no more than a hint of Peyton-R10 and R12, and we no longer call the spectrum of R12 steep. Three tables and two programs are new. No find, no grade and no size changed |
 | Data Release 6, version 1.1 | December 27, 2026 | Version 2 of the paper. D. D. Proctor (2016) had noted the shape of Peyton-R74 before us and is credited now. The light of the odd shapes at 1.4 GHz is too low by 2 to 24 percent, and the paper says why. The lengths of Peyton-R38 are explained. Three small tables are new. No find, no grade and no measured value changed |
 | Data Release 8, version 1.1 | December 27, 2026 | Version 2 of the paper. Its first version named a wrong file among the lists of lenses; the real ones had been compared, too. The note on Peyton-3727 names a possible active nucleus. No find and no measurement changed |
 | Data Release 7, version 1.1 | December 27, 2026 | Version 2 of the paper. Credit for earlier notes on four finds, Peyton-2111, 2764, 2904 and 3026, so others had 40 of the 1,302 first. No shape and no length changed |

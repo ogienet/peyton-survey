@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 3
 
-Version 1.5, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.6, December 27, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. Its third round searched a map of the northern sky in radio light, the third data release of the LOFAR Two-metre Sky Survey (LoTSS). This release holds 37 finds, Peyton-R1 to Peyton-R37: seven in our galaxy and 30 beyond it, nine of them only probably, because we know no home galaxy for them. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton, an amateur astronomer, started the survey and set its goals.
 
@@ -10,10 +10,18 @@ Data Release 2, of the survey's second round, holds ring-shaped galaxies in Eucl
 
 ## How to cite
 
-- Paper: Peyton, J. 2026, The Peyton Survey III: giant radio lobes around UGC 3911, radio light from the Silk Nebula, and other faint oddities in the LOFAR sky, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula (version 6 goes with this release)
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 3, version 1.5.
+- Paper: Peyton, J. 2026, The Peyton Survey III: giant radio lobes around UGC 3911, radio light from the Silk Nebula, and other faint oddities in the LOFAR sky, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula (version 7 goes with this release)
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 3, version 1.6.
 
 The finds are on SkyDex, too: https://skydex.org/peyton-survey-3-radio-sky
+
+## What changed in version 1.6
+
+- **The light of the 22 odd shapes, Peyton-R8 to R29, is measured anew at both frequencies,** and with it their spectral index. We had added up NVSS inside outlines that were drawn on LOFAR's map with its beam of 20 arcseconds. NVSS has a beam of 45 arcseconds, and part of the light lies outside these outlines there. We had also counted LOFAR's light from the middle value of the whole cutout, shape included, and had left out the dim edges of the shapes. Now LOFAR's map is smeared to the beam of NVSS, both are added up in the same, wider area, and the zero level and the errors come from the surroundings and from copies of the area at other places.
+- For the 16 shapes that NVSS shows, the old values at 1,400 MHz were too low by 2 to 37 percent. LOFAR's light at 144 MHz was too low for 17 of the 22, by 13 to 27 percent for Peyton-R19, R21 and R22 and by about 10 percent at most for the others. Of the 16 spectral indices, 14 are flatter than before, by up to 0.21, that of Peyton-R20 is the same, and that of R19 is steeper by 0.07. The errors at 1,400 MHz are larger for 21 of the 22.
+- Six shapes have only a limit for the index: Peyton-R14, R18, R22 and R28 as before, and now also R10 and R12. NVSS shows these two at 2.0 and 2.1 sigma, not at 4.6 and 2.7 as we had written. We no longer call the spectrum of Peyton-R12 steep.
+- The columns `flux_...` and `spectral_index...` of `odd_shapes.csv` have the new values. The catalog follows in `radio_144_MHz`, `radio_1400_MHz`, `spectral_index` and `seen_by`, and in the notes on Peyton-R10, R12 and R18. New: `odd_shapes_nvss.csv`, `odd_shapes_nvss_copies.csv` and `odd_shapes_nvss_catalog.csv`, with the programs `oddnvss.py` and `oddcat.py`.
+- No find, no grade, no size and no length changed.
 
 ## What changed in version 1.5
 
@@ -121,7 +129,13 @@ Positions are in degrees (J2000). Brightness is per beam: 20 arcseconds for LOFA
 
 *The 22 odd shapes*
 
-**`odd_shapes.csv`**, 22 rows. Radio light at 144 and 1,400 MHz over the same area, size, spectral index, the likely home galaxy with its redshift, length in kiloparsecs, and the score of the second check. Where NVSS shows less than twice its error, `flux_1400_limit_mJy` and the index come from the measured value plus twice the error. `nearest_radio_peak_to_home_arcsec` is the distance from the home galaxy to the nearest peak in the sharper map.
+**`odd_shapes.csv`**, 22 rows. Size and area of the outline on LOFAR's map, radio light at 144 and 1,400 MHz and spectral index from `odd_shapes_nvss.csv` (in a wider area than `area_arcmin2`), the likely home galaxy with its redshift, length in kiloparsecs, and the score of the second check. Where NVSS shows less than 2.5 times its error, `flux_1400_is_limit` is true, and `flux_1400_limit_mJy` and the index come from the measured value plus twice the error. `nearest_radio_peak_to_home_arcsec` is the distance from the home galaxy to the nearest peak in the sharper map.
+
+**`odd_shapes_nvss.csv`**, 22 rows. How the light of the odd shapes was measured (`oddnvss.py`). LOFAR's map was smeared to the 45 arcseconds of NVSS, and both were added up in the outline widened by about 30 arcseconds (`area_arcmin2`). `neighbors_taken_off_mJy` is the light of other sources that was taken off NVSS, from LOFAR's map with a spectral index of -0.7. The errors, and what the zero levels of the surroundings leave over (`..._zero_level_taken_off_mJy`), come from copies: 200 of 1,500 places, those where the neighbors send in the most similar amount of light (`neighbors_at_the_copies_mJy`). At Peyton-R29 this is more than at the shape itself, whose neighbors were cut out one by one. The error of the index allows for 10 percent in LOFAR's light, the limits do not. The last column has LOFAR's light as it stood in the tables up to version 1.5.
+
+**`odd_shapes_nvss_copies.csv`**, 4,400 rows. The 200 copies of each shape: what NVSS gives there, how much of it should come from the neighbors, and the light of LOFAR's map without them.
+
+**`odd_shapes_nvss_catalog.csv`**, 22 rows. A check from outside: how many entries of NVSS's own catalog (Condon et al. 1998, VizieR VIII/65) lie in each area, and their sum. The catalog holds only what stands out from the noise, so the sum is a lower limit. It is below our value for every shape.
 
 *The eight wide glows*
 
@@ -167,7 +181,7 @@ In the last two lists, seven pairs of columns name a known object that could exp
 
 ## Programs
 
-They read the public archives and keep what they download in a folder `.cache`. `rlib.py` and `hips.py` read the maps, `coarse.py` masks the compact sources, `filfind.py`, `run_fil.py` and `run_sr.py` look for threads, `ringnet.py`, `train_ring.py`, `fit_ring.py` and `scan_ring.py` train and run the ring detector, `glowfind.py` finds glows, and `known.py` compares positions with the lists of known objects. `ridge.py`, `measure.py`, `othersky.py` and `othertest.py` draw and test the paths, `morecopies.py`, `gleam.py` and `planesurveys.py` make the further tests, the programs `cgps408get.py`, `cgps408.py`, `cgps408src.py`, `cgps408test.py`, `cgps408joint.py` and `cgps408final.py` fetch and measure the Canadian maps at 408 MHz, `cgps408check1.py` to `cgps408check4.py` are the four steps of the second measurement there, `arccircle.py`, `uvtest.py`, `xray.py`, `hicube.py`, `hiarc.py`, `pulsarchance.py`, `planejoint.py` and `copywhere.py` look closer at the finds in our galaxy, `oddlist.py`, `oddmeas.py` and `homepeaks.py` measure the odd shapes, `widelist.py`, `widelobes.py`, `widetest.py` and `widetable.py` the wide glows, `lobe_profile.py` makes the profile of Peyton-R30, `second_check_maps.py` and `second_check_widest.py` are the programs of the second check, and `finds.py` holds the words of the catalog. `skymap.py`, `arcfig.py`, `oddfig.py`, `widefig.py` and the notebook draw the figures, and `shapepics.py`, `widepics.py` and `glowpics.py` the color pictures. The notebook holds the first 400 steps of the search. Later steps, with corrections and the widest glows, were made with the programs in this folder.
+They read the public archives and keep most of what they download in a folder `.cache`. `rlib.py` and `hips.py` read the maps, `coarse.py` masks the compact sources, `filfind.py`, `run_fil.py` and `run_sr.py` look for threads, `ringnet.py`, `train_ring.py`, `fit_ring.py` and `scan_ring.py` train and run the ring detector, `glowfind.py` finds glows, and `known.py` compares positions with the lists of known objects. `ridge.py`, `measure.py`, `othersky.py` and `othertest.py` draw and test the paths, `morecopies.py`, `gleam.py` and `planesurveys.py` make the further tests, the programs `cgps408get.py`, `cgps408.py`, `cgps408src.py`, `cgps408test.py`, `cgps408joint.py` and `cgps408final.py` fetch and measure the Canadian maps at 408 MHz, `cgps408check1.py` to `cgps408check4.py` are the four steps of the second measurement there, `arccircle.py`, `uvtest.py`, `xray.py`, `hicube.py`, `hiarc.py`, `pulsarchance.py`, `planejoint.py` and `copywhere.py` look closer at the finds in our galaxy, `oddlist.py`, `oddmeas.py`, `oddnvss.py` and `homepeaks.py` measure the odd shapes, `oddcat.py` looks them up in the catalog of NVSS, `widelist.py`, `widelobes.py`, `widetest.py` and `widetable.py` the wide glows, `lobe_profile.py` makes the profile of Peyton-R30, `second_check_maps.py` and `second_check_widest.py` are the programs of the second check, and `finds.py` holds the words of the catalog. `skymap.py`, `arcfig.py`, `oddfig.py`, `widefig.py` and the notebook draw the figures, and `shapepics.py`, `widepics.py` and `glowpics.py` the color pictures. The notebook holds the first 400 steps of the search. Later steps, with corrections and the widest glows, were made with the programs in this folder.
 
 ## Where the data come from, and terms
 
@@ -182,6 +196,7 @@ Our own part, the lists, measurements, text, figures and programs, is under the 
 - For Peyton-R1, R4, R5 and R6 the line of the path comes from visible light, but the stretch was chosen after both maps had been seen.
 - None of the seven finds in our galaxy has a measured distance. Speeds along the line of sight have been measured for two, G159.6+7.3 and the Silk Nebula.
 - The home galaxies of the odd shapes and the wide glows are likely choices, not certain ones, and both were picked by eye.
+- NVSS loses part of any light that is spread over many arcminutes, so the widest odd shapes, Peyton-R10, R19, R20 and R29, may be less steep than the tables say.
 - The light of the wide glows depends on how one takes compact sources and jets away. For most of them the second check got values up to 16% lower or higher, for Peyton-R34 28% higher, and for Peyton-R35 two thirds higher. For Peyton-R31, R32, R33, R35 and R37 other telescopes give hints at best.
 - On Zenodo we read only files up to 25 megabytes (359 of them, on December 25, 2026). SIMBAD has answered only about the exact positions of the finds, and the table of the giant radio source candidates of Lao et al. (2026) was not open to us. By the limits of that list, 13 of the other 30 finds could be in it: Peyton-R8, R10, R12, R13, R15, R16, R20, R21, R22, R25, R27, R28 and R34. So could bright parts of Peyton-R19, R32 and R35 on their own. But that list leaves out sources with bent tails, and most of the 13 are probably too faint for its survey, TGSS. More of the finds may be known.
 - A few values of the second check stand only in the paper: the bright end of Peyton-R36 in WENSS and NVSS (5.2 and 6.4 sigma), and the hints of Peyton-R31 in NVSS and RACS (2.7 and 2.9 sigma).

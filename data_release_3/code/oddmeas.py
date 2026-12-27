@@ -1,5 +1,6 @@
 """Measures the 22 odd shapes: radio light at 144 and 1400 MHz over the same area, size on the sky, spectral index.
-Where NVSS shows less than twice its error, the limit is the measured value plus twice the error."""
+Where NVSS shows less than twice its error, the limit is the measured value plus twice the error.
+Since version 1.6 only the outline and the size are used from here. The light at 1400 MHz that this program gives is too low, because the outline is drawn on a sharper map than that of NVSS, and that at 144 MHz is too low for wide shapes, because it is counted from the middle value of the whole cutout. oddnvss.py measures both."""
 import numpy as np, json, os, sys; sys.path.insert(0, os.getcwd())
 import rlib, hips, gridpic; from scipy import ndimage as nd; from scipy.spatial import ConvexHull; from scipy.spatial.distance import pdist
 from astropy.wcs import WCS; from astropy.cosmology import FlatLambdaCDM
