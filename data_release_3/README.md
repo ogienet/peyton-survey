@@ -1,6 +1,6 @@
 # Peyton Survey, Data Release 3
 
-Version 1.4, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+Version 1.5, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 The Peyton Survey looks for anomalies, oddities and curiosities in public space data. Its third round searched a map of the northern sky in radio light, the third data release of the LOFAR Two-metre Sky Survey (LoTSS). This release holds 37 finds, Peyton-R1 to Peyton-R37: seven in our galaxy and 30 beyond it, nine of them only probably, because we know no home galaxy for them. **Every find is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude Opus 5.6 by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton, an amateur astronomer, started the survey and set its goals.
 
@@ -10,10 +10,16 @@ Data Release 2, of the survey's second round, holds ring-shaped galaxies in Eucl
 
 ## How to cite
 
-- Paper: Peyton, J. 2026, The Peyton Survey III: giant radio lobes around UGC 3911, radio light from the Silk Nebula, and other faint oddities in the LOFAR sky, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula (version 5 goes with this release)
-- Data: Peyton, J. 2026, Peyton Survey, Data Release 3, version 1.4.
+- Paper: Peyton, J. 2026, The Peyton Survey III: giant radio lobes around UGC 3911, radio light from the Silk Nebula, and other faint oddities in the LOFAR sky, alphaXiv, https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula (version 6 goes with this release)
+- Data: Peyton, J. 2026, Peyton Survey, Data Release 3, version 1.5.
 
 The finds are on SkyDex, too: https://skydex.org/peyton-survey-3-radio-sky
+
+## What changed in version 1.5
+
+- **The Canadian survey at 408 MHz** (Tung et al. 2017) has been looked at, which the paper had left open. It gives Peyton-R3 (1.7 sigma) and Peyton-R7 (2.1 sigma) one more weak hint each, with too little light for warm gas. No grade changes. At the rim of Peyton-R4 the survey ends, so it cannot say anything there.
+- `galactic_plane_surveys.csv` has two more rows. Five tables are new: `cgps_408_ways.csv`, `cgps_408_together.csv`, `cgps_408_copies.csv`, `cgps_408_blind_check.csv` and `cgps_408_blind_paths.csv`. The programs `cgps408*.py` made the measurements.
+- **SIMBAD** has answered in the meantime, through its copy at Harvard on December 26, but only about what lies within 5 arcseconds of our 37 positions. It names no earlier finder whom we had not credited. That says hardly anything about the wide shapes.
 
 ## What changed in version 1.4
 
@@ -87,7 +93,17 @@ Positions are in degrees (J2000). Brightness is per beam: 20 arcseconds for LOFA
 
 **`gleam_test.csv`**, 15 rows. Peyton-R1, R5 and R6 in the four bands of GLEAM, the survey of the Murchison Widefield Array, after the sources of the LoTSS list were taken out. The last row of each find puts the bands together, as a share of the light that LOFAR's value predicts.
 
-**`galactic_plane_surveys.csv`**, 8 rows. Peyton-R3 and R7 in four surveys of the plane of the Milky Way at 1.4 to 4.8 GHz, in millikelvins, beside what an ordinary spectrum and warm gas would give.
+**`galactic_plane_surveys.csv`**, 10 rows. Peyton-R3 and R7 in five maps of the plane of the Milky Way at 0.4 to 4.8 GHz, in millikelvins, beside what an ordinary spectrum and warm gas would give.
+
+**`cgps_408_ways.csv`**, 6 rows. The Canadian survey at 408 MHz with three ways to treat the compact sources in the map. The first way is the one that counts.
+
+**`cgps_408_together.csv`**, 4 rows. The two Canadian maps taken together, and with Westerbork's, on the same 600 copies, as a share of the light that LOFAR predicts for a brightness that falls with frequency to the power of -2.7.
+
+**`cgps_408_blind_check.csv`**, 16 rows. A second measurement at 408 MHz by another instance of the AI with programs of its own, on eight paths, in two ways each. It did not know which two paths were real.
+
+**`cgps_408_blind_paths.csv`**, 416 rows. These eight paths, point by point, with half the width of the path and the two edges of the strips beside it. P5 is Peyton-R3 and P6 is Peyton-R7. The other six are moved copies.
+
+**`cgps_408_copies.csv`**, 600 rows. The 300 moved copies of each path at 408 MHz, in millikelvins.
 
 **`arc_radius.csv`**, 8 rows. The distance from the center of the circle at which Peyton-R2 is brightest, in eight pieces, in radio and in sulfur light.
 
@@ -151,11 +167,11 @@ In the last two lists, seven pairs of columns name a known object that could exp
 
 ## Programs
 
-They read the public archives and keep what they download in a folder `.cache`. `rlib.py` and `hips.py` read the maps, `coarse.py` masks the compact sources, `filfind.py`, `run_fil.py` and `run_sr.py` look for threads, `ringnet.py`, `train_ring.py`, `fit_ring.py` and `scan_ring.py` train and run the ring detector, `glowfind.py` finds glows, and `known.py` compares positions with the lists of known objects. `ridge.py`, `measure.py`, `othersky.py` and `othertest.py` draw and test the paths, `morecopies.py`, `gleam.py` and `planesurveys.py` make the further tests, `arccircle.py`, `uvtest.py`, `xray.py`, `hicube.py`, `hiarc.py`, `pulsarchance.py`, `planejoint.py` and `copywhere.py` look closer at the finds in our galaxy, `oddlist.py`, `oddmeas.py` and `homepeaks.py` measure the odd shapes, `widelist.py`, `widelobes.py`, `widetest.py` and `widetable.py` the wide glows, `lobe_profile.py` makes the profile of Peyton-R30, `second_check_maps.py` and `second_check_widest.py` are the programs of the second check, and `finds.py` holds the words of the catalog. `skymap.py`, `arcfig.py`, `oddfig.py`, `widefig.py` and the notebook draw the figures, and `shapepics.py`, `widepics.py` and `glowpics.py` the color pictures. The notebook holds the first 400 steps of the search. Later steps, with corrections and the widest glows, were made with the programs in this folder.
+They read the public archives and keep what they download in a folder `.cache`. `rlib.py` and `hips.py` read the maps, `coarse.py` masks the compact sources, `filfind.py`, `run_fil.py` and `run_sr.py` look for threads, `ringnet.py`, `train_ring.py`, `fit_ring.py` and `scan_ring.py` train and run the ring detector, `glowfind.py` finds glows, and `known.py` compares positions with the lists of known objects. `ridge.py`, `measure.py`, `othersky.py` and `othertest.py` draw and test the paths, `morecopies.py`, `gleam.py` and `planesurveys.py` make the further tests, the programs `cgps408get.py`, `cgps408.py`, `cgps408src.py`, `cgps408test.py`, `cgps408joint.py` and `cgps408final.py` fetch and measure the Canadian maps at 408 MHz, `cgps408check1.py` to `cgps408check4.py` are the four steps of the second measurement there, `arccircle.py`, `uvtest.py`, `xray.py`, `hicube.py`, `hiarc.py`, `pulsarchance.py`, `planejoint.py` and `copywhere.py` look closer at the finds in our galaxy, `oddlist.py`, `oddmeas.py` and `homepeaks.py` measure the odd shapes, `widelist.py`, `widelobes.py`, `widetest.py` and `widetable.py` the wide glows, `lobe_profile.py` makes the profile of Peyton-R30, `second_check_maps.py` and `second_check_widest.py` are the programs of the second check, and `finds.py` holds the words of the catalog. `skymap.py`, `arcfig.py`, `oddfig.py`, `widefig.py` and the notebook draw the figures, and `shapepics.py`, `widepics.py` and `glowpics.py` the color pictures. The notebook holds the first 400 steps of the search. Later steps, with corrections and the widest glows, were made with the programs in this folder.
 
 ## Where the data come from, and terms
 
-Everything here was made from public archives: LoTSS DR3 (lofar-surveys.org), the Northern Sky Narrowband Survey DR0.2 of Stefan Ziegenbalg, WENSS, GLEAM, TGSS, RACS and NVSS, the Canadian Galactic Plane Survey, the surveys of the Effelsberg and Urumqi telescopes, GALEX, ROSAT, WISE, 2MASS, HI4PI, the ATNF pulsar catalog, HyperLEDA, the Legacy Surveys, Pan-STARRS, NED and the dust maps at IRSA. If you use their measurements, please acknowledge them as each asks.
+Everything here was made from public archives: LoTSS DR3 (lofar-surveys.org), the Northern Sky Narrowband Survey DR0.2 of Stefan Ziegenbalg, WENSS, GLEAM, TGSS, RACS and NVSS, the Canadian Galactic Plane Survey (its 408 MHz maps from the Canadian Astronomy Data Centre), the surveys of the Effelsberg and Urumqi telescopes, GALEX, ROSAT, WISE, 2MASS, HI4PI, the ATNF pulsar catalog, HyperLEDA, the Legacy Surveys, Pan-STARRS, NED and the dust maps at IRSA. If you use their measurements, please acknowledge them as each asks.
 
 Our own part, the lists, measurements, text, figures and programs, is under the license CC BY 4.0 (see `LICENSE.txt`). Everything that shows LOFAR's radio light, which is the map, the pictures and the radio panels of the figures, is made from LoTSS DR3 and stays under its license, CC BY-SA 4.0. The blue panels in the pictures of Peyton-R1 to R7 and the visible light in Figures 2, 3 and 4 are from the Northern Sky Narrowband Survey and stay under its license, CC BY-NC-SA 4.0. `LICENSE.txt` has the details.
 
@@ -167,5 +183,5 @@ Our own part, the lists, measurements, text, figures and programs, is under the 
 - None of the seven finds in our galaxy has a measured distance. Speeds along the line of sight have been measured for two, G159.6+7.3 and the Silk Nebula.
 - The home galaxies of the odd shapes and the wide glows are likely choices, not certain ones, and both were picked by eye.
 - The light of the wide glows depends on how one takes compact sources and jets away. For most of them the second check got values up to 16% lower or higher, for Peyton-R34 28% higher, and for Peyton-R35 two thirds higher. For Peyton-R31, R32, R33, R35 and R37 other telescopes give hints at best.
-- On Zenodo we read only files up to 25 megabytes (359 of them, on December 25, 2026). The SIMBAD database did not answer when we asked on December 25, and the table of the giant radio source candidates of Lao et al. (2026) was not open to us. By the limits of that list, 13 of the other 30 finds could be in it: Peyton-R8, R10, R12, R13, R15, R16, R20, R21, R22, R25, R27, R28 and R34. So could bright parts of Peyton-R19, R32 and R35 on their own. But that list leaves out sources with bent tails, and most of the 13 are probably too faint for its survey, TGSS. More of the finds may be known.
+- On Zenodo we read only files up to 25 megabytes (359 of them, on December 25, 2026). SIMBAD has answered only about the exact positions of the finds, and the table of the giant radio source candidates of Lao et al. (2026) was not open to us. By the limits of that list, 13 of the other 30 finds could be in it: Peyton-R8, R10, R12, R13, R15, R16, R20, R21, R22, R25, R27, R28 and R34. So could bright parts of Peyton-R19, R32 and R35 on their own. But that list leaves out sources with bent tails, and most of the 13 are probably too faint for its survey, TGSS. More of the finds may be known.
 - A few values of the second check stand only in the paper: the bright end of Peyton-R36 in WENSS and NVSS (5.2 and 6.4 sigma), and the hints of Peyton-R31 in NVSS and RACS (2.7 and 2.9 sigma).

@@ -1,0 +1,7 @@
+number,way,excess_mK,sigma,copies_as_high,copies,path_covered
+Peyton-R3,"compact sources taken out, wide entries that only LoTSS has left in (the way used)",647.8,1.7,13,300,0.76
+Peyton-R3,"sources left in, only bright pixels left out",692.8,2.01,8,300,0.77
+Peyton-R3,"all listed sources taken out, wide entries of LoTSS too",645.1,1.78,12,300,0.76
+Peyton-R7,"compact sources taken out, wide entries that only LoTSS has left in (the way used)",908.8,2.1,11,300,0.69
+Peyton-R7,"sources left in, only bright pixels left out",1522.0,3.34,1,300,0.9
+Peyton-R7,"all listed sources taken out, wide entries of LoTSS too",709.0,1.61,25,300,0.69

@@ -49,6 +49,7 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 | Release | Date | Changes |
 | --- | --- | --- |
+| Data Release 3, version 1.5 | December 26, 2026 | Version 6 of the paper. We have looked at the Canadian survey at 408 MHz. It gives Peyton-R3 and R7 one more weak hint each and changes no grade. Its tables and programs are new. SIMBAD has answered, but only about the exact positions of the 37 finds, and it names no earlier finder whom we had not credited |
 | Data Release 7 | December 26, 2026 | First version. `peyton_catalog_all.csv` has its 1,302 finds too, 3,379 in all |
 | Data Release 6 | December 26, 2026 | First version. `peyton_catalog_all.csv` has its 40 finds too, 2,077 in all |
 | Data Release 5, version 1.1 | December 26, 2026 | Version 2 of the paper. The finds were compared with the list of Simon (2026), too, and none is on it. The tables are unchanged |
