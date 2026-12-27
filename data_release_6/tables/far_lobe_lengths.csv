@@ -1,0 +1,6 @@
+map,smoothing_arcsec,double_north,double_south,double_length,cloud_north,cloud_south,cloud_length,whole_length,whole_kpc
+"20 arcseconds, smoothed",60,5.08,-4.33,9.49,-6.5,-14.83,8.37,20.01,3246
+"20 arcseconds, smoothed",45,4.92,-4.33,9.3,-6.5,-14.75,8.27,19.73,3201
+"20 arcseconds, smoothed",30,4.75,-4.33,9.12,-6.58,-14.67,8.1,19.47,3159
+"20 arcseconds, smoothed",20,4.67,-4.33,9.04,-6.67,-14.67,8.02,19.39,3145
+6 arcseconds,0,4.25,-3.05,7.3,,,,,

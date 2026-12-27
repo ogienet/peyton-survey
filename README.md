@@ -53,6 +53,7 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 | Release | Date | Changes |
 | --- | --- | --- |
+| Data Release 6, version 1.1 | December 27, 2026 | Version 2 of the paper. D. D. Proctor (2016) had noted the shape of Peyton-R74 before us and is credited now. The light of the odd shapes at 1.4 GHz is too low by 2 to 24 percent, and the paper says why. The lengths of Peyton-R38 are explained. Three small tables are new. No find, no grade and no measured value changed |
 | Data Release 8, version 1.1 | December 27, 2026 | Version 2 of the paper. Its first version named a wrong file among the lists of lenses; the real ones had been compared, too. The note on Peyton-3727 names a possible active nucleus. No find and no measurement changed |
 | Data Release 7, version 1.1 | December 27, 2026 | Version 2 of the paper. Credit for earlier notes on four finds, Peyton-2111, 2764, 2904 and 3026, so others had 40 of the 1,302 first. No shape and no length changed |
 | Data Release 5, version 1.2 | December 27, 2026 | Version 3 of the paper. The redshift of Peyton-1377 comes from a spectrum, and three rings have a name in NED that we had missed |

@@ -4,7 +4,9 @@ import numpy as np, pandas as pd, tables6 as T; from astropy.coordinates import 
 N,ROMAN=T.N,T.ROMAN; F=T.F; OUT=f'peyton6/Peyton Survey Data Release {N}'
 PS1={250,154,71,97,315,166,28,347,180,29,200,391,173,25}; LOFAR='LoTSS DR3, LOFAR surveys collaboration (Shimwell et al. 2026), CC BY-SA 4.0'
 NAME={'RACS':'ASKAP (RACS)','GLEAM':'MWA (GLEAM)','WENSS':'WENSS','NVSS':'NVSS'}
+PART={25:'LOFAR + NVSS (not the band)',306:'LOFAR + WENSS + NVSS (not the arm)',360:'LOFAR + WENSS + NVSS (not the arc)',315:'LOFAR + NVSS (not the tails)'}          # NVSS shows only the bright part of these
 def seen(f):
+    if f['n'] in PART: return PART[f['n']]
     if f['n']==111: return 'LOFAR + MWA (GLEAM) + ASKAP (RACS)'
     if f['n']==173: return 'LOFAR + MWA (GLEAM) + ASKAP (RACS)'
     if f['kind']!='wide radio glow': return 'LOFAR + NVSS'
