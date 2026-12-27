@@ -1,0 +1,25 @@
+"""Peyton Survey: goes on where round VIII stopped. It cuts further galaxies out of the public mosaics of Roman and Euclid, in the order of the ranking, and lays them out on sheets for the first two looks.
+usage: python3 next_places.py FIRST LAST FOLDER [TESTS]        for example 3881 4880 round9 60
+TESTS (60 if left out) finds of Data Release 8 and as many ordinary galaxies are mixed in, so that the looks can be tested. The ordinary ones come from the lower nine tenths of the ranking and are as bright as the new ones.
+It reads the tables beside it (../tables: ranking.csv.gz, sky_cells.csv, strange_galaxies.csv) and euclid_tiles.json, and runs cut_wide.py and cut_euclid.py. It needs numpy, pandas, scipy, opencv-python-headless, pillow, lz4 and pyyaml, and the folder data_release_1 of this repository. 80 galaxies took half a minute on two processor cores.
+It writes FOLDER/key.csv (which galaxy has which number in each look, what it is, and whether it is shown mirrored; keep it away from the judges), FOLDER/cutouts.pkl (place in the ranking -> cutout, in the form that measure.py and pictures.py use), and FOLDER/look_a and FOLDER/look_b with sheets of 40 color pictures and the instructions for the judge."""
+import sys, os, glob, pickle, shutil, subprocess, numpy as np, pandas as pd
+A, B, O = int(sys.argv[1]), int(sys.argv[2]), os.path.abspath(sys.argv[3]); NT = int(sys.argv[4]) if len(sys.argv) > 4 else 60
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import pictures as E
+os.makedirs(O, exist_ok=True); X = pd.read_csv(H+'/../tables/ranking.csv.gz', dtype={'sky_cell': str}).set_index('place_in_the_ranking'); C = pd.read_csv(H+'/../tables/sky_cells.csv', dtype={'sky_cell': str}).set_index('sky_cell'); S = pd.read_csv(H+'/../tables/strange_galaxies.csv')
+rng = np.random.default_rng(808); new = [int(p) for p in X.index if A <= p <= B]; old = [int(p) for p in rng.choice(S[(S.grade >= 3) & ~S.place_in_the_ranking.isin(new)].place_in_the_ranking.values, NT, replace=False)]; low = X[(X.index > .1*len(X)) & ~X.index.isin(new)]; plain = []
+for m in rng.choice(X.magnitude_f146.loc[new].values, NT, replace=NT > len(new)): q = low[(abs(low.magnitude_f146-m) < .15) & ~low.index.isin(plain)]; plain.append(int(rng.choice(q.index)))
+ref = [p for p in (1044, 2698, 1809, 3691, 816, 2804, 2859, 3460) if p not in new]; old = [p for p in old if p not in ref]   # the reference pictures of the graded look are cut out as well; they stand on no sheet of the first two
+K = pd.DataFrame(dict(place=new+old+plain+ref, what=['new']*len(new)+['find of Data Release 8']*len(old)+['ordinary']*len(plain)+['reference picture']*len(ref))); R, V = {}, []
+for r in X.loc[K.place].itertuples():
+    c = C.loc[r.sky_cell]; q = dict(g=int(r.Index), h=int(r.cutout_half_width_pixels), x=float(r.x_pixel), y=float(r.y_pixel)); R.setdefault('1023_'+r.sky_cell, dict(keys=[('f146', c.mosaic)], rows=[]))['rows'].append(q)
+    if c.mirrored_in_the_file in ('yes', 'no'): V.append(dict(q, ra=r.ra_deg, dec=r.dec_deg, J=np.array([[c.x_per_east, c.x_per_north], [c.y_per_east, c.y_per_north]], float)))
+pickle.dump(R, open(O+'/roman.pkl', 'wb')); pickle.dump(V, open(O+'/euclid.pkl', 'wb')); print(len(new), 'new galaxies and', len(old)+len(plain), 'tests in', len(R), 'mosaics', flush=True)
+for p in [subprocess.Popen([sys.executable, H+'/cut_wide.py', O+'/roman.pkl', O+'/roman', O+'/none', '8']), subprocess.Popen([sys.executable, H+'/cut_euclid.py', O+'/euclid.pkl', O+'/euclid_out.pkl', '8'])]: assert p.wait() == 0
+eu = pickle.load(open(O+'/euclid_out.pkl', 'rb')); W = {r['g']: E.join(r, eu.get(r['g'])) for f in glob.glob(O+'/roman/*.pkl') for r in pickle.load(open(f, 'rb')) if len(r['raw'])}; W = {g: r for g, r in sorted(W.items()) if not E.empty(r)}
+pickle.dump(W, open(O+'/cutouts.pkl', 'wb'), protocol=5); print(len(W), 'have a picture,', sum(len(r['bands']) == 2 for r in W.values()), 'of them from both telescopes', flush=True)
+K = K[K.place.isin(W)].reset_index(drop=True); K['mirrored_in_the_file'] = X.sky_cell.loc[K.place].map(C.mirrored_in_the_file).eq('yes').values; Q = K[K.what == 'reference picture']; K = K[K.what != 'reference picture'].reset_index(drop=True); fl = np.random.default_rng(909).random(len(K)) < .5
+for look, seed in (('a', 21), ('b', 22)):
+    o = np.random.default_rng(seed).permutation(len(K)); f = fl if look == 'a' else ~fl; L = f'{O}/look_{look}'; os.makedirs(L, exist_ok=True); shutil.copy(H+'/looks/first_and_second_look.md', L+'/README.md'); n = np.empty(len(K), int); n[o] = np.arange(1, len(K)+1); K['number_in_look_'+look] = n; K['shown_mirrored_in_look_'+look] = f
+    for s in range(0, len(K), 40): q = K.iloc[o[s:s+40]]; E.csheet([W[g] for g in q.place], q['number_in_look_'+look], f'{L}/sheet_{s//40+1:03d}.jpg', 8, 191, .75, list(q['shown_mirrored_in_look_'+look] ^ q.mirrored_in_the_file))
+pd.concat([K, Q]).to_csv(O+'/key.csv', index=False); print('The sheets are in', O+'/look_a', 'and look_b. Each galaxy has another number in each look and is shown mirrored in one of the two, so an s in a mirrored picture is a z on the sky.')

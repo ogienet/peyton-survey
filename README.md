@@ -19,6 +19,7 @@ The Peyton Survey goes through public space data, from Voyager to Euclid and Rom
 | The Peyton Survey V | 5 | 853 more ring-shaped galaxies in Euclid's first data release, from a second search. Eight of them may be gravitational lenses and are on no list of lenses that we could read | Peyton-1148 to Peyton-2000 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies) |
 | The Peyton Survey VI | 6 | More faint radio light in the northern sky, from smaller patches of the LOFAR team's list: 20 wide glows, most of them dim lobes of radio galaxies, 15 radio galaxies with odd shapes and 5 clouds with steep spectra | Peyton-R38 to Peyton-R77 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-6-dim-lobes-steep-radio-clouds) |
 | The Peyton Survey VII | 7 | 1,302 strange galaxies in the first public pictures of the Roman Space Telescope (hooks, corners, S shapes, tails, bows, chains, loops, rings, fans and shells) | Peyton-2001 to Peyton-3302 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-7-roman-strange-galaxies) |
+| The Peyton Survey VIII | 8 | 923 strange galaxies in one field in Reticulum that both Roman and Euclid have photographed (hooks, S shapes, corners, tails, chains, loops, bows, fans and rings), five of them arcs beside galaxies | Peyton-3303 to Peyton-4225 | [alphaXiv](https://www.alphaxiv.org/abs/2612.peyton-survey-8-strange-galaxies-reticulum) |
 
 A number is never reused or changed once it is public. Radio finds have a list of their own, with an R. A find that turns out to be someone else's keeps its row, with the credit.
 
@@ -26,12 +27,13 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 - `peyton_catalog_all.csv`: every find so far, one row each, with position, what it is, how good the evidence is and who had it first. `data_release` says which round it comes from.
 - `peyton_pictures.csv`: the Voyager pictures, with spacecraft, date and frame number.
-- `data_release_1/` to `data_release_7/`: one folder for each round. Each has its own `README.md`, which explains every table and column, and the paper as a PDF.
-- `data_release_2/pictures/` to `data_release_7/pictures/`: one color picture for each of the 575 rings of round II, the 37 radio finds of round III, the 505 finds of round IV, the 853 rings of round V, the 40 radio finds of round VI and the 1,302 strange galaxies of round VII.
+- `data_release_1/` to `data_release_8/`: one folder for each round. Each has its own `README.md`, which explains every table and column, and the paper as a PDF.
+- `data_release_2/pictures/` to `data_release_8/pictures/`: one color picture for each of the 575 rings of round II, the 37 radio finds of round III, the 505 finds of round IV, the 853 rings of round V, the 40 radio finds of round VI and the strange galaxies of rounds VII (1,302) and VIII (923).
 - `data_release_5/tables/pictures_ranked.csv.gz`: 155,910 Euclid pictures in the order of their likeness to a ring. Only the best 4,736 have been looked at, so there are more rings to find.
+- `data_release_8/tables/ranking.csv.gz`: 165,343 galaxies of round VIII's field in the order of their likeness to earlier finds. Only the best 3,880 have been looked at.
 - `data_release_3/maps/`: the northern sky in radio light without its compact sources, as a HEALPix map.
 
-## Eleven to look at first
+## Thirteen to look at first
 
 - **Peyton-1** (Gaia DR4 4379409552792501376) brightened by 35% in September 2017 while Gaia saw its position shift, as a heavy object passing in front would make it do. We estimate 2.0 solar masses for the lens (1.5 to 3.1), at least 0.8 of them dark. This leans on the light of ZTF: without it a second fit gives 3.0 (2.0 to 5.3). J. J. Kim reported the brightening first, and B. Jordan tested the star for a companion. The project Exploring the Universe weighed the lens two days before us, and gets 3.3 solar masses (2.3 to 5.6) with the same assumption and up to 5.4 with others.
 - **Peyton-2** (TYC 5360-1167-1) is a star with warm dust that keeps losing part of its light. It dipped in 2001 and 2005, again and again since September 2018, and four times by 9% to 27% since October 2026. Two volunteers of Planet Hunters TESS noted dips in 2021, C. Olafson and Y. Kochenin had it on lists of dimming stars by December 12, 2026, and, as far as we know, J. J. Kim studied it first. The four deep dips began about 13, 26 and 26 days apart. That may be chance. If it is not, the next ones begin around December 28, 2026 and January 10, 2027.
@@ -44,11 +46,14 @@ A number is never reused or changed once it is public. Radio finds have a list o
 - **Peyton-1323** is a ring of blue knots around two yellow galaxies. It may be a gravitational lens, in which the two galaxies bend the light of another one far behind them. A spectrum would tell.
 - **Peyton-2686** may be a gravitational lens that is on none of the lists that we compared. A thin arc, bluer than the galaxy's middle, runs a third of the way around a galaxy whose light left it about six billion years ago. A spectrum of the arc would tell.
 - **Peyton-2828** is a galaxy with a long straight tail, seen by Roman, and a second galaxy sits on the tail like a bead on a string.
+- **Peyton-3603** is a small spiral in the shape of an S, joined by a bridge of light to a large round galaxy. Roman and Euclid both see it. By estimates from their colors the two are at the same distance, and their light has traveled for almost five billion years.
+- **Peyton-3719** is a chain of at least three red galaxies in one strip of faint light. If the estimates of its distance are right, it is about 530,000 light-years long, the longest find of round VIII.
 
 ## Releases
 
 | Release | Date | Changes |
 | --- | --- | --- |
+| Data Release 8 | December 27, 2026 | First version. `peyton_catalog_all.csv` has its 923 finds too, 4,302 in all |
 | Data Release 3, version 1.5 | December 26, 2026 | Version 6 of the paper. We have looked at the Canadian survey at 408 MHz. It gives Peyton-R3 and R7 one more weak hint each and changes no grade. Its tables and programs are new. SIMBAD has answered, but only about the exact positions of the 37 finds, and it names no earlier finder whom we had not credited |
 | Data Release 7 | December 26, 2026 | First version. `peyton_catalog_all.csv` has its 1,302 finds too, 3,379 in all |
 | Data Release 6 | December 26, 2026 | First version. `peyton_catalog_all.csv` has its 40 finds too, 2,077 in all |
@@ -86,7 +91,7 @@ Jason Peyton's three sky surveys are published in the same places: papers on alp
 | --- | --- | --- | --- |
 | Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates) |
 | Marion Survey | Small, rocky planets, best of all with mild light | [marion-survey](https://github.com/ogienet/marion-survey) | [I](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates), [II](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2), [III](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2), [IV](https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited) |
-| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies), [V](https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies), [VI](https://www.alphaxiv.org/abs/2612.peyton-survey-6-dim-lobes-steep-radio-clouds), [VII](https://www.alphaxiv.org/abs/2612.peyton-survey-7-roman-strange-galaxies) |
+| Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies), [V](https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies), [VI](https://www.alphaxiv.org/abs/2612.peyton-survey-6-dim-lobes-steep-radio-clouds), [VII](https://www.alphaxiv.org/abs/2612.peyton-survey-7-roman-strange-galaxies), [VIII](https://www.alphaxiv.org/abs/2612.peyton-survey-8-strange-galaxies-reticulum) |
 
 **To cite a find,** give its number and the paper that lists it. `CITATION.cff` has the details, and GitHub shows them under "Cite this repository".
 
@@ -98,6 +103,6 @@ ESA Gaia DR4; ZTF, NEOWISE, WISE, 2MASS and the unTimely catalog through IRSA; A
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the lists, fits, figures, texts and programs. You may use and share them if you credit the Peyton Survey (Jason Peyton) and link to the paper. The measurements and pictures come from public archives, which ask for their own credit: Euclid pictures ESA/Euclid/Euclid Consortium/NASA, Roman pictures NASA, STScI, Caltech/IPAC, Voyager pictures NASA/JPL.
 
-The color pictures of Euclid galaxies (`data_release_2/pictures`, `data_release_4/pictures`, and the figures and paper pages that show them) are made from Euclid Data Release 1, which ESA licenses under [CC BY-NC 3.0 IGO](https://creativecommons.org/licenses/by-nc/3.0/igo/). They are free for noncommercial use with the credit "Data from ESA Euclid/Euclid Consortium/NASA/DR1-2026" ([doi:10.57780/esa-d079c51](https://doi.org/10.57780/esa-d079c51)). Before any commercial use, please ask ESA.
+The color pictures of Euclid galaxies (`data_release_2/pictures`, `data_release_4/pictures`, `data_release_5/pictures`, `data_release_8/pictures`, and the figures and paper pages that show them) are made, those of release 8 in part, from Euclid Data Release 1, which ESA licenses under [CC BY-NC 3.0 IGO](https://creativecommons.org/licenses/by-nc/3.0/igo/). They are free for noncommercial use with the credit "Data from ESA Euclid/Euclid Consortium/NASA/DR1-2026" ([doi:10.57780/esa-d079c51](https://doi.org/10.57780/esa-d079c51)). Before any commercial use, please ask ESA.
 
 In `data_release_3` and `data_release_6`, everything that shows LOFAR's radio light (the map, the pictures and parts of the figures) is under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like the maps it is made from, and the pictures of glowing oxygen, sulfur and hydrogen are under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The `LICENSE.txt` in each folder has the details.

@@ -11,7 +11,7 @@ authors:
 repository-code: "https://github.com/ogienet/peyton-survey"
 url: "https://ogiebo.net"
 license: CC-BY-4.0
-date-released: 2026-12-26
+date-released: 2026-12-27
 keywords:
   - microlensing
   - variable stars
@@ -20,6 +20,7 @@ keywords:
   - radio sources
   - Gaia
   - Euclid
+  - Roman Space Telescope
   - LOFAR
 preferred-citation:
   type: article

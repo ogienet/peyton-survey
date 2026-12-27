@@ -1,0 +1,3 @@
+import os,sys,time,pickle,pandas as pd
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','data_release_2','code')); import hats
+I=pd.read_pickle(sys.argv[1]); t=time.time(); D=hats.rows_for('mer_morphology_wide_survey',I.object_id.values,I.ra.values,I.dec.values,['object_id','smooth_or_featured_smooth','smooth_or_featured_featured_or_disk','smooth_or_featured_problem','merging_none','merging_minor_disturbance','merging_major_disturbance','merging_merger','major_merger','major_merger_uncertainty','major_merger_stage','major_merger_stage_probability'],nt=8); D.to_pickle(sys.argv[2]); print(len(D),round(time.time()-t),'s')

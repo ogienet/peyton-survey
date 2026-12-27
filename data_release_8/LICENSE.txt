@@ -1,0 +1,21 @@
+Peyton Survey, Data Release 8
+Copyright (c) 2026 Jason Peyton
+
+The lists, measurements, text, figures and programs in this package are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt them for any purpose, also commercially, as long as you give
+credit, link to the license and say what you changed.
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full text:       https://creativecommons.org/licenses/by/4.0/legalcode
+
+The pictures were made from public mosaics of the Nancy Grace Roman Space Telescope and
+from the mosaics of Euclid Data Release 1 (ESA, Euclid Consortium). Redshifts, masses in
+stars, H magnitudes and merger votes come from the catalogs of Euclid Data Release 1.
+The data of Euclid stay under the terms of the mission, CC BY-NC 3.0 IGO:
+https://creativecommons.org/licenses/by-nc/3.0/igo/
+The color pictures, and the figures made from them, are therefore free for noncommercial
+use only, with the credits "NASA, STScI, Caltech/IPAC" and "Data from ESA Euclid/Euclid
+Consortium/NASA/DR1-2026". Before any commercial use, please ask ESA.
+The names of the missions and archives do not mean that they endorse this work.
