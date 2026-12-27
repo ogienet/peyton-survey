@@ -53,6 +53,12 @@ A number is never reused or changed once it is public. Radio finds have a list o
 
 | Release | Date | Changes |
 | --- | --- | --- |
+| Data Release 8, version 1.1 | December 27, 2026 | Version 2 of the paper. Its first version named a wrong file among the lists of lenses; the real ones had been compared, too. The note on Peyton-3727 names a possible active nucleus. No find and no measurement changed |
+| Data Release 7, version 1.1 | December 27, 2026 | Version 2 of the paper. Credit for earlier notes on four finds, Peyton-2111, 2764, 2904 and 3026, so others had 40 of the 1,302 first. No shape and no length changed |
+| Data Release 5, version 1.2 | December 27, 2026 | Version 3 of the paper. The redshift of Peyton-1377 comes from a spectrum, and three rings have a name in NED that we had missed |
+| Data Release 4, version 1.4 | December 27, 2026 | Version 6 of the paper. Peyton-1057 is the active galaxy IRAS 09244+7405, with a measured redshift. It is 88 kiloparsecs long and not 65 |
+| Data Release 2, version 1.5 | December 27, 2026 | Version 7 of the paper. The redshift of Peyton-133 comes from a spectrum. SIMBAD has answered and names no earlier finder whom we had not credited |
+| Data Release 1, version 1.3 | December 27, 2026 | Version 4 of the paper. OGLE no longer gives a period for Peyton-32. Small slips in the notes on Peyton-4, 10, 23, 35, 41 and 53 are mended. No find, no grade and no measurement changed |
 | Data Release 8 | December 27, 2026 | First version. `peyton_catalog_all.csv` has its 923 finds too, 4,302 in all |
 | Data Release 3, version 1.5 | December 26, 2026 | Version 6 of the paper. We have looked at the Canadian survey at 408 MHz. It gives Peyton-R3 and R7 one more weak hint each and changes no grade. Its tables and programs are new. SIMBAD has answered, but only about the exact positions of the 37 finds, and it names no earlier finder whom we had not credited |
 | Data Release 7 | December 26, 2026 | First version. `peyton_catalog_all.csv` has its 1,302 finds too, 3,379 in all |
@@ -83,15 +89,17 @@ Later rounds will be added here as new folders. Published files are not changed 
 
 Each `code/` folder holds the programs as they were run, with a notebook of the search. They need small changes to run elsewhere; the `README.md` of the round says which settings to make. Choices made by eye stand in the notebooks as lists of numbers.
 
-## The three surveys
+## The five surveys
 
-Jason Peyton's three sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net).
+Jason Peyton's sky surveys are published in the same places: papers on alphaXiv, data [here on GitHub](https://github.com/ogienet), and every find on a wall of [ogiebo.net](https://ogiebo.net).
 
 | Survey | What it looks for | Data | Papers |
 | --- | --- | --- | --- |
-| Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates) |
+| Ogiebo Survey | Giant planets that circle close to faint stars | [ogiebo-survey](https://github.com/ogienet/ogiebo-survey) | [I to III](https://www.alphaxiv.org/abs/2612.ogiebo-survey-55-giant-planet-candidates), [IV](https://www.alphaxiv.org/abs/2612.ogiebo-survey-iv-26-giant-planet-candidates), [V](https://www.alphaxiv.org/abs/2612.ogiebo-survey-v-33-giant-planet-candidates) |
 | Marion Survey | Small, rocky planets, best of all with mild light | [marion-survey](https://github.com/ogienet/marion-survey) | [I](https://www.alphaxiv.org/abs/2612.marion-survey-rocky-planet-candidates), [II](https://www.alphaxiv.org/abs/2612.marion-survey-ii-orange-and-sun-like-stars-k2), [III](https://www.alphaxiv.org/abs/2612.marion-survey-iii-faint-planets-long-years-k2), [IV](https://www.alphaxiv.org/abs/2612.marion-survey-iv-planets-long-years-k2-revisited) |
 | Peyton Survey | Oddities: stars, galaxies, radio light and spacecraft pictures that fit no pattern | [peyton-survey](https://github.com/ogienet/peyton-survey) | [I](https://www.alphaxiv.org/abs/2612.peyton-survey-unseen-lens-dusty-star-oddities), [II](https://www.alphaxiv.org/abs/2612.peyton-survey-2-euclid-ring-galaxies), [III](https://www.alphaxiv.org/abs/2612.peyton-survey-3-ugc-3911-lobes-silk-nebula), [IV](https://www.alphaxiv.org/abs/2612.peyton-survey-4-euclid-bent-galaxies), [V](https://www.alphaxiv.org/abs/2612.peyton-survey-5-euclid-ring-galaxies), [VI](https://www.alphaxiv.org/abs/2612.peyton-survey-6-dim-lobes-steep-radio-clouds), [VII](https://www.alphaxiv.org/abs/2612.peyton-survey-7-roman-strange-galaxies), [VIII](https://www.alphaxiv.org/abs/2612.peyton-survey-8-strange-galaxies-reticulum) |
+| Maxwell Survey | Planets about as small as Earth, in the light of the first Kepler field | [maxwell-survey](https://github.com/ogienet/maxwell-survey) | [I](https://www.alphaxiv.org/abs/2612.maxwell-survey-i-small-planets-kepler-orange-dwarfs) |
+| Clofine Survey | Things close to home: lost asteroids of NASA's impact-risk list in old pictures, and faint glows of gas near hot stars | [clofine-survey](https://github.com/ogienet/clofine-survey) | [I](https://www.alphaxiv.org/abs/2612.clofine-survey-i-lost-asteroids-impact-risk-list), [Nebula Survey I](https://www.alphaxiv.org/abs/2612.clofine-nebula-survey-i-oxygen-glows-trail-gd-300) |
 
 **To cite a find,** give its number and the paper that lists it. `CITATION.cff` has the details, and GitHub shows them under "Cite this repository".
 
